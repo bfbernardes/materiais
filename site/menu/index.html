@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Links para pacientes</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="apple-touch-icon" href="icone.png">
+<meta name="apple-mobile-web-app-title" content="Links">
+<meta name="theme-color" content="#FFF1EA">
+<meta name="claude:search" content="Menu de links para pacientes com botões de copiar: guia de boas-vindas, biblioteca e questionário. Atalho para enviar mensagens pelo WhatsApp.">
+<link href="https://fonts.googleapis.com/css2?family=Raleway:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FFF1EA;color:#463A2E;font:500 16px/1.55 Raleway,system-ui,sans-serif}
+main{max-width:520px;margin:0 auto;padding:32px 18px}
+h1{color:#323D00;font-size:30px;font-weight:800;line-height:1.15;margin:0 0 6px}
+section{background:#fff;border:1px solid #DFC5A4;border-radius:12px;padding:18px;margin-top:16px}
+h2{color:#323D00;font-size:19px;margin:0 0 6px}
+p{margin:0 0 10px;overflow-wrap:anywhere}
+a{color:#5A4029;font-size:14px}
+.b{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+button{font:700 15px Raleway,system-ui,sans-serif;border-radius:12px;padding:12px 16px;border:2px solid #323D00;background:#323D00;color:#FFF1EA;cursor:pointer;flex:1;min-width:140px}
+button.s{background:transparent;color:#323D00}
+button:focus-visible{outline:3px solid #C28046;outline-offset:2px}
+textarea{width:100%;box-sizing:border-box;margin-top:10px;font:inherit;font-size:14px}
+a.abrir{flex:1;text-align:center;text-decoration:none;font-weight:700;font-size:15px;border-radius:12px;padding:12px 16px;border:2px solid #323D00;background:#323D00;color:#FFF1EA}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+<h1>Links para pacientes</h1>
+<p>Toque em copiar e cole na conversa.</p>
+
+<section>
+<h2>Guia de boas-vindas</h2>
+<a href="https://www.brunobernardes.com.br/boasvindas/" target="_blank" rel="noopener">brunobernardes.com.br/boasvindas</a>
+<div class="b"><button data-c="https://www.brunobernardes.com.br/boasvindas/">Copiar link</button></div>
+</section>
+
+<section>
+<h2>Biblioteca</h2>
+<a href="https://www.brunobernardes.com.br/biblioteca/" target="_blank" rel="noopener">brunobernardes.com.br/biblioteca</a>
+<div class="b"><button data-c="https://www.brunobernardes.com.br/biblioteca/">Copiar link</button></div>
+</section>
+
+<section>
+<h2>Questionário</h2>
+<p>Segue um breve questionário para você preencher antes de nos encontrarmos:</p>
+<a href="https://rolfingcombruno.notion.site/151ea030135d80628461fe3c73933cd2?pvs=105" target="_blank" rel="noopener">Abrir o formulário</a>
+<div class="b">
+<button data-c="Segue um breve questionário para você preencher antes de nos encontrarmos: https://rolfingcombruno.notion.site/151ea030135d80628461fe3c73933cd2?pvs=105">Copiar mensagem</button>
+<button class="s" data-c="https://rolfingcombruno.notion.site/151ea030135d80628461fe3c73933cd2?pvs=105">Copiar só o link</button>
+</div>
+</section>
+
+<section>
+<h2>Consultório no bolso</h2>
+<p>Só para você. Não envie a pacientes.</p>
+<div class="b"><a class="abrir" href="https://claude.ai/artifact/16R7QWdhnuG823CAUuuDeY" target="_blank" rel="noopener">Abrir</a></div>
+</section>
+</main>
+<script>
+document.querySelectorAll('button[data-c]').forEach(b=>{
+  const label=b.textContent;
+  b.addEventListener('click',async()=>{
+    try{await navigator.clipboard.writeText(b.dataset.c);b.textContent='Copiado ✓';setTimeout(()=>b.textContent=label,1800)}
+    catch(e){
+      let t=b.parentNode.nextElementSibling;
+      if(!t){t=document.createElement('textarea');t.readOnly=true;t.rows=4;b.parentNode.after(t)}
+      t.value=b.dataset.c;t.select();b.textContent='Selecionado: copie';setTimeout(()=>b.textContent=label,3000)
+    }
+  });
+});
+</script>
+</body>
+</html>
