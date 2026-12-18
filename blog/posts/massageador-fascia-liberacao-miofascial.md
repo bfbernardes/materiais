@@ -5,7 +5,7 @@ date: 2026-02-09
 updated: 2026-02-21
 categories: ["Rolfing", "Sobre rolfing"]
 description: "O massageador funciona para a fáscia? Entenda como esse dispositivo pode impactar seu corpo e sua recuperação muscular."
-image: https://www.brunobernardes.com.br/wp-content/uploads/2026/02/Captura-de-Tela-2026-02-09-as-18.15.54.png
+image: /blog/images/2026/02/Captura-de-Tela-2026-02-09-as-18.15.54.png
 original_url: /massageador-fascia-liberacao-miofascial/
 ---
 >           Ver essa foto no Instagram                      

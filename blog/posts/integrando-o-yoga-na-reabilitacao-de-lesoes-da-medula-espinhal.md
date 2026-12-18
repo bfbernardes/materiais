@@ -5,7 +5,7 @@ date: 2013-09-17
 updated: 2017-03-16
 categories: ["Yoga, ciência e saúde"]
 description: "Dalia decidiu utilizar o Yoga como atividade colaborativa no tratamento para seus pacientes, ele envolve posturas que movimentam o corpo todo como um"
-image: https://www.brunobernardes.com.br/wp-content/uploads/2013/09/47416534_007842060-1.jpg
+image: /blog/images/2013/09/47416534_007842060-1.jpg
 original_url: /integrando-o-yoga-na-reabilitacao-de-lesoes-da-medula-espinhal/
 ---
 Dalia Zwick é supervisora em um centro de reabilitação em Nova York nos Estados Unidos. Dentre seus trabalhos está a reabilitação de pacientes com Lesão Medular, uma patologia que interrompe os canais de comunicação do sistema nervoso que passam pela coluna, dificultando movimentos, sensações ou até mesmo a perda total de percepções do tronco e membros, dependendo da região vertebral que foi afetada, ocorrendo o que conhecemos como paraplegia ou tetraplegia. A maioria destas pessoas são forçadas a adotar um novo estilo de vida sedentário que muitas vezes contrasta totalmente com seu estilo anterior. O nível de atividade reduz drasticamente, o que contribui para novas deficiências e uma queda ainda maior nas atividades deste paciente.

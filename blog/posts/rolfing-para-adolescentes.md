@@ -5,7 +5,7 @@ date: 2023-04-29
 updated: 2026-02-21
 categories: ["Rolfing"]
 description: "O Rolfing pode ser benéfico para adolescentes em muitos casos, especialmente aqueles que sofrem de problemas posturais, problemas de desenvolvimento físico,"
-image: https://www.brunobernardes.com.br/wp-content/uploads/2023/04/pexels-photo-5613920.jpeg
+image: /blog/images/2023/04/pexels-photo-5613920.jpeg
 original_url: /rolfing-para-adolescentes/
 ---
 O Rolfing pode ser benéfico para adolescentes em muitos casos, especialmente aqueles que sofrem de problemas posturais, problemas de desenvolvimento físico, dores crônicas ou que têm dificuldade em mover-se com facilidade.

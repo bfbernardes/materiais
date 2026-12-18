@@ -5,7 +5,7 @@ date: 2017-08-22
 updated: 2026-02-22
 categories: ["Rolfing"]
 description: "A maioria de nós ocidentais está acostumado a viver o tempo todo com os pés calçados. Trabalhamos de sapatos, alguns de salto, mas grande parte com calçados"
-image: https://www.brunobernardes.com.br/wp-content/uploads/2017/08/img_3146-1.jpg
+image: /blog/images/2017/08/img_3146-1.jpg
 original_url: /pes-bobos-a-importancia-dos-pes-no-rolfing/
 ---
 A maioria de nós ocidentais está acostumado a viver o tempo todo com os pés calçados. Trabalhamos de sapatos, alguns de salto, mas grande parte com calçados de solas duras que não respeitam o formato dos pés mas respeitam a norma de como se vestir e da estética

@@ -5,7 +5,7 @@ date: 2016-11-22
 updated: 2026-06-09
 categories: ["Home"]
 description: "O Rolfing melhora as relações das partes do corpo e ele passa a se movimentar de forma mais eficiente, gastando menos energia e de forma melhor coordenada."
-image: https://www.brunobernardes.com.br/wp-content/uploads/2016/11/Titulo.png
+image: /blog/images/2016/11/Titulo.png
 original_url: /o-rolfing-me-ajuda-no-esporte/
 ---
 Sem dúvida! O Rolfing® melhora as relações das partes do corpo e ele passa a se movimentar de forma mais eficiente, gastando menos energia e de forma melhor coordenada, evitando lesões e muito provavelmente, melhorando a performance no esporte.

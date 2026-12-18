@@ -5,7 +5,7 @@ date: 2014-07-23
 updated: 2014-07-17
 categories: ["Yoga", "Yoga e filosofia"]
 description: "Yamas, Niyamas e os Passos do Yoga."
-image: https://www.brunobernardes.com.br/wp-content/uploads/2014/07/images.jpg
+image: /blog/images/2014/07/images.jpg
 original_url: /yamas-niyamas-e-os-passos-yoga/
 ---
 Por acreditar que este texto explicativo é o melhor que conheço sobre o assunto, coloco aqui inteiramente a publicação do Professor Osnir Cugenotta. Mais conteúdos escritor por ele pode ser acessado em: <a href="www.yogamarga.com.br" target="_blank">www.yogamarga.com.br</a>

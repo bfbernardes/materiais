@@ -5,7 +5,7 @@ date: 2014-03-07
 updated: 2014-03-21
 categories: ["Yoga", "Yoga, ciência e saúde"]
 description: "Psiquiatras descobrem que a prática de Yoga melhora performance mental em universitários. Foram testados 30 estudantes de 17 a 37 anos."
-image: https://www.brunobernardes.com.br/wp-content/uploads/2014/03/estudante.jpg
+image: /blog/images/2014/03/estudante.jpg
 original_url: /universitarios-melhoram-performance-apos-pratica-de-yoga/
 ---
 ##### Psiquiatras descobrem que a prática de Yoga melhora performance mental em estudantes.

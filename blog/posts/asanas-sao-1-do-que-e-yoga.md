@@ -5,10 +5,10 @@ date: 2015-03-20
 updated: 2017-01-18
 categories: ["Yoga", "Yoga e filosofia"]
 description: "Se Asanas são tão poderosos e mudam a vida profundamente por si só, imagine toda a prática de Yoga que poder ser é anos luz mais poderosa e transformadora!"
-image: https://www.brunobernardes.com.br/wp-content/uploads/2014/07/imgres.jpg
+image: /blog/images/2014/07/imgres.jpg
 original_url: /asanas-sao-1-do-que-e-yoga/
 ---
-<a href="http://www.cienciadoyoga.com/wp-content/uploads/2013/08/23004_full.png" rel="noopener" target="_blank"><img src="http://www.cienciadoyoga.com/wp-content/uploads/2013/08/23004_full-150x150.png" class="alignright size-thumbnail wp-image-724" decoding="async" sizes="(max-width: 150px) 100vw, 150px" srcset="https://www.brunobernardes.com.br/wp-content/uploads/2013/08/23004_full-150x150.png 150w, https://www.brunobernardes.com.br/wp-content/uploads/2013/08/23004_full-100x100.png 100w" width="150" height="150" alt="23004_full" /></a>Texto adaptado de: 
+Texto adaptado de: 
 
 Se Asanas são tão poderosos e mudam a vida profundamente por si só, imagine toda a prática de Yoga que poder ser é anos luz mais poderosa e transformadora!
 

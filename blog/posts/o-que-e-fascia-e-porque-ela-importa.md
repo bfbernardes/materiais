@@ -5,7 +5,7 @@ date: 2025-08-29
 updated: 2026-02-21
 categories: ["Rolfing"]
 description: "A fascia é muito mais do que “tecido de sustentação” em nosso corpo e o Rolfing se beneficia profundamente dessa visão atualizada."
-image: https://www.brunobernardes.com.br/wp-content/uploads/2025/08/fasciafeature-e1705431897418.jpg
+image: /blog/images/2025/08/fasciafeature-e1705431897418.jpg
 original_url: /o-que-e-fascia-e-porque-ela-importa/
 ---
 Este texto foi criado com base nos artigos do Rolfista e pesquisador Robert Schleip cujo título original é *Fascial plasticity: a new neurobiological explanation*, publicados em 2003 na revista científica *Journal of bodywork and movement therapies*.

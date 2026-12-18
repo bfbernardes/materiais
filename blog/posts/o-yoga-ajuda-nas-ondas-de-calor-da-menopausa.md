@@ -5,7 +5,7 @@ date: 2014-06-12
 updated: 2014-06-12
 categories: ["Yoga, ciência e saúde"]
 description: "Sendo um professor do sexo masculino, não conseguiria descrever as ondas de calor que as mulheres sofrem quando chegam na menopausa, mas vejo como elas sofrem"
-image: https://www.brunobernardes.com.br/wp-content/uploads/2014/06/1272309309_89452259_1-Fotos-de-YOGA-para-a-terceira-idade-sem-sair-de-casa-1272309309.jpg
+image: /blog/images/2014/06/1272309309_89452259_1-Fotos-de-YOGA-para-a-terceira-idade-sem-sair-de-casa-1272309309.jpg
 original_url: /o-yoga-ajuda-nas-ondas-de-calor-da-menopausa/
 ---
 Sendo um professor do sexo masculino, não conseguiria descrever as ondas de calor que as mulheres sofrem quando chegam na menopausa, mas vejo como elas sofrem quando esta época chega: ar condicionado ligado, insônia e muito muito calor que vão e vem de tempos em tempos, muitas vezes dias a fio.

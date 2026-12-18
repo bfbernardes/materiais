@@ -5,7 +5,7 @@ date: 2017-05-05
 updated: 2026-02-22
 categories: ["Rolfing"]
 description: "Godard, o precursor da modelo da Função Tonica, define postura como a “cristalização da atitude\". Vemos na postura a forma com que a pessoa se encontra com o"
-image: https://www.brunobernardes.com.br/wp-content/uploads/2017/05/Screen-Shot-2017-05-05-at-16.11.38.png
+image: /blog/images/2017/05/Screen-Shot-2017-05-05-at-16.11.38.png
 original_url: /postura-e-percepcao-no-contexto-do-rolfing/
 ---
 #### Postura e percepção no contexto do Modelo da Função Tônica na Integração Estrutural: uma introdução
@@ -86,7 +86,7 @@ Para a análise do corpo, G’ é descrito como anterior ou posterior. Isto é d
 
 Até a presente escrita, ainda não há um dispositivo que possa medir a posição de G’, seja em postura estática ou em um movimento dinâmico. Dada a utilidade do conceito, a tecnologia criativa pode desenvolver tal medida. Até que tenhamos uma medida mecânica, no entanto, podemos observar mudanças relativas na posição de G’ em nós mesmos e nos outros. A melhor maneira de fazer isso é usar ativamente mudanças pré-perceptivas de orientação como será descrito mais adiante neste artigo.
 
-<img src="http://www.centroviveka.com.br/wp-content/uploads/2017/05/Screen-Shot-2017-05-05-at-16.11.38-300x215.png" class="size-medium wp-image-2229 alignnone" decoding="async" sizes="(max-width: 300px) 100vw, 300px" srcset="https://www.brunobernardes.com.br/wp-content/uploads/2017/05/Screen-Shot-2017-05-05-at-16.11.38-300x215.png 300w, https://www.brunobernardes.com.br/wp-content/uploads/2017/05/Screen-Shot-2017-05-05-at-16.11.38.png 521w" width="300" height="215" />
+
 
 Quatro Permutações / Combinações da Organização da Gravidade
 

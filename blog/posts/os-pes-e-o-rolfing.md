@@ -5,10 +5,10 @@ date: 2016-11-17
 updated: 2017-11-29
 categories: ["Rolfing"]
 description: "No \"pé chato\" na verdade é uma necessidade de diferenciação dos tecidos que envolvem a membrana interóssea das pernas, que funcionam como um estribo nos pés."
-image: https://www.brunobernardes.com.br/wp-content/uploads/2016/11/Screen-Shot-2016-11-17-at-13.53.20.png
+image: /blog/images/2016/11/Screen-Shot-2016-11-17-at-13.53.20.png
 original_url: /os-pes-e-o-rolfing/
 ---
-<img src="http://www.centroviveka.com.br/wp-content/uploads/2016/11/Screen-Shot-2016-11-17-at-13.53.20-209x300.png" class="size-medium wp-image-2132" aria-describedby="caption-attachment-2132" decoding="async" sizes="(max-width: 209px) 100vw, 209px" srcset="https://www.brunobernardes.com.br/wp-content/uploads/2016/11/Screen-Shot-2016-11-17-at-13.53.20-209x300.png 209w, https://www.brunobernardes.com.br/wp-content/uploads/2016/11/Screen-Shot-2016-11-17-at-13.53.20.png 294w" width="209" height="300" alt="Os ossos do pé" />
+
 
 Os ossos do pé
 
@@ -46,7 +46,7 @@ Eversão – Abdução, pronação e dorsiflexão.
 
 Para estes movimentos, o pé utiliza tanto o trabalho de músculos intrínsecos (que tem origem e inserção no próprio pé) como extrínsecos (que possuem origem fora do pé e tem inserção no pé por via tendinosa.
 
-<img src="http://www.centroviveka.com.br/wp-content/uploads/2016/11/Screen-Shot-2016-11-17-at-13.53.11-300x152.png" class="size-medium wp-image-2133" aria-describedby="caption-attachment-2133" decoding="async" sizes="(max-width: 300px) 100vw, 300px" srcset="https://www.brunobernardes.com.br/wp-content/uploads/2016/11/Screen-Shot-2016-11-17-at-13.53.11-300x152.png 300w, https://www.brunobernardes.com.br/wp-content/uploads/2016/11/Screen-Shot-2016-11-17-at-13.53.11.png 469w" width="300" height="152" alt="Os arcos do pé" />
+
 
 Os arcos do pé
 

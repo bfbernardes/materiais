@@ -5,7 +5,7 @@ date: 2014-10-14
 updated: 2015-10-09
 categories: ["Yoga", "Yoga, ciência e saúde"]
 description: "Um estudo publicado em set/2014, aplicou sessões curtas de yoga, de 1,5 min, em grupos de jovens e adultos com escoliose e a melhora foi de quase 50%."
-image: https://www.brunobernardes.com.br/wp-content/uploads/2014/10/Screen-Shot-2015-10-09-at-16.07.21-e1444417724329.png
+image: /blog/images/2014/10/Screen-Shot-2015-10-09-at-16.07.21-e1444417724329.png
 original_url: /escoliose-melhora-quase-50-com-pratica-de-15-minuto-por-dia/
 ---
 A escoliose é um desvio da coluna vertebral, geralmente em formato de S ou C, que pode ter diversas origens, sejam eles hereditários ou de compensações do sistema esquelético.

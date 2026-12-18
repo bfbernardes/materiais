@@ -5,7 +5,7 @@ date: 2016-01-18
 updated: 2017-07-25
 categories: ["Yoga", "Yoga, ciência e saúde"]
 description: "A prática de Yoga pode lhe ajudar em questões que você sequer imagina."
-image: https://www.brunobernardes.com.br/wp-content/uploads/2016/01/moovement-.jpg
+image: /blog/images/2016/01/moovement-.jpg
 original_url: /o-yoga-como-educacao-do-movimento/
 ---
 Você que acompanha este blog sabe muito bem que dentro da prática de Hatha Yoga os benefícios físicos e principalmente estéticos são consequencia de um trabalho consistente focado no propósito do Yoga, “a inibição das flutuações mentais”. Mas hoje, vou falar especificamente da forma com que costumo trabalhar aqui no Centro Viveka e o propósito que a maioria das pessoas chegam até aqui.

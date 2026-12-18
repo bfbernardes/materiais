@@ -5,7 +5,7 @@ date: 2014-10-14
 updated: 2014-10-14
 categories: ["Yoga", "Yoga e filosofia"]
 description: "\"Do mesmo jeito que a gastronomia leva nomes franceses, o Yoga deve levar nomes em sânscrito.\""
-image: https://www.brunobernardes.com.br/wp-content/uploads/2014/10/Sanskrit_Ka_1.png
+image: /blog/images/2014/10/Sanskrit_Ka_1.png
 original_url: /por-que-usamos-sanscrito-para-ensinar-yoga/
 ---
 No começo os alunos estranham muito os nomes das posturas em sânscrito quando são ditas pela primeira vez, depois o ouvido vai se acostumando e até alguns nomes já são “obedecidos” em aula. Digo sempre que “shavasana” é a primeira palavra em sânscrito que o aluno aprende e gosta. Por que será?

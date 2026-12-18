@@ -5,10 +5,10 @@ date: 2016-05-23
 updated: 2016-10-17
 categories: ["Rolfing", "Yoga, ciência e saúde"]
 description: "Você ja reparou como funciona sua respiração? Como seu corpo se move quando você simplesmente respira, se seu tronco se expande, se as costelas se movem, como"
-image: https://www.brunobernardes.com.br/wp-content/uploads/2016/05/captura-de-pantalla-2013-12-07-a-las-10-53-21.png
+image: /blog/images/2016/05/captura-de-pantalla-2013-12-07-a-las-10-53-21.png
 original_url: /padrao-respiratorio-inspiracao-e-expiracao/
 ---
-<img src="http://www.centroviveka.com.br/wp-content/uploads/2016/05/captura-de-pantalla-2013-12-07-a-las-10-53-21-150x150.png" class="alignright size-thumbnail wp-image-2056" decoding="async" sizes="(max-width: 150px) 100vw, 150px" srcset="https://www.brunobernardes.com.br/wp-content/uploads/2016/05/captura-de-pantalla-2013-12-07-a-las-10-53-21-150x150.png 150w, https://www.brunobernardes.com.br/wp-content/uploads/2016/05/captura-de-pantalla-2013-12-07-a-las-10-53-21-100x100.png 100w" width="150" height="150" alt="captura-de-pantalla-2013-12-07-a-las-10-53-21" />Você ja reparou como funciona sua respiração? Como seu corpo se move quando você simplesmente respira, se seu tronco se expande, se as costelas se movem, como a garganta e o pescoço externamente se comportam? Será que a pelve tambéms e mexe na respiração?
+Você ja reparou como funciona sua respiração? Como seu corpo se move quando você simplesmente respira, se seu tronco se expande, se as costelas se movem, como a garganta e o pescoço externamente se comportam? Será que a pelve tambéms e mexe na respiração?
 
 ### **Pare agora de ler este texto e permaneça alguns instantes prestando atenção nessas questões.**
 

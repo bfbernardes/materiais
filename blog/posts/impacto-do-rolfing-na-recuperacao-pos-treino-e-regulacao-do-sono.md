@@ -5,7 +5,7 @@ date: 2026-04-14
 updated: 2026-04-14
 categories: ["Rolfing"]
 description: "O Rolfing contribui para uma recuperação pós-treino mais eficiente ao reduzir tensões, melhorar o alinhamento e facilitar a autoregulação do sistema nervoso,"
-image: https://www.brunobernardes.com.br/wp-content/uploads/2026/04/ensaio_rolfing-17-scaled.jpg
+image: /blog/images/2026/04/ensaio_rolfing-17-scaled.jpg
 original_url: /impacto-do-rolfing-na-recuperacao-pos-treino-e-regulacao-do-sono/
 ---
 O Rolfing contribui para uma recuperação pós-treino mais eficiente ao reduzir tensões, melhorar o alinhamento e facilitar a autoregulação do sistema nervoso, o que indiretamente favorece também a qualidade do sono.

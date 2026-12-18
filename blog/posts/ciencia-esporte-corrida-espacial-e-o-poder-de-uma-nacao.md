@@ -5,10 +5,10 @@ date: 2013-12-12
 updated: 2015-11-07
 categories: ["Yoga", "Yoga, ciência e saúde"]
 description: "O que será que a corrida espacial da Guerra Fria ou até mesmo a Corrida Armamentista da Guerra Mundial tem a ver com a ciência do esporte? A resposta é: Tem"
-image: https://www.brunobernardes.com.br/wp-content/uploads/2013/12/Olimpiadas-racismo-EDUCADOR.jpg
+image: /blog/images/2013/12/Olimpiadas-racismo-EDUCADOR.jpg
 original_url: /ciencia-esporte-corrida-espacial-e-o-poder-de-uma-nacao/
 ---
-<a href="http://www.cienciadoyoga.com/wp-content/uploads/2013/12/Olimpiadas-racismo-EDUCADOR.jpg" rel="noopener" target="_blank"><img src="http://www.cienciadoyoga.com/wp-content/uploads/2013/12/Olimpiadas-racismo-EDUCADOR-300x242.jpg" class="alignright size-medium wp-image-790" style="margin: 5px;" decoding="async" sizes="(max-width: 300px) 100vw, 300px" srcset="https://www.brunobernardes.com.br/wp-content/uploads/2013/12/Olimpiadas-racismo-EDUCADOR-300x242.jpg 300w, https://www.brunobernardes.com.br/wp-content/uploads/2013/12/Olimpiadas-racismo-EDUCADOR.jpg 400w" width="300" height="242" alt="Olimpiadas racismo - EDUCADOR" /></a>O que será que a corrida espacial da Guerra Fria ou até mesmo a Corrida Armamentista da Guerra Mundial tem a ver com a ciência do esporte? A resposta é: Tem tudo a ver, da tecnologia desenvolvida ao dinheiro investido passando pelo domínio de uma nação sobre as outras.
+O que será que a corrida espacial da Guerra Fria ou até mesmo a Corrida Armamentista da Guerra Mundial tem a ver com a ciência do esporte? A resposta é: Tem tudo a ver, da tecnologia desenvolvida ao dinheiro investido passando pelo domínio de uma nação sobre as outras.
 
 Na primeira metade do século XX países gastaram rios de dinheiro investindo e armamento pesado que pudesse matar e destruir países com melhor eficiência possível. Investiu-se muito em tecnologia de produção e no desenvolvimento de material bélico para que cada região do mundo pudesse se mostrar mais poderosa.
 

@@ -5,7 +5,7 @@ date: 2017-08-14
 updated: 2017-11-29
 categories: ["Rolfing"]
 description: "Pare de se preocupar com seus desequilíbrios estruturais e apenas melhore seus talentos e habilidades. Você pode superar - e até lucrar com - suas assimetrias e desequilíbrios."
-image: https://www.brunobernardes.com.br/wp-content/uploads/2017/08/UsainBolt.jpg
+image: /blog/images/2017/08/UsainBolt.jpg
 original_url: /usain-bolt-e-assimetria/
 ---
 Texto adaptado a partir do artigo originalmente publicado por Tom Myers em seu site anatomytrains.com
@@ -22,7 +22,7 @@ Tenho notado durante a minha longa carreira que os melhores atletas muitas vezes
 
 A realidade é mais complexa do que isso. Usain – e o resto de nós que se move, mesmo que de forma não tão intensa – faz bom uso de sua assimetria, obviamente. Ele é um exemplo de, na frase de Judith Aston, “a apropriação criativa da limitação”. Todos nós fazemos isso. Isso faz parte do sistema neuromiofascial.
 
-<a href="http://www.centroviveka.com.br/wp-content/uploads/2017/08/UsainBolt-sequence.jpg" rel="noopener" target="_blank"><img src="http://www.centroviveka.com.br/wp-content/uploads/2017/08/UsainBolt-sequence-300x105.jpg" class="aligncenter wp-image-2288 size-medium" decoding="async" sizes="(max-width: 300px) 100vw, 300px" srcset="https://www.brunobernardes.com.br/wp-content/uploads/2017/08/UsainBolt-sequence-300x105.jpg 300w, https://www.brunobernardes.com.br/wp-content/uploads/2017/08/UsainBolt-sequence-600x210.jpg 600w, https://www.brunobernardes.com.br/wp-content/uploads/2017/08/UsainBolt-sequence-768x269.jpg 768w, https://www.brunobernardes.com.br/wp-content/uploads/2017/08/UsainBolt-sequence.jpg 1000w" width="300" height="105" /></a>
+
 
 Isso acontece abaixo da nossa consciência. Para sentir isso, feche os olhos e toque a ponta do nariz com o dedo. Faça de novo e desta vez assista o processo de como seu cérebro usa a kinestesia – seu senso de movimento – para refinar cada vez mais seu movimento confirme você se aproxima do contato dedo-nariz.
 

@@ -5,7 +5,7 @@ date: 2016-02-14
 updated: 2017-01-18
 categories: ["Yoga", "Yoga, ciência e saúde"]
 description: "Dentro do mundo do alinhamento e simetria na prática do Yoga, vemos um esforço muito grande em se manter a extensão da coluna a maior quantidade de tempo"
-image: https://www.brunobernardes.com.br/wp-content/uploads/2016/01/Adho-mukha-1.jpg
+image: /blog/images/2016/01/Adho-mukha-1.jpg
 original_url: /alinhando-o-tronco-a-partir-da-pelve-ou-da-cintura-escapular/
 ---
 Dentro do mundo do alinhamento e simetria na prática do Yoga, vemos um esforço muito grande em se manter a extensão da coluna a maior quantidade de tempo possível, por vários motivos:

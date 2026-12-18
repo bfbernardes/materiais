@@ -5,7 +5,7 @@ date: 2016-05-07
 updated: 2016-05-07
 categories: ["Yoga", "Yoga e filosofia", "Yoga, ciência e saúde"]
 description: "Atualmente vemos que mesmo esta disciplina, tão rica, tem sido levada à visão cartesiana das partes do ser humano como pequenas maquininhas, que quando"
-image: https://www.brunobernardes.com.br/wp-content/uploads/2016/01/shirshasana-2-bancos.jpg
+image: /blog/images/2016/01/shirshasana-2-bancos.jpg
 original_url: /por-um-yoga-terapeutico-menos-alopatico/
 ---
 #### Quando limitamos o Yoga a um medicamento a ser tomado, estamos reduzindo uma cultura de milênios a um sistema de pouco mais de dois séculos.

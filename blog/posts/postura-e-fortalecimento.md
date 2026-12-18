@@ -5,10 +5,10 @@ date: 2020-06-15
 updated: 2026-02-21
 categories: ["Rolfing"]
 description: "Muitos de nós já escutou,  que uma pessoa com má postura precisa fortalecer certas áreas do corpo para que a postura melhore. Para que os músculos fiquem"
-image: https://www.brunobernardes.com.br/wp-content/uploads/2020/06/back-view-of-a-woman-in-brown-dress-3866555-scaled.jpg
+image: /blog/images/2020/06/back-view-of-a-woman-in-brown-dress-3866555-scaled.jpg
 original_url: /postura-e-fortalecimento/
 ---
-### Quem nunca puxou os ombros para trás para endireitar as costas? E também percebeu que depois de<img src="https://www.rolfing.vc/wp-content/uploads/2020/06/back-view-of-a-woman-in-brown-dress-3866555-200x300.jpg" class="alignright size-medium wp-image-3760" decoding="async" sizes="(max-width: 200px) 100vw, 200px" srcset="https://www.brunobernardes.com.br/wp-content/uploads/2020/06/back-view-of-a-woman-in-brown-dress-3866555-200x300.jpg 200w, https://www.brunobernardes.com.br/wp-content/uploads/2020/06/back-view-of-a-woman-in-brown-dress-3866555-scaled-600x900.jpg 600w, https://www.brunobernardes.com.br/wp-content/uploads/2020/06/back-view-of-a-woman-in-brown-dress-3866555-683x1024.jpg 683w, https://www.brunobernardes.com.br/wp-content/uploads/2020/06/back-view-of-a-woman-in-brown-dress-3866555-768x1152.jpg 768w, https://www.brunobernardes.com.br/wp-content/uploads/2020/06/back-view-of-a-woman-in-brown-dress-3866555-1024x1536.jpg 1024w, https://www.brunobernardes.com.br/wp-content/uploads/2020/06/back-view-of-a-woman-in-brown-dress-3866555-1365x2048.jpg 1365w, https://www.brunobernardes.com.br/wp-content/uploads/2020/06/back-view-of-a-woman-in-brown-dress-3866555-scaled.jpg 1707w" width="200" height="300" /> alguns minutos estava na posição anterior e nada mudou?
+### Quem nunca puxou os ombros para trás para endireitar as costas? E também percebeu que depois de alguns minutos estava na posição anterior e nada mudou?
 
 Muitos de nós já escutou,  que uma pessoa com má postura precisa fortalecer certas áreas do corpo para que a postura melhore. Para que os músculos fiquem fortes e consiga sustentar a postura. Será que assim que funciona?
 

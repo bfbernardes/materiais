@@ -5,7 +5,7 @@ date: 2026-07-20
 updated: 2026-07-20
 categories: ["Rolfing"]
 description: "O resultado de uma sessão de Rolfing não depende só da sessão. Entenda por que o acompanhamento entre uma sessão e outra é o que faz o efeito durar."
-image: https://www.brunobernardes.com.br/wp-content/uploads/2026/07/Captura-de-Tela-2026-07-20-as-08.28.05.png
+image: /blog/images/2026/07/Captura-de-Tela-2026-07-20-as-08.28.05.png
 original_url: /resultado-duradouro-do-rolfing/
 ---
 Nos primeiros anos de consultório, ainda trabalhando com quiropraxia, eu via um padrão se repetir. O cliente saía da sessão com uma mudança real – dava pra sentir, dava pra ver – mas voltava na semana seguinte com a mesma queixa de antes. E quase sempre dava pra rastrear o motivo.

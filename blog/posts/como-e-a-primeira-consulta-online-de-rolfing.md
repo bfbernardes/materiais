@@ -5,14 +5,10 @@ date: 2024-07-23
 updated: 2026-02-21
 categories: ["Rolfing"]
 description: "Esta consulta é o momento de nos conhecermos e saber como as sessões podem te ajudar a se sentir cada vez melhor no seu corpo."
-image: https://www.brunobernardes.com.br/wp-content/uploads/2021/12/Osteopatia-1080x720-1.jpg
+image: /blog/images/2021/12/Osteopatia-1080x720-1.jpg
 original_url: /como-e-a-primeira-consulta-online-de-rolfing/
 ---
-<figure class="wp-block-embed is-type-video is-provider-youtube wp-block-embed-youtube wp-embed-aspect-16-9 wp-has-aspect-ratio">
-<p>
-<iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="" frameborder="0" height="750" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/Oza7PLafmUg?feature=oembed&amp;wmode=opaque" title="Como é uma primeira consulta online nas sessões de Rolfing®?" width="422"></iframe>
-</p>
-</figure>
+
 
 Esta primeira consulta é o momento de nos conhecermos e saber como as sessões podem te ajudar a se sentir cada vez melhor no seu corpo. Ela tem duração de cerca de 30 a 40 minutos e falaremos sobre tudo que for importante para que nosso trabalho siga!
 

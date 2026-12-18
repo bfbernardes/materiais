@@ -5,7 +5,7 @@ date: 2015-02-25
 updated: 2015-11-07
 categories: ["Yoga", "Yoga e filosofia", "Yoga, ciência e saúde"]
 description: "Hatha Yoga, assim como qualquer atividade que se utiliza do corpo, expõe seus praticante a um risco que a meu ver deve ser calculado ante aos benefícios."
-image: https://www.brunobernardes.com.br/wp-content/uploads/2015/02/10394039_864137133644055_2239982497387418537_n.jpg
+image: /blog/images/2015/02/10394039_864137133644055_2239982497387418537_n.jpg
 original_url: /sobre-yoga-lesoes-e-acidentes/
 ---
 Como muitos alunos e amigos têm me perguntado sobre o incidente com o surfista brasileiro na última semana, estou aproveitando para ser um pouco mais abrangente sobre o assunto e falar um pouco sobre as lesões e os riscos da prática de yoga.

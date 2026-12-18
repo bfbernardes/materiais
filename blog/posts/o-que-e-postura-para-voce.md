@@ -5,7 +5,7 @@ date: 2017-11-26
 updated: 2017-11-29
 categories: ["Rolfing"]
 description: "Toque, percepção, coordenação. É onde o Rolfing acessa a melhora da postura e nos ajuda a nos relacionarmos melhor com a gravidade em nosso corpo."
-image: https://www.brunobernardes.com.br/wp-content/uploads/2017/11/dor-nas-costas.jpg
+image: /blog/images/2017/11/dor-nas-costas.jpg
 original_url: /o-que-e-postura-para-voce/
 ---
 ##### Como você se relaciona com seu corpo?

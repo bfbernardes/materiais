@@ -5,7 +5,7 @@ date: 2024-06-08
 updated: 2026-02-21
 categories: ["Rolfing"]
 description: "Venha ouvir a minha entrevista no Programa BandNews em forma, na Band FM."
-image: https://www.brunobernardes.com.br/wp-content/uploads/2023/11/ensaio_rolfing-9-scaled.jpg
+image: /blog/images/2023/11/ensaio_rolfing-9-scaled.jpg
 original_url: /rolfing-no-radio-bandnews-em-forma/
 ---
 <div class="section elementor-section elementor-top-section elementor-element elementor-element-5d24439 elementor-section-boxed elementor-section-height-default elementor-section-height-default" e-type="section" element_type="section" data-id="5d24439">

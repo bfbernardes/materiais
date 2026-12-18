@@ -5,7 +5,7 @@ date: 2020-07-19
 updated: 2026-02-22
 categories: ["Rolfing"]
 description: "Mônica Caspari, professora de Rolfing, disse uma vez que a \"gravidade é a fáscia do universo\". Apesar de não existir materialmente com estrutura de colágeno"
-image: https://www.brunobernardes.com.br/wp-content/uploads/2017/05/fases-lua-cheia-2017.jpg
+image: /blog/images/2017/05/fases-lua-cheia-2017.jpg
 original_url: /a-gravidade-e-a-postura-no-contexto-do-rolfing/
 ---
 por Bruno Bernardes, Rolfista Estrutural e Movimento, Professor de Yoga

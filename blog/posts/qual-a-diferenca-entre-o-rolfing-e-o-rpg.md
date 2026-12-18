@@ -5,12 +5,10 @@ date: 2021-12-17
 updated: 2026-02-21
 categories: ["Rolfing"]
 description: "O RPG é uma técnica bastante disseminada quando se fala em correção postural. Muitos confundem o método Rolfing® com o RPG. Saiba quais são as principais"
-image: https://www.brunobernardes.com.br/wp-content/uploads/2021/12/Curso-de-RPG-Reeducacao-Postural-Global-1200x600-1.jpg
+image: /blog/images/2021/12/Curso-de-RPG-Reeducacao-Postural-Global-1200x600-1.jpg
 original_url: /qual-a-diferenca-entre-o-rolfing-e-o-rpg/
 ---
-<figure class="alignright size-large is-resized">
-<a href="https://www.rolfing.vc/wp-content/uploads/2021/12/Curso-de-RPG-Reeducacao-Postural-Global-1200x600-1.jpg" rel="noopener" target="_blank"><img src="https://www.rolfing.vc/wp-content/uploads/2021/12/Curso-de-RPG-Reeducacao-Postural-Global-1200x600-1-1024x512.jpg" class="wp-image-4856" decoding="async" sizes="(max-width: 336px) 100vw, 336px" srcset="https://www.brunobernardes.com.br/wp-content/uploads/2021/12/Curso-de-RPG-Reeducacao-Postural-Global-1200x600-1-1024x512.jpg 1024w, https://www.brunobernardes.com.br/wp-content/uploads/2021/12/Curso-de-RPG-Reeducacao-Postural-Global-1200x600-1-600x300.jpg 600w, https://www.brunobernardes.com.br/wp-content/uploads/2021/12/Curso-de-RPG-Reeducacao-Postural-Global-1200x600-1-300x150.jpg 300w, https://www.brunobernardes.com.br/wp-content/uploads/2021/12/Curso-de-RPG-Reeducacao-Postural-Global-1200x600-1-768x384.jpg 768w, https://www.brunobernardes.com.br/wp-content/uploads/2021/12/Curso-de-RPG-Reeducacao-Postural-Global-1200x600-1.jpg 1200w" width="336" height="168" /></a>
-</figure>
+
 
 O RPG é uma técnica bastante disseminada quando se fala em correção postural. Muitos confundem o método Rolfing® com o RPG. Saiba quais são as principais diferenças entre eles.
 

@@ -5,7 +5,7 @@ date: 2017-08-17
 updated: 2017-11-29
 categories: ["Rolfing"]
 description: "Músicos são atletas de movimentos geralmente pequenos e extremamente precisos. Horas e horas de prática refinam as habilidades e moldam seus corpos ao redor de seus instrumentos musicais."
-image: https://www.brunobernardes.com.br/wp-content/uploads/2017/08/F19E34F4-91AC-47AA-BB58-798BE6D3344C.jpeg
+image: /blog/images/2017/08/F19E34F4-91AC-47AA-BB58-798BE6D3344C.jpeg
 original_url: /os-musicos-e-o-rolfing/
 ---
 Músicos são atletas de movimentos geralmente pequenos e extremamente precisos. Horas e horas de prática refinam as habilidades e moldam seus corpos ao redor de seus instrumentos musicais.

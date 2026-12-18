@@ -5,7 +5,7 @@ date: 2017-08-18
 updated: 2026-02-22
 categories: ["Rolfing"]
 description: "Este artigo foi desenvolvido através do trabalho pessoal feito com o autor e as conversas cheias de trocas de informações nas sessões realizadas, tanto de"
-image: https://www.brunobernardes.com.br/wp-content/uploads/2021/12/Osteopatia-1080x720-1.jpg
+image: /blog/images/2021/12/Osteopatia-1080x720-1.jpg
 original_url: /o-uso-da-voz-na-ampliacao-da-imagem-corporal-e-no-desenvolvimento-da-relacao-com-o-cliente/
 ---
 por Bruno Bernardes

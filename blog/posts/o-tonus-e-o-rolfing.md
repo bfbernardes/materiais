@@ -5,7 +5,7 @@ date: 2016-11-17
 updated: 2017-11-29
 categories: ["Rolfing"]
 description: "Nossa identidade não está apenas em nosso DNA. Ela está também na forma com que nos comportamos perante ao mundo interno e externo e, principalmente, na forma"
-image: https://www.brunobernardes.com.br/wp-content/uploads/2016/11/problemas-de-postura-caracteristicas-gerais-9.jpg
+image: /blog/images/2016/11/problemas-de-postura-caracteristicas-gerais-9.jpg
 original_url: /o-tonus-e-o-rolfing/
 ---
 Nossa identidade não está apenas em nosso DNA. Ela está também na forma com que nos comportamos perante ao mundo interno e externo e, principalmente, na forma como nos movemos. Realizamos centenas, talvez milhares de movimentos ao longo do nosso dia e isso é parte do que nos define como indivíduos.

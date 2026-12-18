@@ -5,7 +5,7 @@ date: 2014-06-12
 updated: 2015-11-07
 categories: ["Yoga, ciência e saúde"]
 description: "A Academia Americana de Oftalmologia resolveu testar a postura e descobriu que não é bem assim: 75 praticantes de yoga voluntários foram monitorados antes,"
-image: https://www.brunobernardes.com.br/wp-content/uploads/2014/06/salamba2.jpg
+image: /blog/images/2014/06/salamba2.jpg
 original_url: /pressao-ocular-e-posturas-invertidas-yoga/
 ---
 \[dropcap\]Há um mito entre alguns praticantes e profissionais da saúde de que as posturas invertidas, principalmente sirsasana, a invertida sobre a cabeça, a pressão interna do olho do praticante aumenta, pode causar glaucoma e por consequência procedimentos cirúrgicos para poder sanar o problema.

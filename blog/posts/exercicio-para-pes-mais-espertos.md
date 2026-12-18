@@ -20,5 +20,5 @@ Na segunda fase a bola está no centro do pé e na terceira a parte da frente do
 PS: tenho coordenação com os pés mas não tenho para fazer e segurar a camera. 😛
 
 
-<video class="wp-video-shortcode" controls="controls" height="360" id="video-2301-1" preload="metadata" width="640"><source src="http://www.centroviveka.com.br/wp-content/uploads/2017/08/21101808_165885827307177_4908990346215555072_n.mp4?_=1" type="video/mp4"/><a href="http://www.centroviveka.com.br/wp-content/uploads/2017/08/21101808_165885827307177_4908990346215555072_n.mp4" rel="noopener" target="_blank">http://www.centroviveka.com.br/wp-content/uploads/2017/08/21101808_165885827307177_4908990346215555072_n.mp4</a></video>
+
 

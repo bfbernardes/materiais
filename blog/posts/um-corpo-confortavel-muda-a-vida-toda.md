@@ -5,7 +5,7 @@ date: 2026-02-09
 updated: 2026-02-21
 categories: ["Rolfing"]
 description: "Quando a estrutura se organiza, pequenas escolhas ganham leveza e gestos que antes pareciam pesados começam a acontecer com naturalidade."
-image: https://www.brunobernardes.com.br/wp-content/uploads/2026/02/Captura-de-Tela-2026-02-09-as-15.05.14.png
+image: /blog/images/2026/02/Captura-de-Tela-2026-02-09-as-15.05.14.png
 original_url: /um-corpo-confortavel-muda-a-vida-toda/
 ---
 Quando o corpo encontra um pouco mais de conforto, muita coisa ao redor muda junto.

@@ -5,7 +5,7 @@ date: 2026-08-04
 updated: 2026-08-04
 categories: ["Sobre rolfing"]
 description: "Desde a primeira sessão de Rolfing já dá pra sentir mudanças, mas o número de sessões necessárias varia de acordo com o motivo que te trouxe até aqui."
-image: https://www.brunobernardes.com.br/wp-content/uploads/2025/06/ensaio_rolfing-35-scaled.jpg
+image: /blog/images/2025/06/ensaio_rolfing-35-scaled.jpg
 original_url: /quantas-sessoes-de-rolfing-voce-precisa/
 ---
 ## Quantas [sessões](https://www.brunobernardes.com.br/o-que-esperar-em-uma-primeira-sessao-de-rolfing/) de Rolfing são necessárias para ver resultado

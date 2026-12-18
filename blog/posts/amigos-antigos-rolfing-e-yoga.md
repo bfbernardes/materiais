@@ -5,10 +5,10 @@ date: 2013-08-20
 updated: 2015-11-07
 categories: ["Yoga", "Yoga, ciência e saúde"]
 description: "Rolfing e yoga se complementam mutuamente, melhorando a estrutura, equilíbrio e flexibilidade."
-image: https://www.brunobernardes.com.br/wp-content/uploads/2013/08/url.jpeg
+image: /blog/images/2013/08/url.jpeg
 original_url: /amigos-antigos-rolfing-e-yoga/
 ---
-<a href="http://centroviveka.hospedagemdesites.ws/wp-content/uploads/2013/08/Rolfing-before-and-after.jpg" rel="noopener" target="_blank"><img src="http://centroviveka.hospedagemdesites.ws/wp-content/uploads/2013/08/Rolfing-before-and-after-300x268.jpg" class="alignright size-medium wp-image-1247" decoding="async" sizes="(max-width: 300px) 100vw, 300px" srcset="https://www.brunobernardes.com.br/wp-content/uploads/2013/08/Rolfing-before-and-after-300x268.jpg 300w, https://www.brunobernardes.com.br/wp-content/uploads/2013/08/Rolfing-before-and-after.jpg 403w" width="300" height="268" alt="Rolfing before and after" /></a>Rolfing para quem não conhece, é um **método terapeutico** criado com o objetivo de proporcionar a **reintegração estrutural do corpo**. Através dessa terapêutica, a técnica é capaz de **eliminar dores**, **tratar lesões** e proporcionar um **corpo saudável** que se **movimente de forma natural**.
+Rolfing para quem não conhece, é um **método terapeutico** criado com o objetivo de proporcionar a **reintegração estrutural do corpo**. Através dessa terapêutica, a técnica é capaz de **eliminar dores**, **tratar lesões** e proporcionar um **corpo saudável** que se **movimente de forma natural**.
 
 Rolfing e yoga se **complementam mutuamente**, melhorando a estrutura, **equilíbrio** e **flexibilidade**. Sua desenvolvedora, **Ida Rolf, utilizou o yoga** para aprofundar a compreensão da estrutura humana. **Você já sabia que o Yoga influenciou o trabalho de Ida Rolf?**
 

@@ -5,7 +5,7 @@ date: 2026-07-20
 updated: 2026-07-20
 categories: ["Rolfing"]
 description: "O solado do seu tênis pode revelar como seu corpo se apoia no dia a dia. Entenda como o desgaste irregular do calçado está ligado à sua postura."
-image: https://www.brunobernardes.com.br/wp-content/uploads/2026/07/Captura-de-Tela-2026-07-20-as-08.12.23.png
+image: /blog/images/2026/07/Captura-de-Tela-2026-07-20-as-08.12.23.png
 original_url: /desgaste-do-tenis-e-postura-corporal/
 ---
 Repare da próxima vez: onde o seu tênis gasta primeiro? Parece uma pergunta boba, mas o solado funciona quase como um raio-x do jeito que o seu corpo se move no dia a dia.

@@ -5,10 +5,10 @@ date: 2016-11-17
 updated: 2017-11-29
 categories: ["Rolfing"]
 description: "Por definição, diafragma é qualquer membrana que separa uma cavidade de outra."
-image: https://www.brunobernardes.com.br/wp-content/uploads/2016/11/Screen-Shot-2016-11-17-at-13.34.55.png
+image: /blog/images/2016/11/Screen-Shot-2016-11-17-at-13.34.55.png
 original_url: /o-diafragma-e-o-rolfing/
 ---
-<img src="http://www.centroviveka.com.br/wp-content/uploads/2016/11/Screen-Shot-2016-11-17-at-13.34.55-214x300.png" class="size-medium wp-image-2124" aria-describedby="caption-attachment-2124" decoding="async" sizes="(max-width: 214px) 100vw, 214px" srcset="https://www.brunobernardes.com.br/wp-content/uploads/2016/11/Screen-Shot-2016-11-17-at-13.34.55-214x300.png 214w, https://www.brunobernardes.com.br/wp-content/uploads/2016/11/Screen-Shot-2016-11-17-at-13.34.55.png 334w" width="214" height="300" alt="Diafragma visto de baixo" />
+
 
 Diafragma visto de baixo
 
@@ -18,7 +18,7 @@ O diafragma respiratório é descrito como um músculo delgado e achatado, que s
 
 Seu centro é fibroso, enquanto as partes mais periféricas são musculares e podemos dividí-lo em 4 porções: esternal, costal, lombar e o tendão central. A porção esternal insere-se na parte interna do processo xifóide, a parte costal insere-se na parte interna da 7a. a 12a. costelas e essas inserções se alternam com as inserções dos transversos abdominais, estrutura bastante importante na estabilização abdominal.
 
-<img src="http://www.centroviveka.com.br/wp-content/uploads/2016/11/Screen-Shot-2016-11-17-at-13.40.45-300x274.png" class="wp-image-2126" aria-describedby="caption-attachment-2126" decoding="async" sizes="(max-width: 240px) 100vw, 240px" srcset="https://www.brunobernardes.com.br/wp-content/uploads/2016/11/Screen-Shot-2016-11-17-at-13.40.45-300x274.png 300w, https://www.brunobernardes.com.br/wp-content/uploads/2016/11/Screen-Shot-2016-11-17-at-13.40.45.png 302w" width="240" height="219" alt="Pilares do Diafragma" />
+
 
 Pilares do Diafragma
 
@@ -28,7 +28,7 @@ Campignion conta que em suas dissecções é bem claro a ligação da fáscia do
 
 Os órgãos abdominais são “segurados” pelo diafragma por alguns ligamentos suspensores: o frenogástrico para o estômago, o falciforme para o fígado e os frenocólicos que sustentam os intestinos.
 
-<img src="http://www.centroviveka.com.br/wp-content/uploads/2016/11/Screen-Shot-2016-11-17-at-13.41.36-300x189.png" class="wp-image-2127 size-medium" aria-describedby="caption-attachment-2127" decoding="async" sizes="(max-width: 300px) 100vw, 300px" srcset="https://www.brunobernardes.com.br/wp-content/uploads/2016/11/Screen-Shot-2016-11-17-at-13.41.36-300x189.png 300w, https://www.brunobernardes.com.br/wp-content/uploads/2016/11/Screen-Shot-2016-11-17-at-13.41.36.png 361w" width="300" height="189" alt="Inserções da fáscia endotorácica" />
+
 
 Inserções da fáscia endotorácica
 
@@ -63,7 +63,7 @@ RICHARDSON, 1999, citado no artigo de Aline Newton em 2004, relata que o múscul
 
 Podemos observar esta influência quando tossimos ou temos qualquer outra alteração no nosso diafragma, o assoalho pélvico também recebe mudanças (BORDONI, 2013), influência muito importante pensando na continência urinária e sua influência quando tossimos ou mesmo respiramos, sem falar dos vários nervos como o frênico e o vago que passam ou têm terminações ligadas diretamente ao diafragma que podem influenciar diversas funções do nosso sistema nervoso, como causar refluxo ou problemas de deglutição (MULLIN, 2016) enquanto a relação com a boca pode causar problemas respiratórios ou disfunções temporo-mandibulares.
 
-<img src="http://www.centroviveka.com.br/wp-content/uploads/2016/11/Screen-Shot-2016-11-17-at-13.42.35-300x179.png" class="wp-image-2128" aria-describedby="caption-attachment-2128" decoding="async" sizes="(max-width: 399px) 100vw, 399px" srcset="https://www.brunobernardes.com.br/wp-content/uploads/2016/11/Screen-Shot-2016-11-17-at-13.42.35-300x179.png 300w, https://www.brunobernardes.com.br/wp-content/uploads/2016/11/Screen-Shot-2016-11-17-at-13.42.35-600x358.png 600w, https://www.brunobernardes.com.br/wp-content/uploads/2016/11/Screen-Shot-2016-11-17-at-13.42.35.png 660w" width="399" height="238" alt="Cavidades do Tronco" />
+
 
 Cavidades do Tronco
 

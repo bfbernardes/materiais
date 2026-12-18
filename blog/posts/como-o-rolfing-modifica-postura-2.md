@@ -5,7 +5,7 @@ date: 2017-12-21
 updated: 2026-06-09
 categories: ["Home"]
 description: "Toque, percepção, coordenação. Estes são os três meios de entrada que o Rolfing utilizada para que seu corpo se modifique, se relacione melhor com a gravidade e faz com que esta mudança seja duradoura."
-image: https://www.brunobernardes.com.br/wp-content/uploads/2017/05/Titulo-4.png
+image: /blog/images/2017/05/Titulo-4.png
 original_url: /como-o-rolfing-modifica-postura-2/
 ---
 ##### Por que o processo de Rolfing® é tão eficiente e duradouro?

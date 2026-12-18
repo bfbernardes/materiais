@@ -5,7 +5,7 @@ date: 2026-02-09
 updated: 2026-02-16
 categories: ["Rolfing"]
 description: "As sessões pontuais de Rolfing oferecem clareza e espaço para seu corpo. Inicie seu processo de cuidado agora mesmo."
-image: https://www.brunobernardes.com.br/wp-content/uploads/2026/02/Captura-de-Tela-2026-02-09-as-15.06.04.png
+image: /blog/images/2026/02/Captura-de-Tela-2026-02-09-as-15.06.04.png
 original_url: /sessoes-pontuais-um-cuidado-possivel-mesmo-com-pouco-tempo/
 ---
 Muita gente adia o cuidado porque imagina que só vale a pena começar quando a rotina “acalmar”.

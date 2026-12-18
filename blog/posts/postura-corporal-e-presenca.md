@@ -5,7 +5,7 @@ date: 2026-07-20
 updated: 2026-07-20
 categories: ["Rolfing"]
 description: "Descubra como a postura corporal afeta sua comunicação e presença no dia a dia. Entenda o papel do Rolfing® na postura corporal e presença."
-image: https://www.brunobernardes.com.br/wp-content/uploads/2026/07/Captura-de-Tela-2026-07-20-as-08.08.29.png
+image: /blog/images/2026/07/Captura-de-Tela-2026-07-20-as-08.08.29.png
 original_url: /postura-corporal-e-presenca/
 ---
 <div class="section elementor-section elementor-top-section elementor-element elementor-element-26791f07 elementor-section-boxed elementor-section-height-default elementor-section-height-default" e-type="section" element_type="section" data-id="26791f07">

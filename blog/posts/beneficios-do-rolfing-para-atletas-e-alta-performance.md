@@ -5,7 +5,7 @@ date: 2026-04-14
 updated: 2026-04-14
 categories: ["Rolfing"]
 description: "O esporte de alto rendimento exige movimentos repetitivos, cargas intensas e padrões posturais que, ao longo do tempo, criam compensações, encurtamentos e"
-image: https://www.brunobernardes.com.br/wp-content/uploads/2021/12/Ensaio_AnaCris_2024-7-scaled.jpg
+image: /blog/images/2021/12/Ensaio_AnaCris_2024-7-scaled.jpg
 original_url: /beneficios-do-rolfing-para-atletas-e-alta-performance/
 ---
 ### O Rolfing oferece aos atletas uma forma de ganhar eficiência de movimento, prevenir lesões e sustentar alta performance com menos desgaste físico ao realinhar o corpo em relação à gravidade e otimizar o uso de energia.
@@ -22,7 +22,7 @@ O esporte de alto rendimento exige movimentos repetitivos, cargas intensas e pad
 - Melhora da coordenação motora e da sinergia entre segmentos corporais (pé–joelho–quadril–tronco–braços).
 - Otimização da postura estática e dinâmica, favorecendo técnica mais limpa em corrida, salto, arremesso, etc.
 - Aumento da percepção corporal (propriocepção), importante para ajustes finos de gesto esportivo.
-- Melhora da respiração e do padrão de sono, fatores diretamente ligados à recuperação e desempenho.<a href="https://rolfing.com.br/rolfing-melhora-performance-esportiva/" rel="noreferrer noopener" target="_blank"></a>
+- Melhora da respiração e do padrão de sono, fatores diretamente ligados à recuperação e desempenho.
 
 ## Efeitos sobre a performance
 

@@ -5,7 +5,7 @@ date: 2015-06-17
 updated: 2017-03-16
 categories: ["Yoga", "Yoga, ciência e saúde"]
 description: "Yoga é por definição terapêutico. Nos Yoga Sutras de Patanjali, diz-se que:"
-image: https://www.brunobernardes.com.br/wp-content/uploads/2015/06/yoga_therapy_4973.jpg
+image: /blog/images/2015/06/yoga_therapy_4973.jpg
 original_url: /yoga-terapia-uso-de-props-na-pratica/
 ---
 ###### Texto de Marla Apt traduzido e adaptado, link original: featheredpipe.com
