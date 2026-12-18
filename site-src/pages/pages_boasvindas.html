@@ -1,0 +1,346 @@
+<link rel="canonical" href="https://www.brunobernardes.com.br/pages/boasvindas/">
+<!-- ============================================================
+  BOAS-VINDAS · Bruno Bernardes · Rolfing®
+  HTML autocontido (CSS escopado em .bb-bv) para colar num widget
+  "HTML" do Elementor. Fonte: Raleway (Google Fonts).
+  Design system: Bruno Bernardes (Kit de Marca v3)
+============================================================ -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Raleway:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+.bb-bv{
+  /* tokens do design system */
+  --creme:#FFF1EA; --marrom:#463A2E; --musgo:#323D00;
+  --caramelo:#C28046; --caramelo-escuro:#5A4029;
+  --terracota:#BF4751; --verde:#5A6D5A;
+  --bege:#B5A18C; --bege-claro:#DFC5A4;
+  --raio:12px;
+  --sombra-suave:0 4px 20px -4px rgba(50,61,0,.08);
+  --sombra-media:0 8px 30px -6px rgba(50,61,0,.14);
+
+  font-family:"Raleway",system-ui,sans-serif;
+  font-weight:500;
+  color:var(--marrom);
+  background:var(--creme);
+  line-height:1.6;
+  width:100%;
+  -webkit-font-smoothing:antialiased;
+}
+.bb-bv *,.bb-bv *::before,.bb-bv *::after{box-sizing:border-box}
+.bb-bv h1,.bb-bv h2,.bb-bv h3,.bb-bv p{margin:0;padding:0;font-family:inherit}
+.bb-bv a{text-decoration:none;color:inherit}
+.bb-bv svg{display:block;flex-shrink:0}
+.bb-bv .bb-wrap{max-width:1152px;margin:0 auto;padding:0 20px}
+
+/* ---------- Hero ---------- */
+.bb-bv .bb-hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,rgba(50,61,0,.05) 0%,rgba(181,161,140,.16) 100%);
+  border-bottom:1px solid rgba(181,161,140,.45);
+}
+.bb-bv .bb-topo{position:absolute;right:-140px;top:-120px;width:520px;height:520px;pointer-events:none;opacity:.55}
+.bb-bv .bb-hero-in{position:relative;max-width:768px;margin:0 auto;padding:72px 20px;animation:bbFade .7s ease both}
+.bb-bv .bb-h1{font-size:clamp(44px,7vw,66px);line-height:1.05;font-weight:800;color:var(--musgo);margin-bottom:24px}
+.bb-bv .bb-lead{font-size:clamp(19px,2.4vw,22px);line-height:1.5;font-weight:500;color:var(--marrom)}
+.bb-bv .bb-hero p.bb-sec{margin-top:24px;font-size:17px;color:var(--marrom)}
+.bb-bv .bb-hero p.bb-sign{margin-top:32px;font-size:22px;font-weight:700;color:var(--musgo)}
+
+/* ---------- Conteúdo ---------- */
+.bb-bv .bb-main{padding:56px 0 24px}
+.bb-bv .bb-stack{display:flex;flex-direction:column;gap:48px}
+.bb-bv .bb-title{display:flex;align-items:center;gap:12px;margin-bottom:32px}
+.bb-bv .bb-title svg{width:32px;height:32px;color:var(--caramelo)}
+.bb-bv .bb-title h2{font-size:clamp(28px,4vw,38px);font-weight:800;line-height:1.1;color:var(--musgo)}
+.bb-bv .bb-grid{display:grid;gap:24px;grid-template-columns:1fr}
+
+/* ---------- Card base ---------- */
+.bb-bv .bb-card{
+  background:linear-gradient(to bottom,#FFFFFF 0%,#FFF9F5 100%);
+  border:1px solid rgba(223,197,164,.7);
+  border-radius:var(--raio);
+  box-shadow:var(--sombra-suave);
+  padding:24px;
+  transition:box-shadow .3s ease,transform .3s ease;
+}
+.bb-bv .bb-card:hover{box-shadow:var(--sombra-media)}
+.bb-bv .bb-card.bb-lift:hover{transform:scale(1.02)}
+.bb-bv .bb-info{animation:bbFade .7s ease both}
+
+/* ---------- Endereços ---------- */
+.bb-bv .bb-addr{animation:bbSlide .6s ease both;display:flex;flex-direction:column}
+.bb-bv .bb-addr .bb-btn{margin-top:auto}
+.bb-bv .bb-addr .bb-row:last-of-type{margin-bottom:20px}
+.bb-bv .bb-addr:nth-child(2){animation-delay:.1s}
+.bb-bv .bb-addr:nth-child(3){animation-delay:.2s}
+.bb-bv .bb-addr h3{font-size:21px;font-weight:800;color:var(--musgo);margin-bottom:16px}
+.bb-bv .bb-row{display:flex;align-items:flex-start;gap:12px;margin-bottom:16px}
+.bb-bv .bb-row svg{width:20px;height:20px;margin-top:3px;color:var(--caramelo)}
+.bb-bv .bb-row.bb-park svg{color:var(--bege)}
+.bb-bv .bb-row p{font-size:16px;color:var(--marrom)}
+.bb-bv .bb-row.bb-park p{font-size:14.5px;color:var(--marrom);opacity:.85}
+
+/* ---------- Botão ---------- */
+.bb-bv .bb-btn{
+  display:flex;align-items:center;justify-content:center;
+  width:100%;height:42px;margin-top:8px;
+  font-size:14px;font-weight:700;color:var(--musgo);
+  background:transparent;
+  border:1px solid rgba(194,128,70,.55);border-radius:10px;
+  transition:background .25s ease,border-color .25s ease;
+}
+.bb-bv .bb-btn:hover{background:rgba(194,128,70,.12);border-color:var(--caramelo)}
+.bb-bv a:focus-visible{outline:3px solid var(--terracota);outline-offset:3px;border-radius:10px}
+
+/* ---------- Blocos informativos ---------- */
+.bb-bv .bb-block{padding:22px}
+.bb-bv .bb-head{display:flex;align-items:center;gap:16px;margin-bottom:16px}
+.bb-bv .bb-chip{
+  width:48px;height:48px;border-radius:14px;
+  display:flex;align-items:center;justify-content:center;
+  background:rgba(194,128,70,.18);color:var(--caramelo-escuro);
+}
+.bb-bv .bb-chip svg{width:24px;height:24px}
+.bb-bv .bb-head h2{font-size:clamp(22px,3vw,30px);font-weight:800;line-height:1.15;color:var(--musgo)}
+.bb-bv .bb-text{display:flex;flex-direction:column;gap:16px;font-size:17px;line-height:1.65;color:var(--marrom)}
+.bb-bv .bb-text strong{font-weight:800;color:var(--musgo)}
+.bb-bv .bb-text .bb-em{font-weight:700;color:var(--musgo)}
+.bb-bv .bb-routine{border-color:rgba(194,128,70,.5)}
+
+/* ---------- Avisos ---------- */
+.bb-bv .bb-alert{padding:16px 18px;border-radius:8px;border-left:4px solid}
+.bb-bv .bb-alert .bb-q{font-weight:800;color:var(--musgo);margin-bottom:8px}
+.bb-bv .bb-alert.bb-a1{background:rgba(191,71,81,.07);border-color:var(--terracota)}
+.bb-bv .bb-alert.bb-a2{background:rgba(90,109,90,.09);border-color:var(--verde)}
+
+/* ---------- Materiais ---------- */
+.bb-bv .bb-mat{display:block;height:100%}
+.bb-bv .bb-mat .bb-card{height:100%;cursor:pointer}
+.bb-bv .bb-mat-in{display:flex;align-items:flex-start;gap:16px}
+.bb-bv .bb-mat .bb-chip{transition:transform .3s ease;flex-shrink:0}
+.bb-bv .bb-mat:hover .bb-chip{transform:scale(1.1)}
+.bb-bv .bb-mat-top{display:flex;align-items:center;gap:8px;margin-bottom:8px}
+.bb-bv .bb-mat h3{font-size:19px;font-weight:800;color:var(--musgo)}
+.bb-bv .bb-mat .bb-ext{width:16px;height:16px;color:var(--bege);transition:color .25s ease}
+.bb-bv .bb-mat:hover .bb-ext{color:var(--caramelo)}
+.bb-bv .bb-mat p{font-size:14.5px;color:var(--marrom);opacity:.88}
+
+/* ---------- Rodapé ---------- */
+.bb-bv .bb-foot{margin-top:72px;border-top:1px solid rgba(181,161,140,.5);padding:32px 20px;text-align:center;font-size:14px;color:var(--marrom);opacity:.85}
+
+/* ---------- Animações ---------- */
+@keyframes bbFade{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@keyframes bbSlide{from{opacity:0;transform:translateX(-20px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){
+  .bb-bv *{animation:none!important;transition:none!important}
+}
+
+/* ---------- Responsivo ---------- */
+@media (min-width:768px){
+  .bb-bv .bb-grid{grid-template-columns:repeat(3,1fr)}
+  .bb-bv .bb-grid4{grid-template-columns:repeat(2,1fr)}
+  .bb-bv .bb-hero-in{padding:104px 20px}
+  .bb-bv .bb-main{padding:64px 0 24px}
+  .bb-bv .bb-block{padding:32px}
+}
+</style>
+
+<div class="bb-bv">
+
+  <!-- HERO -->
+  <header class="bb-hero">
+    <svg class="bb-topo" viewBox="0 0 520 520" fill="none" stroke="#B5A18C" stroke-width="2" aria-hidden="true">
+      <path d="M260 40c96-8 190 52 214 150 22 92-24 190-112 232-98 46-224 14-282-76C32 266 52 150 128 92c38-29 82-48 132-52z"/>
+      <path d="M262 84c78-6 150 42 168 120 17 74-20 150-90 184-78 38-176 12-222-60-44-70-30-164 34-212 30-23 70-31 110-32z"/>
+      <path d="M262 128c60-4 112 32 124 92 12 56-16 114-68 138-60 28-136 8-168-46-32-52-20-122 28-156 24-17 52-26 84-28z"/>
+      <path d="M262 172c42-2 76 22 84 62 8 38-12 78-48 92-42 16-94 2-114-34-20-34-10-82 24-102 16-10 34-16 54-18z"/>
+      <path d="M262 216c24 0 42 14 46 36 4 22-8 44-30 50-24 8-52-2-62-22-10-20-2-46 18-56 8-5 18-8 28-8z"/>
+    </svg>
+    <div class="bb-hero-in">
+      <h1 class="bb-h1">Olá!</h1>
+      <p class="bb-lead">Estou muito feliz que trabalharemos juntos para encontrarmos mais conforto no seu corpo e podermos fazer dele um lugar cada vez melhor para se habitar.</p>
+      <p class="bb-sec">Neste material você encontrará um pequeno resumo do que falamos na sua primeira consulta, dúvidas sobre o trabalho e alguns materiais que podem ser úteis.</p>
+      <p class="bb-sign">Um forte abraço!</p>
+    </div>
+  </header>
+
+  <main class="bb-main">
+    <div class="bb-wrap">
+      <div class="bb-stack">
+
+        <!-- ENDEREÇOS -->
+        <section>
+          <div class="bb-title">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>
+            <h2>Endereços</h2>
+          </div>
+          <div class="bb-grid">
+
+            <div class="bb-card bb-lift bb-addr">
+              <h3>Market Place</h3>
+              <div class="bb-row">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>
+                <p>Avenida Chucri Zaidan, 940 - Torre II - 3º andar</p>
+              </div>
+              <div class="bb-row bb-park">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><path d="M9 17h6"/><circle cx="17" cy="17" r="2"/></svg>
+                <p>Estacionamento no Shopping, seguir pelo corredor da Loja Mundo Verde no Piso Térreo.</p>
+              </div>
+              <a class="bb-btn" href="https://www.google.com/maps/search/?api=1&query=Avenida+Chucri+Zaidan+940+S%C3%A3o+Paulo" target="_blank" rel="noopener noreferrer">Ver no Google Maps</a>
+            </div>
+
+            <div class="bb-card bb-lift bb-addr">
+              <h3>Moema</h3>
+              <div class="bb-row">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>
+                <p>Av. dos Carinás, 185 - 2º andar</p>
+              </div>
+              <div class="bb-row bb-park">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><path d="M9 17h6"/><circle cx="17" cy="17" r="2"/></svg>
+                <p>Estacionamento ao lado do número 180.</p>
+              </div>
+              <a class="bb-btn" href="https://www.google.com/maps/search/?api=1&query=Avenida+dos+Carin%C3%A1s+185+S%C3%A3o+Paulo" target="_blank" rel="noopener noreferrer">Ver no Google Maps</a>
+            </div>
+
+            <div class="bb-card bb-lift bb-addr">
+              <h3>Vila Madalena</h3>
+              <div class="bb-row">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>
+                <p>Rua Harmonia, 1323 - Loja 02</p>
+              </div>
+              <div class="bb-row bb-park">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><path d="M9 17h6"/><circle cx="17" cy="17" r="2"/></svg>
+                <p>Estacionamento no subsolo do prédio.</p>
+              </div>
+              <a class="bb-btn" href="https://www.google.com/maps/search/?api=1&query=Rua+Harmonia+1323+S%C3%A3o+Paulo" target="_blank" rel="noopener noreferrer">Ver no Google Maps</a>
+            </div>
+
+          </div>
+        </section>
+
+        <!-- O TOTEM -->
+        <div class="bb-card bb-block bb-info">
+          <div class="bb-head">
+            <div class="bb-chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="20" x="5" y="2" rx="2" ry="2"/><path d="M12 18h.01"/></svg></div>
+            <h2>O Totem</h2>
+          </div>
+          <div class="bb-text">
+            <p>O totem que fica nos andares dos consultórios serve tanto para você informar que chegou quanto para pagamentos com cartão na saída. Só seguir os passos de cada uma das funções.</p>
+          </div>
+        </div>
+
+        <!-- O QUE VESTIR -->
+        <div class="bb-card bb-block bb-info">
+          <div class="bb-head">
+            <div class="bb-chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.38 3.46 16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.47a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.47a2 2 0 0 0-1.34-2.23z"/></svg></div>
+            <h2>O que vestir nas sessões?</h2>
+          </div>
+          <div class="bb-text">
+            <p>Para mim, quanto mais o corpo estiver livre para ser tocado, melhor. Algumas pessoas apenas ficam de roupa íntima que já estavam e outras preferem trazer roupas de banho ou shorts e um top de academia.</p>
+            <p class="bb-em">O que for mais confortável para você é como vamos trabalhar!</p>
+          </div>
+        </div>
+
+        <!-- ROTINA -->
+        <div class="bb-card bb-block bb-info bb-routine">
+          <div class="bb-head">
+            <div class="bb-chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/></svg></div>
+            <h2>A rotina nas sessões</h2>
+          </div>
+          <div class="bb-text">
+            <p>As sessões são um pouco parecidas quando falamos sobre começo, meio e fim.</p>
+            <p>Conversamos sobre você, como você passou nos últimos dias e seguimos para a chamada <strong>leitura corporal</strong>, ela é importante para se perceber como está o corpo antes de trabalharmos, como uma fotografia inicial. Ela é feita tanto em pé, na estática, quanto em movimento, caminhando.</p>
+            <p>Em seguida, baseados nas nossas percepções (mas principalmente a sua), vamos fazer o trabalho necessário para aprimorar o que foi visto e o que temos como objetivos para aquela sessão. Algumas vezes deitado na maca, outras não.</p>
+            <p>Depois, fazemos como no início, uma leitura corporal para ver o que pode ter se modificado e como se modificou.</p>
+            <p class="bb-em">Algumas orientações para os próximos dias e finalizamos!</p>
+          </div>
+        </div>
+
+        <!-- AVISOS -->
+        <div class="bb-card bb-block bb-info">
+          <div class="bb-head">
+            <div class="bb-chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" x2="12" y1="8" y2="12"/><line x1="12" x2="12.01" y1="16" y2="16"/></svg></div>
+            <h2>Avisos importantes</h2>
+          </div>
+          <div class="bb-text">
+            <div class="bb-alert bb-a1">
+              <p class="bb-q">Caso você fique doente ou com alguma indisposição forte:</p>
+              <p>Cancele a sessão o quanto antes. Seu corpo já estará bastante ocupado tentando se recuperar e não irá assimilar nada das sessões. O melhor será descansar e se recuperar.</p>
+            </div>
+            <div class="bb-alert bb-a2">
+              <p class="bb-q">Se você se machucar ou tiver alguma dor:</p>
+              <p>Não hesite em entrar em contato! Muitas vezes um simples truque para acordar partes do corpo pode amenizar sintomas. Me chame!</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- MATERIAIS -->
+        <section>
+          <div class="bb-title">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></svg>
+            <h2>Materiais úteis</h2>
+          </div>
+          <div class="bb-grid bb-grid4">
+
+            <a class="bb-mat" href="https://materiais.brunobernardes.com.br/biblioteca/" target="_blank" rel="noopener noreferrer">
+              <div class="bb-card bb-lift">
+                <div class="bb-mat-in">
+                  <div class="bb-chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></svg></div>
+                  <div>
+                    <div class="bb-mat-top"><h3>Biblioteca</h3>
+                      <svg class="bb-ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg></div>
+                    <p>Coletânea de materiais sobre Rolfing®, cada uma das sessões, dicas de compras e atividades de movimento.</p>
+                  </div>
+                </div>
+              </div>
+            </a>
+
+            <a class="bb-mat" href="https://www.rolfingcombruno.com.br/category/rolfing/" target="_blank" rel="noopener noreferrer">
+              <div class="bb-card bb-lift">
+                <div class="bb-mat-in">
+                  <div class="bb-chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg></div>
+                  <div>
+                    <div class="bb-mat-top"><h3>Blog</h3>
+                      <svg class="bb-ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg></div>
+                    <p>Textos maiores com explicações sobre diversos assuntos relacionados ao trabalho corporal.</p>
+                  </div>
+                </div>
+              </div>
+            </a>
+
+            <a class="bb-mat" href="https://www.youtube.com/@brunobernardes-mov" target="_blank" rel="noopener noreferrer">
+              <div class="bb-card bb-lift">
+                <div class="bb-mat-in">
+                  <div class="bb-chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17"/><path d="m10 15 5-3-5-3z"/></svg></div>
+                  <div>
+                    <div class="bb-mat-top"><h3>Youtube</h3>
+                      <svg class="bb-ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg></div>
+                    <p>Vídeos de atividades e outros assuntos para complementar seu conhecimento.</p>
+                  </div>
+                </div>
+              </div>
+            </a>
+
+            <a class="bb-mat" href="https://www.instagram.com/brunobernardes.mov" target="_blank" rel="noopener noreferrer">
+              <div class="bb-card bb-lift">
+                <div class="bb-mat-in">
+                  <div class="bb-chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg></div>
+                  <div>
+                    <div class="bb-mat-top"><h3>Instagram</h3>
+                      <svg class="bb-ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg></div>
+                    <p>Conteúdos curtos sobre movimento e Rolfing® para acompanhar o dia a dia.</p>
+                  </div>
+                </div>
+              </div>
+            </a>
+
+          </div>
+        </section>
+
+      </div>
+    </div>
+  </main>
+
+  <footer class="bb-foot">© 2026 Bruno Bernardes · Rolfing®</footer>
+</div>

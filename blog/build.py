@@ -405,10 +405,72 @@ write(f"{ROOT}/sobre-bruno-bernardes/index.html", site_page("Sobre Bruno Bernard
       "Rolfista, especialista em Fisiologia e Biomecânica do aparelho locomotor e educador do movimento há mais de 15 anos.", f"{ROOT}/sobre-bruno-bernardes/", sobre, "sobre"))
 shutil.copytree(os.path.join(HERE, "..", "site-src", "img"), os.path.join(OUT, "img"))
 
+# ---------- landings (HTML pronto), agendar, redirecionamentos, 404 ----------
+SRC = os.path.join(HERE, "..", "site-src")
+NOINDEX = '<meta name="robots" content="noindex,nofollow">'
+
+
+def put_html(path, html_text):
+    if TEST and "noindex" not in html_text:
+        html_text = re.sub(r"(<head[^>]*>)", r"\1" + NOINDEX, html_text, count=1, flags=re.I) if "<head" in html_text.lower() \
+            else NOINDEX + html_text
+    write(path, html_text)
+
+
+LANDINGS = ["rolfing", "mapadafascia", "jornada", "yogaterapia", "kuruntha", "transforme"]
+for lp in LANDINGS:
+    t = open(os.path.join(SRC, "pages", lp + ".html"), encoding="utf-8").read()
+    put_html(f"{ROOT}/{lp}/index.html", t)
+    asd = os.path.join(SRC, "pages-assets", lp)
+    if os.path.isdir(asd):
+        shutil.copytree(asd, os.path.join(OUT, lp, "assets"), dirs_exist_ok=True)
+
+bv = open(os.path.join(SRC, "pages", "pages_boasvindas.html"), encoding="utf-8").read()
+if "<html" not in bv.lower():
+    bv = ('<!DOCTYPE html>\n<html lang="pt-BR"><head><meta charset="utf-8">'
+          '<meta name="viewport" content="width=device-width,initial-scale=1">'
+          '<title>Boas-vindas | Bruno Bernardes</title><meta name="robots" content="noindex">'
+          '<style>body{margin:0}</style></head><body>\n' + bv + "\n</body></html>")
+put_html(f"{ROOT}/pages/boasvindas/index.html", bv)
+
+
+def redirect(frm, to):
+    write(f"{ROOT}{frm}index.html", f'<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8">'
+          f'<title>Redirecionando…</title><meta name="robots" content="noindex">'
+          f'<link rel="canonical" href="{to}"><meta http-equiv="refresh" content="0;url={to}"></head>'
+          f'<body><p><a href="{to}">Continuar</a></p></body></html>')
+
+
+redirect("/boasvindas/", f"{SITE}/pages/boasvindas/")
+redirect("/biblioteca/", "https://materiais.brunobernardes.com.br/biblioteca/")
+redirect("/pages/biblioteca/", "https://materiais.brunobernardes.com.br/biblioteca/")
+
+AG_URL = ("https://brunobernardes-izv.healthoffices.com.br/agendamento?ajs_aid=a2d4e457-8d71-473a-a0d9-c7155b5e1d9a"
+          "&codUsuario=10589&utm_campaign=7gXRiU&utm_content=link_agendamento_campanha&utm_medium=compartilhamento")
+agendar = f"""<main class="wide"><h1>Agendar</h1>
+<p>Para agendar nossa <strong>primeira consulta online</strong>, selecione <strong>consultório virtual</strong> e escolha a primeira consulta.</p>
+<p><strong>Se já nos conhecemos</strong>, selecione o <strong>local para nossa sessão</strong> e escolha as opções de horário!</p>
+<p>Caso precise de mais informações, <a href="{SITE}/rolfing/">clique aqui</a>.</p>
+<iframe src="{esc(AG_URL)}" title="Agenda" width="100%" height="700" style="border:0;border-radius:12px;background:#fff" loading="lazy"></iframe></main>"""
+write(f"{ROOT}/agendar/index.html", page("Agendar | Bruno Bernardes", "Agende sua sessão de Rolfing.", f"{ROOT}/agendar/", agendar, current="atendimento"))
+
+nf = '<main><h1>Página não encontrada</h1><p>O endereço que você abriu não existe mais. Veja os textos do blog ou volte ao início.</p><p><a class="btn" href="%s/blog/">Ver os textos</a></p></main>' % BASE
+write("404.html", page("Página não encontrada | Bruno Bernardes", "Página não encontrada.", "/404.html", nf, current="conteudo"))
+if not TEST:
+    write(".htaccess", """ErrorDocument 404 /404.html
+Options -Indexes
+RewriteEngine On
+RewriteRule ^category/ /blog/ [R=301,L]
+RewriteRule ^tag/ /blog/ [R=301,L]
+RewriteRule ^depoimentos-rolfing/?$ /rolfing/ [R=301,L]
+RewriteRule ^perguntas-e-respostas-sobre-rolfing/?$ /rolfing/ [R=301,L]
+RewriteRule ^(rolfing-antiga|mapadafascia-antiga|yogaterapia-antiga|jornada-antiga|transforme-antiga)/?$ /cursos/ [R=301,L]
+""")
+
 # ---------- busca, sitemap, feed, robots ----------
 write("blog/search.json", json.dumps([{"t": p["title"], "d": p.get("description") or "", "u": f"{BASE}/{p['slug']}/",
                                        "c": pt_date(p["date"])} for p in posts], ensure_ascii=False))
-urls = [f"{DOMAIN}{ROOT}/", f"{DOMAIN}{ROOT}/cursos/", f"{DOMAIN}{ROOT}/sobre-bruno-bernardes/", f"{DOMAIN}{BASE}/blog/"] + [f"{DOMAIN}{BASE}/blog/categoria/{s}/" for s in cats] + \
+urls = [f"{DOMAIN}{ROOT}/{x}/" for x in LANDINGS + ["agendar"]] + [f"{DOMAIN}{ROOT}/", f"{DOMAIN}{ROOT}/cursos/", f"{DOMAIN}{ROOT}/sobre-bruno-bernardes/", f"{DOMAIN}{BASE}/blog/"] + [f"{DOMAIN}{BASE}/blog/categoria/{s}/" for s in cats] + \
        [f"{DOMAIN}{BASE}/{p['slug']}/" for p in posts]
 write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
       "\n".join(f"<url><loc>{u}</loc></url>" for u in urls) + "\n</urlset>")
