@@ -10,7 +10,7 @@ original_url: /qual-a-diferenca-entre-o-rolfing-e-o-rpg/
 ---
 
 
-O RPG é uma técnica bastante disseminada quando se fala em correção postural. Muitos confundem o método Rolfing® com o RPG. Saiba quais são as principais diferenças entre eles.
+O RPG é uma técnica bastante disseminada quando se fala em correção postural. Muitos confundem o método [Rolfing®](/rolfing/) com o RPG. Saiba quais são as principais diferenças entre eles.
 
 O Rolfing® e o RPG (Reeducação Postural Global) tem objetivos semelhantes, como corrigir a postura e aliviar as tensões e dores, porém a aplicação de cada método tem peculiaridades bastante diferentes. 
 

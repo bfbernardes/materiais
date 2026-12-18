@@ -62,7 +62,7 @@ O pé varo – Alto e rígido que tem preferência para a inversão, geralmente 
 
 Valgo – o arco que colapsa, que tem preferência para a eversão, como se a ventosa despencasse em direção do mediopé e perde o contato do arco externo como estabilizador. Geralmente acompanha o joelho valgo.
 
-No “pé chato” na verdade é uma necessidade de diferenciação dos tecidos que envolvem a membrana interóssea das pernas, que funcionam como um estribo nos pés. A fáscia plantar também se encontra endurecida, porém sugere-se que o trabalho seja predominantemente na membrana interóssea, para que, segundo Lael, ela volte a “respirar” e daí amaciar a fáscia plantar. Um trabalho coordenativo destes músculos de estribo pode ajudar a recuperar a função. Desta relação surge a frase comum no Rolfing: “Pés chatos, canelas chatas”, por causa da forma com que a face medial das pernas acaba possuindo nesta situação.
+No “pé chato” na verdade é uma necessidade de diferenciação dos tecidos que envolvem a membrana interóssea das pernas, que funcionam como um estribo nos pés. A fáscia plantar também se encontra endurecida, porém sugere-se que o trabalho seja predominantemente na membrana interóssea, para que, segundo Lael, ela volte a “respirar” e daí amaciar a fáscia plantar. Um trabalho coordenativo destes músculos de estribo pode ajudar a recuperar a função. Desta relação surge a frase comum no [Rolfing](/rolfing/): “Pés chatos, canelas chatas”, por causa da forma com que a face medial das pernas acaba possuindo nesta situação.
 
 Em “Rolfing: A Integração das Estruturas Humanas” Ida Rolf (1999) diz:
 

@@ -20,7 +20,7 @@ Será que nossos padrões de comportamento também estão atrelados a padrões d
 
 A postura de nossos corpos influencia nosso comportamento, nossas relações e nossas reações, um exemplo: como eu caminho diante uma multidão atenta e diante de pessoas queridas é igual? Como meu corpo age quando estou nervoso ou como medo? Será que viver uma mesma emoção ou um estado de estresse altera o padrão postural dos nossos corpos?
 
-Trabalhamos com 3 eixos no processo de Rolfing: o toque na fáscia, para equalizar as tensões dos tecidos do corpo e possibilitar a melhora da postura e dos movimentos, a percepção para poder integrar que foi modificado e tornar a mudança natural e duradoura e o ganho de coordenação para melhorar a qualidade dos movimentos.
+Trabalhamos com 3 eixos no processo de [Rolfing](/rolfing/): o toque na fáscia, para equalizar as tensões dos tecidos do corpo e possibilitar a melhora da postura e dos movimentos, a percepção para poder integrar que foi modificado e tornar a mudança natural e duradoura e o ganho de coordenação para melhorar a qualidade dos movimentos.
 
 A partir do toque na fáscia podemos ensinar o corpo a dialogar consigo mesmo e ganhar novas possibilidades estruturais para se relacionar melhor com a força da gravidade e com o mundo. A partir da percepção e do reconhecimento dos nossos padrões, podemos mais uma vez dialogar com eles e tornar natural aquilo que parecia um esforço e através do trabalho de coordenação que aprendemos a permitir que o corpo se expresse como somos, não da forma que a estrutura permite.
 

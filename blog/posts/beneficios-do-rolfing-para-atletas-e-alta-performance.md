@@ -12,7 +12,7 @@ original_url: /beneficios-do-rolfing-para-atletas-e-alta-performance/
 
 ## Por que o Rolfing é relevante para atletas
 
-O esporte de alto rendimento exige movimentos repetitivos, cargas intensas e padrões posturais que, ao longo do tempo, criam compensações, encurtamentos e dor. O Rolfing atua diretamente na organização dos tecidos moles e da postura global, ajudando o corpo a lidar melhor com essas demandas sem depender apenas de força ou condicionamento. Para atletas, isso significa não só “aguentar mais”, mas mover-se de forma mais **inteligente** e econômica.
+O esporte de alto rendimento exige movimentos repetitivos, cargas intensas e padrões posturais que, ao longo do tempo, criam compensações, encurtamentos e dor. O [Rolfing](/rolfing/) atua diretamente na organização dos tecidos moles e da postura global, ajudando o corpo a lidar melhor com essas demandas sem depender apenas de força ou condicionamento. Para atletas, isso significa não só “aguentar mais”, mas mover-se de forma mais **inteligente** e econômica.
 
 ## Benefícios principais para alta performance
 

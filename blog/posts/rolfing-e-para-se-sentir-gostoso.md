@@ -8,7 +8,7 @@ description: "Minha professora de formação e de vida, Monica Caspari, dizia qu
 image: /blog/images/2021/05/Screen-Shot-2021-05-18-at-09.39.02-2.png
 original_url: /rolfing-e-para-se-sentir-gostoso/
 ---
-Minha professora de formação e de vida, Monica Caspari, dizia que o Rolfing não era para construir estátuas gregas, simétricas, chatas… e sim para que o cliente se sentisse “gostoso”.
+Minha professora de formação e de vida, Monica Caspari, dizia que o [Rolfing](/rolfing/) não era para construir estátuas gregas, simétricas, chatas… e sim para que o cliente se sentisse “gostoso”.
 
 
 

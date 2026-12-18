@@ -14,7 +14,7 @@ Essa é uma das perguntas que mais escuto antes de alguém marcar a primeira ses
 
 ### O que você sente já na primeira sessão
 
-Na grande maioria dos casos, dá pra perceber alguma coisa diferente logo na primeira sessão – um jeito de respirar mais solto, um apoio que muda no pé ou no quadril, uma sensação de espaço que não tinha antes. Isso acontece porque o Rolfing® trabalha reorganizando o corpo como um todo, não só na região que incomoda, e o efeito costuma aparecer rápido.
+Na grande maioria dos casos, dá pra perceber alguma coisa diferente logo na primeira sessão – um jeito de respirar mais solto, um apoio que muda no pé ou no quadril, uma sensação de espaço que não tinha antes. Isso acontece porque o [Rolfing®](/rolfing/) trabalha reorganizando o corpo como um todo, não só na região que incomoda, e o efeito costuma aparecer rápido.
 
 ### Por que alguns sintomas levam mais tempo pra sumir
 

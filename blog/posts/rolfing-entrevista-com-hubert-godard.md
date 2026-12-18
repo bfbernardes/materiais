@@ -8,7 +8,7 @@ description: "Entrevista com Hubert Godard sobre o método Rolfing®, abordando 
 image: /blog/images/2025/08/IMG_0058.jpeg
 original_url: /rolfing-entrevista-com-hubert-godard/
 ---
-Entrevista com Hubert Godard sobre o método Rolfing®, abordando sua origem, os princípios da gravidade e das fáscias, aplicações clínicas e impactos na saúde, movimento e percepção corporal.
+Entrevista com Hubert Godard sobre o método [Rolfing®](/rolfing/), abordando sua origem, os princípios da gravidade e das fáscias, aplicações clínicas e impactos na saúde, movimento e percepção corporal.
 
 Descubra como o Rolfing pode transformar a relação com o corpo e a qualidade de vida.
 

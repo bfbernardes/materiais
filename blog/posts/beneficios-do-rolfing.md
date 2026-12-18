@@ -10,7 +10,7 @@ original_url: /beneficios-do-rolfing/
 ---
 ### Visão Geral do Rolfing
 
-O Rolfing® – Integração Estrutural é uma abordagem terapêutica manual que atua sobre a fáscia, tecido conjuntivo que envolve músculos, ossos e órgãos, promovendo reorganização postural, alívio de dores crônicas e melhora da funcionalidade do movimento\[1\]\[2\]\[3\]. O método se destaca por abordar o corpo de forma global, visando restaurar o equilíbrio estrutural em relação à gravidade\[4\]\[5\].  
+O [Rolfing®](/rolfing/) – Integração Estrutural é uma abordagem terapêutica manual que atua sobre a fáscia, tecido conjuntivo que envolve músculos, ossos e órgãos, promovendo reorganização postural, alívio de dores crônicas e melhora da funcionalidade do movimento\[1\]\[2\]\[3\]. O método se destaca por abordar o corpo de forma global, visando restaurar o equilíbrio estrutural em relação à gravidade\[4\]\[5\].  
   
 
 ### Benefícios para Disfunções Musculoesqueléticas

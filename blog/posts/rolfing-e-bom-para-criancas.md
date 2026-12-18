@@ -8,7 +8,7 @@ description: "O Rolfing pode ser benéfico para crianças em muitos casos, mas �
 image: /blog/images/2023/04/pexels-photo-1148998.jpeg
 original_url: /rolfing-e-bom-para-criancas/
 ---
-O Rolfing pode ser benéfico para crianças em muitos casos, mas é importante lembrar que cada criança é única e que os resultados podem variar dependendo da idade, condição física e outras necessidades individuais.
+O [Rolfing](/rolfing/) pode ser benéfico para crianças em muitos casos, mas é importante lembrar que cada criança é única e que os resultados podem variar dependendo da idade, condição física e outras necessidades individuais.
 
 
 

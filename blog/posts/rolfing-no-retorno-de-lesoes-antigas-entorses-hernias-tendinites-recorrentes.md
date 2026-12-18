@@ -8,7 +8,7 @@ description: "Rolfing pode ser um aliado importante no retorno de lesões antiga
 image: /blog/images/2017/10/Imersao-062-1.jpg
 original_url: /rolfing-no-retorno-de-lesoes-antigas-entorses-hernias-tendinites-recorrentes/
 ---
-Rolfing pode ser um aliado importante no retorno de lesões antigas porque atua na causa estrutural e nos padrões de movimento que mantêm a região vulnerável, e não apenas no sintoma pontual. A ideia é reorganizar o corpo como um todo para que aquela área pare de ser o “elo fraco da corrente”.
+[Rolfing](/rolfing/) pode ser um aliado importante no retorno de lesões antigas porque atua na causa estrutural e nos padrões de movimento que mantêm a região vulnerável, e não apenas no sintoma pontual. A ideia é reorganizar o corpo como um todo para que aquela área pare de ser o “elo fraco da corrente”.
 
 ## Por que lesões antigas “voltam”
 

@@ -8,7 +8,7 @@ description: "O documentário sobre Rolfing apresenta conceitos como fáscia, gr
 image: /blog/images/2025/08/Captura-de-Tela-2025-08-24-as-17.57.46.png
 original_url: /documentario-sobre-rolfing-integracao-estrutural-franca/
 ---
-Documentário sobre Rolfing® Integração Estrutural, mostrando depoimentos, vivências e explicações sobre o método. O filme apresenta conceitos como fáscia, gravidade, postura e percepção corporal, além de exemplos práticos dos benefícios do Rolfing para a saúde física, emocional e qualidade de vida no dia a dia.
+Documentário sobre [Rolfing®](/rolfing/) Integração Estrutural, mostrando depoimentos, vivências e explicações sobre o método. O filme apresenta conceitos como fáscia, gravidade, postura e percepção corporal, além de exemplos práticos dos benefícios do Rolfing para a saúde física, emocional e qualidade de vida no dia a dia.
 
 <a href="https://www.brunobernardes.com.br/o-que-e-rolfing/" id="2427" type="post">Para conhecer mais sobre Rolfing, clique aqui.</a>
 

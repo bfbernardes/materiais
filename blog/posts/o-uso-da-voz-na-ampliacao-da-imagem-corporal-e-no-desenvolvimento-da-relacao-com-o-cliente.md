@@ -10,7 +10,7 @@ original_url: /o-uso-da-voz-na-ampliacao-da-imagem-corporal-e-no-desenvolvimento
 ---
 por Bruno Bernardes
 
-Este artigo foi desenvolvido através do trabalho pessoal feito com o autor e as conversas cheias de trocas de informações nas sessões realizadas, tanto de Rolfing quanto de fonoaudiologia com a Fonoaudióloga Roberta Ventura sobre voz, postura e relação.
+Este artigo foi desenvolvido através do trabalho pessoal feito com o autor e as conversas cheias de trocas de informações nas sessões realizadas, tanto de [Rolfing](/rolfing/) quanto de fonoaudiologia com a Fonoaudióloga Roberta Ventura sobre voz, postura e relação.
 
 A voz, assim como a postura, é uma forma com o qual nos relacionamos com o mundo ao nosso redor, a partir do que vemos no nosso mundo interno. Da mesma forma que o corpo, a voz tem sua expressão além do que as palavras comunicam. O tom, o volume, a modulação e várias outras características que a voz permite expressar constroem nossa relação com o mundo externo e também ditam como os outros se relacionam conosco, através da recepção da nossa emissão de sinais sonoros relativos as nossas emoções, intenções e posicionamento corporal.
 

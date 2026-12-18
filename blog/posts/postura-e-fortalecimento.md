@@ -12,7 +12,7 @@ original_url: /postura-e-fortalecimento/
 
 Muitos de nós já escutou,  que uma pessoa com má postura precisa fortalecer certas áreas do corpo para que a postura melhore. Para que os músculos fiquem fortes e consiga sustentar a postura. Será que assim que funciona?
 
-Isso é assunto recorrente de consultório e em toda primeira sessão de Rolfing tenho esta conversa com o cliente! Há um senso comum um pouco controverso e vou começar te ajudar a entender o que acontece.
+Isso é assunto recorrente de consultório e em toda primeira sessão de [Rolfing](/rolfing/) tenho esta conversa com o cliente! Há um senso comum um pouco controverso e vou começar te ajudar a entender o que acontece.
 
 ### De grosso modo, temos 2 tipos de musculaturas, ou fibras musculares:
 

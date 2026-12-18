@@ -10,7 +10,7 @@ original_url: /o-que-e-fascia-e-porque-ela-importa/
 ---
 Este texto foi criado com base nos artigos do Rolfista e pesquisador Robert Schleip cujo título original é *Fascial plasticity: a new neurobiological explanation*, publicados em 2003 na revista científica *Journal of bodywork and movement therapies*.
 
-A fascia é muito mais do que “tecido de sustentação” em nosso corpo. Nos últimos anos, novas pesquisas têm mostrado que esse tecido tem uma capacidade surpreendente de adaptação, sensação e até mesmo de movimento, e o trabalho de **Rolfing** se beneficia profundamente dessa visão atualizada.
+A fascia é muito mais do que “tecido de sustentação” em nosso corpo. Nos últimos anos, novas pesquisas têm mostrado que esse tecido tem uma capacidade surpreendente de adaptação, sensação e até mesmo de movimento, e o trabalho de **[Rolfing](/rolfing/)** se beneficia profundamente dessa visão atualizada.
 
 A fáscia é uma rede de tecido conjuntivo que envolve músculos, ossos, órgãos e articulações, dando forma ao nosso corpo e permitindo que tudo funcione em conjunto harmoniosamente. Ela não apenas sustenta, mas também influencia diretamente nossa postura, coordenação, sensação de bem-estar e até nossas emoções.
 

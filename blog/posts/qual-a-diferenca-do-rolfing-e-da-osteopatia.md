@@ -10,7 +10,7 @@ original_url: /qual-a-diferenca-do-rolfing-e-da-osteopatia/
 ---
 
 
-Na osteopatia, basicamente se tratam as disfunções que se apresentam através de manipulações no corpo. No Rolfing, estamos preocupados na organização da estrutura da pessoa como um todo, inclusive pensando nas causas das disfunções ou sintomas.
+Na osteopatia, basicamente se tratam as disfunções que se apresentam através de manipulações no corpo. No [Rolfing](/rolfing/), estamos preocupados na organização da estrutura da pessoa como um todo, inclusive pensando nas causas das disfunções ou sintomas.
 
 Além de manipular os tecidos, ajudamos a pessoa a encontrar caminhos de perceber melhor o corpo e melhorar a qualidade dos movimentos que faz, evitando que as disfunções retornem.
 

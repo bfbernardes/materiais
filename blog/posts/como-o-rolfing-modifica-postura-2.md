@@ -10,7 +10,7 @@ original_url: /como-o-rolfing-modifica-postura-2/
 ---
 ##### Por que o processo de Rolfing® é tão eficiente e duradouro?
 
-**Toque, percepção, coordenação.** Estes são os três meios de entrada que o Rolfing utiliza para que **seu corpo se modifique**, se relacione melhor com a gravidade e faz com que esta **mudança seja duradoura**.
+**Toque, percepção, coordenação.** Estes são os três meios de entrada que o [Rolfing](/rolfing/) utiliza para que **seu corpo se modifique**, se relacione melhor com a gravidade e faz com que esta **mudança seja duradoura**.
 
 Tocamos com o objetivo de **acordar partes do corpo** que não estavam respondendo adequadamente à postura e ao movimento. **Equalizamos as tensões dos tecidos** assim como as relações entre outras partes, evocando organização. Enquanto tocamos, estamos escutando as respostas do corpo e as direções necessárias para os próximos passos. Estamos organizados e presentes no nosso próprio corpo para podermos ser mais eficientes no trabalho com o outro.
 

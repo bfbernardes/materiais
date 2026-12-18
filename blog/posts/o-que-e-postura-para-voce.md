@@ -12,7 +12,7 @@ original_url: /o-que-e-postura-para-voce/
 
 O que é postura para você? É como se senta em uma cadeira?  É como você aparece em uma foto? Ou será um lugar que o corpo se sente confortável e ao mesmo tempo livre de dores?
 
-Postura no Rolfing é como vemos o mundo através do nosso corpo, é a história das nossas emoções vividas, do esforço do trabalho, é o cuidado que temos conosco quando estamos presentes em nosso corpo é como nos relacionamos com a gravidade que empurra a gente para baixo o tempo todo.
+Postura no [Rolfing](/rolfing/) é como vemos o mundo através do nosso corpo, é a história das nossas emoções vividas, do esforço do trabalho, é o cuidado que temos conosco quando estamos presentes em nosso corpo é como nos relacionamos com a gravidade que empurra a gente para baixo o tempo todo.
 
 Toque, percepção, coordenação. É onde o Rolfing acessa a melhora da postura e nos ajuda a nos relacionarmos melhor com a gravidade em nosso corpo. Manipulamos os tecidos do corpo, lhe convidamos para o estado de presença e atenção no corpo e te ajudamos a aprender a se movimentar melhor, com mais facilidade, com mais leveza, sem dor.
 

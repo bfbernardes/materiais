@@ -12,7 +12,7 @@ por Bruno Bernardes, Rolfista Estrutural e Movimento, Professor de Yoga
 
 Tem gente que acha que a gravidade só serve para derrubar maçãs, outros lembram da época da escola que ela multiplica nossa massa por 10 no planeta Terra e tem gente que sente seu peso mais intenso a cada ano que passa. É, como toda energia, algo invisível a qual vivenciamos através da experiência.
 
-Mônica Caspari, professora de Rolfing, disse uma vez que a “gravidade é a fáscia do universo”. Apesar de não existir materialmente com estrutura de colágeno como é a fáscia,  mas é algo continuo que faz com que cada coisa no universo esteja em seu devido lugar.
+Mônica Caspari, professora de [Rolfing](/rolfing/), disse uma vez que a “gravidade é a fáscia do universo”. Apesar de não existir materialmente com estrutura de colágeno como é a fáscia,  mas é algo continuo que faz com que cada coisa no universo esteja em seu devido lugar.
 
 A energia da gravidade está conosco desde o momento que nascemos até o momento que abandonamos este corpo. Ouvi dizer uma vez que uma das razões do choro do bebê no nascimento tem forte relação com seu assustador encontro  desta energia no mundo aqui fora. A verdade é que, para sobreviver, quase todo ser vivo deste planeta tem que aprender a se relacionar com a gravidade para garantir seu desenvolvimento e sobrevivência e esta relação tem tudo a ver como a forma ao qual nos relacionamos com o espaço e com o outro.
 

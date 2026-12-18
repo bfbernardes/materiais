@@ -8,7 +8,7 @@ description: "O Rolfing® – Integração Estrutural é uma abordagem somática
 image: /blog/images/2025/06/ensaio_rolfing-35-scaled.jpg
 original_url: /o-rolfing-na-abordagem-psicoterapeutica-contribuicoes-tecnicas-e-literarias/
 ---
-O Rolfing® – Integração Estrutural é uma abordagem somática que utiliza manipulação fascial e educação do movimento para reorganizar a estrutura corporal, promovendo equilíbrio postural e funcionalidade em relação à gravidade. Sua aplicação tem se mostrado relevante não apenas para questões físicas, mas também como recurso complementar em processos psicoterapêuticos, integrando corpo e mente de maneira profunda\[1\]\[2\]\[3\].
+O [Rolfing®](/rolfing/) – Integração Estrutural é uma abordagem somática que utiliza manipulação fascial e educação do movimento para reorganizar a estrutura corporal, promovendo equilíbrio postural e funcionalidade em relação à gravidade. Sua aplicação tem se mostrado relevante não apenas para questões físicas, mas também como recurso complementar em processos psicoterapêuticos, integrando corpo e mente de maneira profunda\[1\]\[2\]\[3\].
 
 ### Fundamentos Técnicos do Rolfing
 

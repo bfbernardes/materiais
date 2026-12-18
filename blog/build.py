@@ -74,7 +74,7 @@ for p in posts:
 KNOWN = {"", "rolfing", "cursos", "blog", "sobre-bruno-bernardes", "yogaterapia",
          "mapadafascia", "jornada", "kuruntha", "transforme"}
 # páginas antigas cujo conteúdo agora vive na landing /rolfing/
-MOVED = {"depoimentos-rolfing", "o-que-e-rolfing", "perguntas-e-respostas-sobre-rolfing", "rolfing-tecnicas-e-metodo"}
+MOVED = {"depoimentos-rolfing", "perguntas-e-respostas-sobre-rolfing", "rolfing-tecnicas-e-metodo"}
 broken_links = {}
 
 
@@ -90,7 +90,7 @@ def fix_links(body, slug):
             return m.group(0)
         if path in slugs:
             return m.group(0).replace(url, f"{BASE}/{path}/{tail}")
-        if path in MOVED:
+        if path in MOVED and path not in slugs:
             return m.group(0).replace(url, f"{SITE}/rolfing/")
         if path in KNOWN:
             return m.group(0).replace(url, f"{SITE}/{path}/{tail}" if path else f"{SITE}/{tail}")
@@ -291,7 +291,7 @@ def paginate(items, url_of, title, desc, head, current=None):
 <div class="cards">{''.join(card(p) for p in chunk)}</div>{pager}{search_box()}</main>"""
         t = title + (f" — página {i}" if i > 1 else "")
         path = url_of(i)
-        write(path + "index.html", page(t, desc, path, body))
+        write(path + "index.html", page(t, desc, path, body, og_image="/img/bruno-ensaio.jpg"))
 
 
 paginate(posts, lambda j: f"{BASE}/blog/" if j == 1 else f"{BASE}/blog/pagina/{j}/",
@@ -393,8 +393,8 @@ PAGES_CSS = """
 """
 
 
-def site_page(title, desc, path, body, current):
-    return page(title, desc, path, f'<div class="bb"><style>{PAGES_CSS}</style>{body}</div>', current=current)
+def site_page(title, desc, path, body, current, og_image=None):
+    return page(title, desc, path, f'<div class="bb"><style>{PAGES_CSS}</style>{body}</div>', current=current, og_image=og_image)
 
 
 def course_link(slug):
@@ -416,7 +416,7 @@ home = f"""<div style="background:#FFF1EA;padding:56px var(--bbp) 40px">
 <div class="bb-recent-head"><h2>Textos recentes</h2><a href="{BASE}/blog/">Ver todos os artigos →</a></div>
 <ul class="bb-recent">{recent}</ul>"""
 write(f"{ROOT}/index.html", site_page("Bruno Bernardes | Rolfing e Motricidade Humana",
-      "Atendimento de Rolfing em São Paulo e cursos online sobre fáscia e educação do movimento.", f"{ROOT}/", home, "inicio"))
+      "Atendimento de Rolfing em São Paulo e cursos online sobre fáscia e educação do movimento.", f"{ROOT}/", home, "inicio", og_image="/img/bruno-atendimento.jpg"))
 
 COURSES = [("Para profissionais do movimento", "O Mapa da Fáscia", "Um panorama para entender a fáscia em um único curso.", "mapadafascia"),
            ("Para praticantes e professores de yoga", "Yogaterapia Fascial", "O corpo explorado pela ciência do tecido fascial.", "yogaterapia"),
@@ -428,14 +428,14 @@ cards = "".join(f'<article class="bb-card"><div><p class="l">{l}</p><h2>{n}</h2>
 cursos = f"""<section class="bb-sec" style="padding-top:56px"><p class="bb-label">Cursos online</p><h1 class="bb-h1">Estude o corpo em movimento.</h1><p class="bb-lead">Cinco cursos sobre fáscia, yoga e o cuidado com as pessoas. Escolha o que combina com o seu trabalho.</p></section>
 <section class="bb-sec"><div class="bb-courses">{cards}</div></section>
 <section class="bb-sec" style="padding-bottom:48px"><div class="bb-box"><div><h2>Mora em São Paulo?</h2><p>Atendo presencialmente no Brooklin, Moema e na Vila Madalena.</p></div><a class="bb-btn" href="{SITE}/rolfing/">Conhecer o atendimento →</a></div></section>"""
-write(f"{ROOT}/cursos/index.html", site_page("Cursos online | Bruno Bernardes", "Cinco cursos online sobre fáscia, yoga e o cuidado com as pessoas.", f"{ROOT}/cursos/", cursos, "cursos"))
+write(f"{ROOT}/cursos/index.html", site_page("Cursos online | Bruno Bernardes", "Cinco cursos online sobre fáscia, yoga e o cuidado com as pessoas.", f"{ROOT}/cursos/", cursos, "cursos", og_image="/img/bruno-ensaio.jpg"))
 
 sobre_txt = open(os.path.join(HERE, "sobre.html"), encoding="utf-8").read().replace("{ROOT}", ROOT)
 sobre = f"""<section class="bb-sec" style="padding-top:56px"><div class="bb-hero"><div class="a"><p class="bb-label">Sobre</p><h1 class="bb-h1">Bruno Bernardes</h1></div><img src="{ROOT}/img/bruno-retrato.jpg" alt="Bruno Bernardes"></div></section>
 <section class="bb-sec"><div class="bb-text">{sobre_txt}</div></section>
 <section class="bb-sec" style="padding-bottom:48px"><div class="bb-box"><h2>Quer conversar sobre o seu caso ou estudar comigo?</h2><div class="bb-btns"><a class="bb-btn" href="{SITE}/rolfing/">Atendimento →</a><a class="bb-btn" href="{ROOT}/cursos/">Cursos →</a></div></div></section>"""
 write(f"{ROOT}/sobre-bruno-bernardes/index.html", site_page("Sobre Bruno Bernardes | Rolfing e Motricidade Humana",
-      "Rolfista, especialista em Fisiologia e Biomecânica do aparelho locomotor e educador do movimento há mais de 15 anos.", f"{ROOT}/sobre-bruno-bernardes/", sobre, "sobre"))
+      "Rolfista, especialista em Fisiologia e Biomecânica do aparelho locomotor e educador do movimento há mais de 15 anos.", f"{ROOT}/sobre-bruno-bernardes/", sobre, "sobre", og_image="/img/bruno-retrato.jpg"))
 shutil.copytree(os.path.join(HERE, "..", "site-src", "img"), os.path.join(OUT, "img"))
 
 # ---------- landings (HTML pronto), agendar, redirecionamentos, 404 ----------
@@ -491,6 +491,95 @@ write(f"{ROOT}/agendar/index.html", page("Agendar | Bruno Bernardes", "Agende su
 
 nf = '<main><h1>Página não encontrada</h1><p>O endereço que você abriu não existe mais. Veja os textos do blog ou volte ao início.</p><p><a class="btn" href="%s/blog/">Ver os textos</a></p></main>' % BASE
 write("404.html", page("Página não encontrada | Bruno Bernardes", "Página não encontrada.", "/404.html", nf, current="conteudo"))
+# endereços do WordPress que saíram em 18/12/2026 -> conteúdo mais próximo (301)
+OLD_REDIRECTS = {
+"rolfing-nao-e-sobre-fascia-e-sobre-a-pessoa": "/o-que-e-rolfing/",
+"o-rolfing-e-os-padroes-corporais": "/o-que-e-rolfing/",
+"rolfing-tecnicas-e-metodo": "/o-que-e-rolfing/",
+"ida-rolf": "/o-que-e-rolfing/",
+"integracao-estrutural": "/o-que-e-rolfing/",
+"depois-das-sessoes-de-rolfing": "/resultado-duradouro-do-rolfing/",
+"mudanca-proporcionada-pelo-rolfing-e-duradoura": "/resultado-duradouro-do-rolfing/",
+"um-corpo-melhor-percebido-reconhece-melhor-suas-emocoes": "/postura-corporal-e-presenca/",
+"rolfing-e-autonomia": "/rolfing/",
+"o-corpo-como-obstaculo": "/rolfing/",
+"ainda-da-tempo-de-se-cuidar-para-comecar-o-ano-bem": "/rolfing/",
+"perguntas-e-respostas-sobre-rolfing-integracao-estrutural": "/rolfing/",
+"postura": "/o-que-e-postura-para-voce/",
+"corpo-organizado-com-rolfing-nao-desperdica-energia": "/beneficios-do-rolfing/",
+"o-rolfing-funciona-para-tratar-dores": "/para-que-o-rolfing-e-indicado/",
+"observando-meninos-e-meninas": "/rolfing-e-bom-para-criancas/",
+"exercicios-respiratorios-respiracao-solar": "/padrao-respiratorio-inspiracao-e-expiracao/",
+"liberacao-miofascial": "/o-que-e-fascia-e-porque-ela-importa/",
+"video-um-pouco-sofre-fascia-rolfing-liberacao-miofascial": "/o-que-e-fascia-e-porque-ela-importa/",
+"miofascia-nossa-roupa-de-mergulhador": "/o-que-e-fascia-e-porque-ela-importa/",
+"o-que-e-educacao-do-movimento": "/o-yoga-como-educacao-do-movimento/",
+"yoga-para-corredores": "/yoga-para-atletas/",
+"kuruntha-trabalhando-como-marionete": "/kuruntha/",
+"cursos-online": "/cursos/",
+"teoria-polivagal-como-cuidar-do-seu-cliente": "/blog/",
+"videos-teoria-polivagal": "/blog/",
+"teoria-polivagal-a-capacidade-de-sentir-se-seguro": "/blog/",
+"promovendo-ilusoes-e-frustracoes": "/blog/",
+"voce-ja-tomou-banho-no-escuro": "/blog/",
+"superando-traumas": "/blog/",
+"qualidade-de-vida": "/blog/",
+"questionario": "https://cadastro.brunobernardes.com.br/",
+"ebooks": "/cursos/",
+"ssp-para-terapeutas": "/cursos/",
+"supervisao-para-professores-de-yoga": "/cursos/",
+"podcast-pilulas-de-movimento": "/blog/",
+"videos-movimento": "/blog/",
+"loja": "/cursos/",
+"carrinho": "/cursos/",
+"finalizar-compra": "/cursos/",
+"minha-conta": "/cursos/",
+"conteudo": "/blog/",
+"yoga-um-guia-em-animacao-para-entender": "/blog/categoria/yoga/",
+"google-faz-homenagem-a-bks-iyengar-em-seu-aniversario-de-97-anos": "/blog/categoria/yoga/",
+"estudo-de-harvard-descobre-que-yoga-e-meditacao-reduz-o-custo-de-cuidados-de-saude-em-43": "/blog/categoria/yoga/",
+"yoga-no-escritorio": "/blog/categoria/yoga/",
+"yoga-e-para-os-fortes": "/blog/categoria/yoga/",
+"yoga-para-emagrecer": "/blog/categoria/yoga/",
+"yoga-e-doacao-dia-22-e-2308": "/blog/categoria/yoga/",
+"video-o-que-e-yoga-em-espanhol": "/blog/categoria/yoga/",
+"fadiga-em-pacientes-em-tratamento-cancer-melhora-com-pranayama": "/blog/categoria/yoga/",
+"yoga-no-periodo-menstrual-pode-ou-nao": "/blog/categoria/yoga/",
+"controle-da-obesidade-em-mulheres-utilizando-saudacao-ao-sol-suryanamaskar": "/blog/categoria/yoga/",
+"yoga-avc": "/blog/categoria/yoga/",
+"doenca-de-parkinson": "/blog/categoria/yoga/",
+"tratar-dores-com-yoga-e-melhor": "/blog/categoria/yoga/",
+"pressao-alta-melhora-com-pranayamas": "/blog/categoria/yoga/",
+"efeitos-no-relaxamento-de-jovens-utilizando-saudacao-ao-sol": "/blog/categoria/yoga/",
+"com-yoga-e-meditacao-na-escola-alunos-tiram-ate-notas-mais-altas": "/blog/categoria/yoga/",
+"5-dicas-para-comecar-nas-aulas-de-yoga": "/blog/categoria/yoga/",
+"relatos-de-portadores-de-transtorno-bipolar": "/blog/categoria/yoga/",
+"yoga-qual-o-seu-maior-desejo": "/blog/categoria/yoga/",
+"cientistas-parecem-ter-localizado-o-mecanismo-de-desligamento-da-consciencia-cerebro": "/blog/categoria/yoga/",
+"yoga-para-insonia-6-posturas-para-lhe-ajudar-dormir": "/blog/categoria/yoga/",
+"como-o-yoga-modifica-estrutura-cerebral": "/blog/categoria/yoga/",
+"reducao-nos-niveis-de-estresse-em-ciclistas-utilizando-yoga": "/blog/categoria/yoga/",
+"yoga-reduz-pressao-arterial-em-adolescentes-pre-hipertensos": "/blog/categoria/yoga/",
+"yoga-para-osteoartrite": "/blog/categoria/yoga/",
+"quem-pratica-yoga-e-mais-saudavel": "/blog/categoria/yoga/",
+"iyengar-e-menudi-menuhin": "/blog/categoria/yoga/",
+"sadhaka-vida-de-bks-iyengar": "/blog/categoria/yoga/",
+"yoga-nao-melhora-condicionamento-cardiovascular-como-outras-atividades": "/blog/categoria/yoga/",
+"pesquisa-recem-publicada-na-noruega-sugere-que-um-programa-de-yoga-produz-mudancas-em-nivel-molecular-os-resultados-ajudam-a-explicar-os-beneficios-bem-documentados-de-saude-desta-pratica-antiga": "/blog/categoria/yoga/",
+"os-beneficios-do-pilates-e-do-yoga": "/blog/categoria/yoga/",
+"tratamento-de-fibromialgia-com-yoga": "/blog/categoria/yoga/",
+"fatos-comprovados-que-fazem-o-yoga-impressionante": "/blog/categoria/yoga/",
+"yoga-na-prisao": "/blog/categoria/yoga/",
+"10-motivos-para-levar-sua-namorada-para-o-yoga": "/blog/categoria/yoga/",
+"amizades-e-verdade": "/blog/categoria/yoga/",
+"yoga-echarpe-azul-e-a-iluminacao": "/blog/categoria/yoga/",
+"os-beneficios-do-yoga": "/blog/categoria/yoga/",
+"asana-exercicio-e-atencao": "/blog/categoria/yoga/",
+"pratica-da-ioga-traz-beneficios-afetivos-e-cognitivos-aponta-estudo-brasileiro": "/blog/categoria/yoga/",
+"reverencia-a-patanjali": "/blog/categoria/yoga/",
+"yoga-e-pilates-qual-escolher": "/blog/categoria/yoga/"
+}
+
 if not TEST:
     write(".htaccess", """# Site estático de brunobernardes.com.br (gerado por blog/build.py)
 DirectoryIndex index.html index.php
@@ -511,7 +600,12 @@ RewriteRule ^tag/ /blog/ [R=301,L]
 RewriteRule ^depoimentos-rolfing/?$ /rolfing/ [R=301,L]
 RewriteRule ^perguntas-e-respostas-sobre-rolfing/?$ /rolfing/ [R=301,L]
 RewriteRule ^(rolfing-antiga|mapadafascia-antiga|yogaterapia-antiga|jornada-antiga|transforme-antiga)/?$ /cursos/ [R=301,L]
-""")
+RewriteRule ^blog/page/[0-9]+/?$ /blog/ [R=301,L]
+RewriteRule ^author/ /blog/ [R=301,L]
+RewriteRule ^((post|page|category|post_tag)-sitemap[0-9]*|sitemap_index)\\.xml$ /sitemap.xml [R=301,L]
+RewriteRule ^feed/?$ /feed.xml [R=301,L]
+""" + "".join(f"RewriteRule ^{re.escape(s)}/?$ {d} [R=301,L]\n" for s, d in OLD_REDIRECTS.items()))
+
 
 # ---------- busca, sitemap, feed, robots ----------
 write("blog/search.json", json.dumps([{"t": p["title"], "d": p.get("description") or "", "u": f"{BASE}/{p['slug']}/",

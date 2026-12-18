@@ -8,7 +8,7 @@ description: "Descubra o Rolfing: método que reorganiza a fáscia, melhora post
 image: /blog/images/2024/12/ensaio_rolfing-59-scaled.jpg
 original_url: /para-que-o-rolfing-e-indicado/
 ---
-O Rolfing é uma abordagem terapêutica corporal que busca equilibrar o corpo através do alinhamento da sua estrutura com a gravidade. Por meio de toques profundos e específicos, ampliação da percepção corporal e da coordenação, o corpo fica cada vez mais confortável para estar confortável. fazer o que se mais gosta!
+O [Rolfing](/rolfing/) é uma abordagem terapêutica corporal que busca equilibrar o corpo através do alinhamento da sua estrutura com a gravidade. Por meio de toques profundos e específicos, ampliação da percepção corporal e da coordenação, o corpo fica cada vez mais confortável para estar confortável. fazer o que se mais gosta!
 
 ### Dores crônicas e tensões musculares
 

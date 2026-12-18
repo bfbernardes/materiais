@@ -14,7 +14,7 @@ Você ja reparou como funciona sua respiração? Como seu corpo se move quando v
 
 Agora, pare mais uma vez e preste atenção qual fase da respiração lhe agrada mais ou é mais confortável: a inspiracão ou a expiração?
 
-No Rolfing chamamos estas fases predominantes de padrão respiratório e ela tem relação muito próxima aos padrões posturais que possuímos, aos quais Jan Sultan, um rolfista avançado, chama de padrão interno e externo.
+No [Rolfing](/rolfing/) chamamos estas fases predominantes de padrão respiratório e ela tem relação muito próxima aos padrões posturais que possuímos, aos quais Jan Sultan, um rolfista avançado, chama de padrão interno e externo.
 
 #### **A respiração Ujjayi (para fazer deitado)**:
 

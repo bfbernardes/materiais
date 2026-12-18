@@ -10,7 +10,7 @@ original_url: /principios-basicos-do-yoga-para-rolfistas/
 ---
 No Yoga clássico temos oito passos que devem ser seguidos para que o praticante atinja o Samadhi, ou a auto realização, são eles: Yamas e Niyamas (que são princípios éticos consigo e com o universo), ásana (assento ou postura física), Pranayama (controle da energia através da respiração), Prathyahara (introspecção dos sentidos), Dharana (concentração), Dhyana (meditação) e por fim, Samadhi (a auto realização).
 
-Vou me concentrar aqui nos dois primeiros, que seriam princípios básicos de um Yogui para iniciar sua jornada no caminho da auto realização, que são importantes para qualquer ser humano que queria seguir uma vida, digamos, mais proveitosa. Seguirei estes princípios também relacionando-os com princípios de trabalho do Rolfing, assim tornando-os ainda mais palpáveis à nossa vida rolfística.
+Vou me concentrar aqui nos dois primeiros, que seriam princípios básicos de um Yogui para iniciar sua jornada no caminho da auto realização, que são importantes para qualquer ser humano que queria seguir uma vida, digamos, mais proveitosa. Seguirei estes princípios também relacionando-os com princípios de trabalho do [Rolfing](/rolfing/), assim tornando-os ainda mais palpáveis à nossa vida rolfística.
 
 **Ahimsa**
 

@@ -16,7 +16,7 @@ original_url: /massageador-fascia-liberacao-miofascial/
 
 Aquilo que alivia na hora nem sempre reorganiza o gesto, nem sustenta o movimento no dia seguinte. 
 
-A prática da liberação miofascial, integrado ao Rolfing, é uma técnica que pode ajudar a aliviar tensões e melhorar a mobilidade.
+A prática da liberação miofascial, integrado ao [Rolfing](/rolfing/), é uma técnica que pode ajudar a aliviar tensões e melhorar a mobilidade.
 
 O corpo sabe a diferença entre uma sensação passageira e uma transformação estrutural.
 

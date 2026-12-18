@@ -18,7 +18,7 @@ Tradução Bruno Bernardes
 
 ***Nota da autora****: A parte 1 deste artigo foi publicada em inglês na edição de Junho de 2011 em Structural Integration: The Journal of the Rolf Institute®. Neste, os arcos dos pés e a região inferior das pernas foram discutidas em detalhe. Sua leitura é recomendada para servir de base ao que segue abaixo.*
 
-***Nota do tradutor****: A parte 1 deste artigo foi traduzida para o português e publicada no Rolfing Brasil n 34 ano XII 2012 p 03-12.*
+***Nota do tradutor****: A parte 1 deste artigo foi traduzida para o português e publicada no [Rolfing](/rolfing/) Brasil n 34 ano XII 2012 p 03-12.*
 
 Os pés são parte de um sistema vivo e, sendo assim, desempenham um papel de causa e efeito na orquestra de todo o corpo. Enquanto de um lado eles determinam o que acontece no corpo acima deles, eles também são influenciados de diversas formas pelas partes que estão acima no sistema. Quando consideramos os pés, não é suficiente pensá-los simplesmente em termos estruturais e visualizarmos o equilíbrio estático que eles apresentam quando estamos em pé. Os pés foram feitos para andarmos e a estrutura dos pés é o resultado direto da forma como o peso, propulsão e a transferência de peso é feita através dele. Portanto, considerar os pés sem pensar em movimento é apenas ter metade das ferramentas necessárias para ajudar o cliente a realizar uma mudança duradoura. A transferência de peso através dos pés tem tudo a ver com a sua relação com o restante do corpo.
 
