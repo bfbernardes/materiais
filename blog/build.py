@@ -497,6 +497,8 @@ DirectoryIndex index.html index.php
 ErrorDocument 404 /404.html
 Options -Indexes
 RewriteEngine On
+RewriteCond %{HTTP_HOST} ^(www\\.)?rolfingcombruno\\.com\\.br$ [NC]
+RewriteRule ^(.*)$ https://www.brunobernardes.com.br/$1 [R=301,L]
 RewriteCond %{HTTP_HOST} ^brunobernardes\\.com\\.br$ [NC]
 RewriteRule ^(.*)$ https://www.brunobernardes.com.br/$1 [R=301,L]
 RewriteCond %{HTTPS} !=on
