@@ -2,7 +2,7 @@
 title: "Pés bobos – A importancia dos pés na integração do corpo no Rolfing"
 slug: pes-bobos-a-importancia-dos-pes-no-rolfing
 date: 2017-08-22
-updated: 2026-02-22
+updated: 2026-12-18
 categories: ["Rolfing"]
 description: "A maioria de nós ocidentais está acostumado a viver o tempo todo com os pés calçados. Trabalhamos de sapatos, alguns de salto, mas grande parte com calçados"
 image: /blog/images/2017/08/img_3146-1.jpg
@@ -24,4 +24,14 @@ Corredores sofrem com inflamações do tecido conjuntivo da sola dos pés e das 
 
 Andar descalço pode ser uma terapia. De movimento ao despertar das sensações, da percepcão do equilíbrio, da melhora do amortecimento ou o simples aterrar ao chão e receber a energia da terra.
 
-<a href="http://www.centroviveka.com.br/2017/08/23/exercicio-para-pes-mais-espertos/" rel="noopener" target="_blank">Aqui tem um exercício para deixar seus pés mais expertos!</a>
+## Exercício para pés mais espertos
+
+Para começar a acordar os pés, experimente este exercício com uma bola de tênis. Ele vai além do vaivém que muita gente aprendeu, porque movimenta todas as articulações dos pés, dos tornozelos e das pernas, incluindo a membrana entre os dois ossos da perna.
+
+1. **Frente do pé:** fique em pé, com o calcanhar apoiado no chão e a bola sob a parte da frente do pé. Deixe o peso do corpo cair sobre esse ponto e permita que o pé se molde à bola, torcendo como uma esponja de lavar louça. Vá soltando cada parte.
+2. **Meio do pé:** repita com a bola no centro do pé.
+3. **Antes do calcanhar:** agora apoie a frente do pé no chão e coloque a bola logo à frente do calcanhar. O movimento é o mesmo.
+
+Fique cerca de 30 segundos em cada posição, que é mais do que suficiente. No começo o movimento pode parecer esquisito e meio descoordenado, mas continue tentando. Depois, caminhe e sinta a diferença entre um pé e o outro antes de repetir do outro lado.
+
+Para entender melhor a função de cada arco, leia [Os arcos dos pés](/os-arcos-dos-pes/) e [Os pés e o Rolfing](/os-pes-e-o-rolfing/).

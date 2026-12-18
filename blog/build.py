@@ -493,6 +493,15 @@ nf = '<main><h1>Página não encontrada</h1><p>O endereço que você abriu não 
 write("404.html", page("Página não encontrada | Bruno Bernardes", "Página não encontrada.", "/404.html", nf, current="conteudo"))
 # endereços do WordPress que saíram em 18/12/2026 -> conteúdo mais próximo (301)
 OLD_REDIRECTS = {
+# posts fundidos em 18/12/2026
+"como-o-rolfing-modifica-postura-2": "/como-o-rolfing-modifica-postura/",
+"rolfing-para-adolescentes": "/rolfing-e-bom-para-criancas/",
+"rolfing-adolescentes-e-postura": "/rolfing-e-bom-para-criancas/",
+"fortalecimento-ou-coordenacao-e-percepcao": "/postura-e-fortalecimento/",
+"por-que-o-rolinho-nao-e-liberacao-miofascial": "/massageador-fascia-liberacao-miofascial/",
+"exercicio-para-pes-mais-espertos": "/pes-bobos-a-importancia-dos-pes-no-rolfing/",
+"o-rolfing-me-ajuda-no-esporte": "/beneficios-do-rolfing-para-atletas-e-alta-performance/",
+
 "rolfing-nao-e-sobre-fascia-e-sobre-a-pessoa": "/o-que-e-rolfing/",
 "o-rolfing-e-os-padroes-corporais": "/o-que-e-rolfing/",
 "rolfing-tecnicas-e-metodo": "/o-que-e-rolfing/",

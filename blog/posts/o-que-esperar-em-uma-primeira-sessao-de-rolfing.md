@@ -2,10 +2,47 @@
 title: "O que esperar em uma primeira sessão de Rolfing®?"
 slug: o-que-esperar-em-uma-primeira-sessao-de-rolfing
 date: 2018-03-08
-updated: 2023-04-29
+updated: 2026-12-18
 categories: ["Rolfing"]
-description: "Em todas as sessões de Rolfing® fazemos uma leitura corporal no início e no final de casa sessão, visualizamos sua posição na estática e no movimento, fazemos alguns testes de movimento e investigamos sua percepção corporal, em busca de detalhes que enriqueçam o trabalho e nosso aprendizado sobre seu corpo."
+description: "Como é a primeira sessão presencial de Rolfing: leitura corporal, trabalho manual, que roupa usar, se dói e o que sentir nos dias seguintes."
 image: /blog/images/2018/03/rolfer_client7_website-61K.jpg
 original_url: /o-que-esperar-em-uma-primeira-sessao-de-rolfing/
 ---
-Na primeira sessão fazemos uma entrevista mais minuciosa para nos conhecermos, saber quais são seus objetivos no processo de Rolfing® e caso você tenha alguma condição ou doença específica podermos conversar sobre e sabermos um pouco melhor os detalhes desta condição.   Em todas as sessões fazemos uma leitura corporal no início e no final de cada sessão, visualizamos seu posicionamento na estática e no movimento, fazemos alguns testes de movimento e investigamos sua percepção corporal, em busca de detalhes que enriqueçam o trabalho e nosso aprendizado sobre seu corpo.   **Algumas perguntas comuns feitas durante a sessão:** • *“Como você sente a distribuição do seu peso sobre seus pés?”* • (Após trabalhar um lado ou parte do corpo) *“Você sente diferença entre um lado e o outro? Como ela é?”* *• Como você sente este toque, está muito forte para você?* *• Como é a sensação enquanto trabalhamos nesta região?*   O Rolfing é um trabalho geralmente feito com o cliente apenas com sua roupa íntima, tocamos os tecidos do corpo e quanto mais fácil o acesso a eles, mais eficiente e confortável é a sessão. Além disso, é mais fácil visualizar as formas do corpo e caso você queira, fotografar seu corpo durante o processo para que comparemos as mudanças. Caso esta questão lhe incomode, você pode trazer um shorts curto ou biquini/sunga e se trocar antes da sessão, apenas evite trazer aqueles tops estilo nadador pois eles dificultam um pouquinho o trabalho.   Para mais perguntas e respostas sobre o trabalho, <a href="http://www.centroviveka.com.br/2015/07/23/perguntas-e-respostas-sobre-rolfing-integracao-estrutural/" rel="noopener" target="_blank">clique aqui.</a>
+Antes da primeira sessão presencial, já conversamos na [primeira consulta online](/como-e-a-primeira-consulta-online-de-rolfing/), em que conheço o seu histórico, a sua rotina e os seus objetivos. Assim, quando você chega ao consultório, o trabalho começa a partir do que já sabemos, e a sessão tem uma hora para o corpo.
+
+## Como a sessão acontece
+
+As sessões têm começo, meio e fim parecidos.
+
+1. **Conversa:** falamos sobre como você tem passado e sobre qualquer novidade desde a consulta. Se você tiver alguma condição ou doença específica, aproveitamos para entender melhor os detalhes.
+2. **Leitura corporal inicial:** observo o seu corpo parado e em movimento, caminhando, faço alguns testes simples e pergunto sobre a sua percepção. É como uma fotografia do ponto de partida.
+3. **Trabalho manual:** com base no que vimos, e principalmente no que você sente, trabalho os tecidos do corpo. Às vezes deitado na maca, às vezes sentado ou em pé.
+4. **Nova leitura:** no fim, repetimos a observação para perceber o que mudou e como mudou.
+5. **Orientações:** combinamos algumas atenções para os próximos dias.
+
+## O que eu costumo perguntar
+
+Durante a sessão, você vai ouvir perguntas como estas:
+
+- Como você sente a distribuição do seu peso sobre os pés?
+- Depois de trabalhar um lado: você sente diferença entre um lado e o outro? Como ela é?
+- Como está esse toque? Está forte demais?
+- Como é a sensação enquanto trabalhamos nesta região?
+
+Não há resposta certa. O que você percebe é parte do trabalho e orienta os próximos passos.
+
+## Dói?
+
+Não deveria. As técnicas são precisas e leves, e ajusto a pressão conversando com você o tempo todo. Pode haver momentos de sensação mais intensa em uma região tensa, mas você sempre pode pedir para diminuir.
+
+## Que roupa usar
+
+Quanto mais fácil o acesso aos tecidos, mais eficiente e confortável é a sessão. Por isso muita gente fica de roupa íntima. Se preferir, traga um short e um top, biquíni ou sunga e troque de roupa antes de começar. Evite apenas tops de alça estilo nadador, que atrapalham o trabalho nas costas. Se você quiser, também podemos fotografar o corpo ao longo do processo para comparar as mudanças.
+
+## Depois da sessão
+
+É comum sair com uma sensação de corpo mais leve, mais espaçoso ou com a respiração mais solta, e às vezes com um pouco de cansaço. Nos dias seguintes, observe como você se move, como apoia os pés e como dorme. Essas percepções são valiosas para a próxima sessão. Se algo incomodar, me chame, porque muitas vezes um truque simples resolve.
+
+Se estiver doente ou muito indisposto no dia, remarque com pelo menos um dia de antecedência. O corpo estará ocupado se recuperando e vai aproveitar pouco do trabalho.
+
+Para entender quantos encontros costumam ser necessários, leia [Quantas sessões de Rolfing você precisa?](/quantas-sessoes-de-rolfing-voce-precisa/), e para agendar, veja [como funciona o atendimento](/rolfing/).
