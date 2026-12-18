@@ -287,9 +287,11 @@ for p in posts:
     cat_links = ", ".join(f'<a href="{BASE}/blog/categoria/{slugify(c)}/">{esc(c)}</a>' for c in p["cats"])
     upd = f" · atualizado em {pt_date(p['updated'])}" if p["updated"].date() > p["date"].date() else ""
     desc = (p.get("description") or "").strip()
+    cover = (f'<img src="{BASE}{p["image"]}" alt="" style="width:100%;margin:0 0 32px">'
+             if p.get("image") and str(p["image"]).startswith("/") else "")
     art = f"""<main><article><h1>{esc(p['title'])}</h1>
 <p class="meta">{pt_date(p['date'])}{upd} · {cat_links}</p>
-{content}</article>
+{cover}{content}</article>
 <aside class="cta"><h2>Quer conversar sobre o seu caso?</h2><p>Conheça como são as sessões de Rolfing em São Paulo.</p><a class="btn" href="{SITE}/rolfing/">Ver o atendimento</a></aside>
 {search_box()}</main>"""
     ld = json.dumps({"@context": "https://schema.org", "@type": "BlogPosting", "headline": p["title"],
