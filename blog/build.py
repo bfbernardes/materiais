@@ -194,7 +194,7 @@ def head_tags():
 
 def site_nav(current):
     items = [("inicio", f"{ROOT}/", "Início"), ("atendimento", f"{SITE}/rolfing/", "Atendimento"),
-             ("cursos", f"{ROOT}/cursos/", "Cursos"), ("conteudo", f"{BASE}/blog/", "Conteúdo"),
+             ("cursos", f"{ROOT}/cursos/", "Cursos"), ("conteudo", f"{BASE}/blog/", "Conteúdos"),
              ("sobre", f"{ROOT}/sobre-bruno-bernardes/", "Sobre")]
     return "".join(f'<a href="{u}"{" class=on" if k == current else ""}>{t}</a>' for k, u, t in items)
 
@@ -289,8 +289,8 @@ def paginate(items, url_of, title, desc, head, current=None):
 
 
 paginate(posts, lambda j: f"{BASE}/blog/" if j == 1 else f"{BASE}/blog/pagina/{j}/",
-         "Conteúdo | Bruno Bernardes", "Textos de Bruno Bernardes sobre Rolfing, movimento, postura e yoga.",
-         "Conteúdo")
+         "Conteúdos | Bruno Bernardes", "Textos de Bruno Bernardes sobre Rolfing, movimento, postura e yoga.",
+         "Conteúdos")
 for s, c in cats.items():
     paginate(c["posts"], lambda j, s=s: f"{BASE}/blog/categoria/{s}/" if j == 1 else f"{BASE}/blog/categoria/{s}/pagina/{j}/",
              f"{c['name']} | Bruno Bernardes", f"Textos sobre {c['name']} de Bruno Bernardes.", c["name"], current=s)
@@ -302,11 +302,11 @@ def post_nav(p):
     i = next(k for k, q in enumerate(lst) if q["slug"] == p["slug"])
     newer = lst[i - 1] if i > 0 else None
     older = lst[i + 1] if i + 1 < len(lst) else None
-    cname = cats[c0]["name"] if c0 in cats else "Conteúdo"
+    cname = cats[c0]["name"] if c0 in cats else "Conteúdos"
     def box(q, lab, cls):
         return (f'<a class="pn {cls}" href="{BASE}/{q["slug"]}/"><small>{lab}</small><span>{esc(q["title"])}</span></a>' if q else '<span></span>')
     return (f'<nav class="postnav" aria-label="Outros textos">{box(newer, "← Mais recente em " + cname, "pn-l")}{box(older, "Mais antigo em " + cname + " →", "pn-r")}</nav>'
-            f'<p class="backs"><a href="{BASE}/blog/categoria/{c0}/">← Todos os textos de {esc(cname)}</a> · <a href="{BASE}/blog/">Todo o conteúdo</a></p>')
+            f'<p class="backs"><a href="{BASE}/blog/categoria/{c0}/">← Todos os textos de {esc(cname)}</a> · <a href="{BASE}/blog/">Todos os conteúdos</a></p>')
 
 
 for p in posts:
