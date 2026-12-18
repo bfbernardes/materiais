@@ -13,17 +13,17 @@
 <style>
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:#FFF1EA;color:#463A2E;font-family:"Raleway",system-ui,sans-serif;line-height:1.7;font-size:18px}
+body{--bbp:max(clamp(24px,6.67vw,96px),calc((100% - 1440px)/2 + clamp(24px,6.67vw,96px)));margin:0;background:#FFF1EA;color:#463A2E;font-family:"Raleway",system-ui,sans-serif;line-height:1.7;font-size:18px}
 a{color:#BF4751;text-underline-offset:3px}
 a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #BF4751;outline-offset:3px}
-.top{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid #DFC5A4}
-.top-in{max-width:1440px;margin:0 auto;padding:16px clamp(24px,6.67vw,96px);display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
-.brand{display:flex;flex-direction:column;gap:2px;text-decoration:none;color:#463A2E}
-.brand b{font-size:22px;font-weight:800;line-height:1.1}
-.brand span{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#625E39}
-.menu{display:flex;gap:28px;align-items:center;flex-wrap:wrap;font-size:16px;font-weight:600}
-.menu a{color:#463A2E;text-decoration:none}
-.menu a:hover,.menu a[aria-current]{color:#BF4751}
+.bb-top{background:#fff;display:flex;flex-wrap:wrap;gap:16px 40px;align-items:center;justify-content:space-between;padding:48px var(--bbp) 28px}
+.bb-brand{display:flex;flex-direction:column;gap:2px}
+.bb-brand a{font-size:22px;font-weight:700;color:#463A2E;text-decoration:none}
+.bb-brand span{font-size:14px;font-weight:600;color:#204959}
+.bb-nav{display:flex;flex-wrap:wrap;gap:12px 32px;font-size:17px;font-weight:600}
+.bb-nav a{color:#463A2E;text-decoration:none}
+.bb-nav a:hover,.bb-brand a:hover{opacity:.7}
+.bb-nav a.on{color:#BF4751;font-weight:800}
 main{max-width:760px;margin:0 auto;padding:48px 24px 64px}
 main.wide{max-width:1040px}
 h1,h2,h3,h4{font-weight:800;line-height:1.2;color:#463A2E}
@@ -74,14 +74,8 @@ footer a{color:#FFF1EA}
 <script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','1051400768998712');fbq('track','PageView');</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Por que o resultado do Rolfing dura: o que acontece entre as sessões", "datePublished": "2026-07-20", "dateModified": "2026-07-20", "author": {"@type": "Person", "name": "Bruno Bernardes"}}</script>
 </head><body>
-<header class="top"><div class="top-in">
-<a class="brand" href="https://www.brunobernardes.com.br/"><b>Bruno Bernardes</b><span>Rolfing e Motricidade Humana</span></a>
-<nav class="menu" aria-label="Menu do site"><a href="https://www.brunobernardes.com.br/">Início</a>
-<a href="https://www.brunobernardes.com.br/rolfing/">Atendimento</a>
-<a href="https://www.brunobernardes.com.br/cursos/">Cursos</a>
-<a href="/blog-teste/blog/" aria-current="page">Conteúdo</a>
-<a href="https://www.brunobernardes.com.br/sobre-bruno-bernardes/">Sobre</a></nav>
-</div></header>
+<header class="bb-top"><div class="bb-brand"><a href="/blog-teste/">Bruno Bernardes</a><span>Rolfing e Motricidade Humana</span></div>
+<nav class="bb-nav" aria-label="Menu do site"><a href="/blog-teste/">Início</a><a href="https://www.brunobernardes.com.br/rolfing/">Atendimento</a><a href="/blog-teste/cursos/">Cursos</a><a href="/blog-teste/blog/" class=on>Conteúdo</a><a href="/blog-teste/sobre-bruno-bernardes/">Sobre</a></nav></header>
 <main><article><h1>Por que o resultado do Rolfing dura: o que acontece entre as sessões</h1>
 <p class="meta">20 de julho de 2026 · <a href="/blog-teste/blog/categoria/rolfing/">Rolfing</a></p>
 <img src="/blog-teste/blog/images/2026/07/Captura-de-Tela-2026-07-20-as-08.28.05.png" alt="" style="width:100%;margin:0 0 32px"><p>Nos primeiros anos de consultório, ainda trabalhando com quiropraxia, eu via um padrão se repetir. O cliente saía da sessão com uma mudança real – dava pra sentir, dava pra ver – mas voltava na semana seguinte com a mesma queixa de antes. E quase sempre dava pra rastrear o motivo.</p>

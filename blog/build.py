@@ -31,6 +31,7 @@ OUT = os.path.abspath(args.out)
 # Em teste, tudo mora em /blog-teste e os links do menu apontam para o site real.
 BASE = "/blog-teste" if TEST else ""
 SITE = DOMAIN if TEST else ""
+ROOT = BASE  # onde moram Início, Cursos e Sobre
 
 
 def slugify(s):
@@ -104,17 +105,17 @@ def fix_links(body, slug):
 CSS = """
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:#FFF1EA;color:#463A2E;font-family:"Raleway",system-ui,sans-serif;line-height:1.7;font-size:18px}
+body{--bbp:max(clamp(24px,6.67vw,96px),calc((100% - 1440px)/2 + clamp(24px,6.67vw,96px)));margin:0;background:#FFF1EA;color:#463A2E;font-family:"Raleway",system-ui,sans-serif;line-height:1.7;font-size:18px}
 a{color:#BF4751;text-underline-offset:3px}
 a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #BF4751;outline-offset:3px}
-.top{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid #DFC5A4}
-.top-in{max-width:1440px;margin:0 auto;padding:16px clamp(24px,6.67vw,96px);display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
-.brand{display:flex;flex-direction:column;gap:2px;text-decoration:none;color:#463A2E}
-.brand b{font-size:22px;font-weight:800;line-height:1.1}
-.brand span{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#625E39}
-.menu{display:flex;gap:28px;align-items:center;flex-wrap:wrap;font-size:16px;font-weight:600}
-.menu a{color:#463A2E;text-decoration:none}
-.menu a:hover,.menu a[aria-current]{color:#BF4751}
+.bb-top{background:#fff;display:flex;flex-wrap:wrap;gap:16px 40px;align-items:center;justify-content:space-between;padding:48px var(--bbp) 28px}
+.bb-brand{display:flex;flex-direction:column;gap:2px}
+.bb-brand a{font-size:22px;font-weight:700;color:#463A2E;text-decoration:none}
+.bb-brand span{font-size:14px;font-weight:600;color:#204959}
+.bb-nav{display:flex;flex-wrap:wrap;gap:12px 32px;font-size:17px;font-weight:600}
+.bb-nav a{color:#463A2E;text-decoration:none}
+.bb-nav a:hover,.bb-brand a:hover{opacity:.7}
+.bb-nav a.on{color:#BF4751;font-weight:800}
 main{max-width:760px;margin:0 auto;padding:48px 24px 64px}
 main.wide{max-width:1040px}
 h1,h2,h3,h4{font-weight:800;line-height:1.2;color:#463A2E}
@@ -183,15 +184,18 @@ def head_tags():
     return tags
 
 
-def page(title, desc, path, body, *, og_image=None, kind="website", nav_blog=True, extra_head=""):
+def site_nav(current):
+    items = [("inicio", f"{ROOT}/", "Início"), ("atendimento", f"{SITE}/rolfing/", "Atendimento"),
+             ("cursos", f"{ROOT}/cursos/", "Cursos"), ("conteudo", f"{BASE}/blog/", "Conteúdo"),
+             ("sobre", f"{ROOT}/sobre-bruno-bernardes/", "Sobre")]
+    return "".join(f'<a href="{u}"{" class=on" if k == current else ""}>{t}</a>' for k, u, t in items)
+
+
+def page(title, desc, path, body, *, og_image=None, kind="website", nav_blog=True, extra_head="", current="conteudo"):
     canon = f"{DOMAIN}{path}"
     robots = '<meta name="robots" content="noindex,nofollow">' if TEST else ""
     img = f'<meta property="og:image" content="{esc(DOMAIN + og_image)}">' if og_image else ""
-    nav = f"""<a href="{SITE}/">Início</a>
-<a href="{SITE}/rolfing/">Atendimento</a>
-<a href="{SITE}/cursos/">Cursos</a>
-<a href="{BASE}/blog/" {'aria-current="page"' if nav_blog else ''}>Conteúdo</a>
-<a href="{SITE}/sobre-bruno-bernardes/">Sobre</a>"""
+    nav = site_nav(current)
     return f"""<!DOCTYPE html>
 <html lang="pt-BR"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -208,10 +212,8 @@ def page(title, desc, path, body, *, og_image=None, kind="website", nav_blog=Tru
 {head_tags()}
 {extra_head}
 </head><body>
-<header class="top"><div class="top-in">
-<a class="brand" href="{SITE}/"><b>Bruno Bernardes</b><span>Rolfing e Motricidade Humana</span></a>
-<nav class="menu" aria-label="Menu do site">{nav}</nav>
-</div></header>
+<header class="bb-top"><div class="bb-brand"><a href="{ROOT}/">Bruno Bernardes</a><span>Rolfing e Motricidade Humana</span></div>
+<nav class="bb-nav" aria-label="Menu do site">{nav}</nav></header>
 {body}
 <footer><div class="foot-in">
 <div><b>Bruno Bernardes</b><br>Rolfing e Motricidade Humana</div>
@@ -304,10 +306,109 @@ for p in posts:
           page(f"{p['title']} | Bruno Bernardes", desc, f"{BASE}/{p['slug']}/", art, og_image=og, kind="article",
                nav_blog=True, extra_head=f'<script type="application/ld+json">{ld}</script>'))
 
+# ---------- páginas: Início, Cursos, Sobre ----------
+PAGES_CSS = """
+.bb{color:#463A2E}
+.bb a.bb-btn{align-self:flex-start;display:inline-block;padding:14px 26px;border-radius:999px;background:#FFF1EA;color:#463A2E;font-size:17px;font-weight:700;text-decoration:none}
+.bb a.bb-btn:hover{opacity:.92;color:#463A2E}
+.bb-sec{padding:56px var(--bbp) 24px}
+.bb-label{margin:0 0 20px;font-size:14px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#204959}
+.bb-h1{margin:0 0 20px;font-size:clamp(40px,6vw,66px);line-height:1.05;font-weight:800;color:#463A2E;max-width:880px}
+.bb-lead{margin:0;max-width:620px;font-size:22px;line-height:1.5;font-weight:500}
+.bb-cards{display:flex;flex-wrap:wrap;gap:24px}
+.bb-card{flex:1 1 420px;min-height:300px;padding:40px;border-radius:16px;background:#BF4751;color:#FFF1EA;display:flex;flex-direction:column;justify-content:space-between;gap:28px}
+.bb-card .l{margin:0 0 14px;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#FFF1EA}
+.bb-card h2{margin:0 0 14px;font-size:36px;line-height:1.1;font-weight:800;color:#DFC5A4}
+.bb-card p.t{margin:0;max-width:440px;font-size:19px;line-height:1.5;font-weight:500;color:#FFF1EA}
+.bb-courses{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:24px}
+.bb-courses .bb-card{grid-column:span 2;flex:none;padding:32px}
+.bb-courses .bb-card:nth-child(n+4){grid-column:span 3}
+.bb-courses .bb-card h2{font-size:clamp(26px,2.6vw,32px)}
+@media(max-width:900px){.bb-courses .bb-card,.bb-courses .bb-card:nth-child(n+4){grid-column:span 3}}
+@media(max-width:640px){.bb-courses .bb-card,.bb-courses .bb-card:nth-child(n+4){grid-column:1/-1}}
+.bb-box{padding:48px;border-radius:16px;background:#204959;color:#FFF1EA;display:flex;flex-wrap:wrap;gap:24px 48px;align-items:center;justify-content:space-between}
+.bb-box h2{margin:0 0 12px;font-size:34px;line-height:1.15;font-weight:800;color:#FFF1EA;max-width:600px}
+.bb-box p{margin:0;font-size:20px;line-height:1.5;font-weight:500;color:#FFF1EA}
+.bb-box .bb-btn{padding:16px 28px!important;font-size:18px!important}
+.bb-box .bb-btns{display:flex;flex-wrap:wrap;gap:16px}
+.bb-hero{display:flex;flex-wrap:wrap;gap:40px 72px;align-items:center}
+.bb-hero .a{flex:1 1 480px}
+.bb-hero img{flex:1 1 340px;max-width:440px;width:100%;height:440px;object-fit:cover;border-radius:16px}
+.bb-text{max-width:820px;font-size:20px;line-height:1.65;font-weight:500}
+.bb-text h2{margin:0 0 24px;font-size:32px;line-height:1.2;font-weight:800}
+.bb-text p{margin:0 0 24px}
+.bb-text strong{font-weight:800}
+.bb-text img{border-radius:12px;height:auto;max-width:100%}
+.bb-text img.r{float:right;width:260px;margin:6px 0 16px 32px}
+.bb-text img.lf{float:left;width:210px;margin:6px 32px 16px 0}
+.bb-text:after{content:"";display:table;clear:both}
+.bb-home-cards .bb-card{min-height:340px;padding:44px}
+.bb-home-cards .bb-card-a{background:#204959}
+.bb-home-cards .bb-card h2{font-size:clamp(30px,4vw,44px)}
+.bb-home-cards .bb-card p.t{font-size:20px}
+.bb-recent-head{padding:0 var(--bbp);display:flex;flex-wrap:wrap;gap:12px 24px;align-items:baseline;justify-content:space-between;margin:40px 0 24px}
+.bb-recent-head h2{font-size:36px;line-height:1.1;font-weight:800;margin:0}
+.bb-recent-head a{font-size:18px;font-weight:700;color:#204959;text-decoration:none}
+.bb-recent-head a:hover{text-decoration:underline}
+.bb-recent{list-style:none;padding:0 var(--bbp) 56px;margin:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px 24px}
+@media(max-width:900px){.bb-recent{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.bb-recent{grid-template-columns:minmax(0,1fr)}}
+.bb-recent a{text-decoration:none;color:#463A2E;font-weight:700;font-size:20px;line-height:1.25}
+.bb-recent a:hover span{text-decoration:underline}
+.bb-recent img{width:100%;height:220px;object-fit:cover;border-radius:12px;display:block;margin:0 0 14px}
+@media(max-width:640px){.bb-card{padding:28px}.bb-card h2{font-size:30px}.bb-box{padding:28px}.bb-text img.r,.bb-text img.lf{float:none;display:block;margin:0 0 20px;width:100%}.bb-hero img{height:320px}}
+"""
+
+
+def site_page(title, desc, path, body, current):
+    return page(title, desc, path, f'<div class="bb"><style>{PAGES_CSS}</style>{body}</div>', current=current)
+
+
+def course_link(slug):
+    return f"{SITE}/{slug}/"
+
+
+latest = [p for p in posts if p.get("image") and str(p["image"]).startswith("/")][:6]
+recent = "".join(
+    f'<li><a href="{BASE}/{p["slug"]}/"><img src="{BASE}{p["image"]}" alt="" loading="lazy"><span>{esc(p["title"])}</span></a></li>'
+    for p in latest)
+home = f"""<div style="background:#FFF1EA;padding:56px var(--bbp) 40px">
+<p class="bb-label">Rolfing® e Motricidade Humana</p>
+<h1 class="bb-h1">Mais autonomia para o seu corpo.</h1>
+<p class="bb-lead" style="margin-bottom:40px">Atendimento presencial em São Paulo e cursos online.<br>Por onde você quer começar?</p>
+<div class="bb-cards bb-home-cards">
+<div class="bb-card bb-card-a"><div><p class="l">Atendimento</p><h2>Quero atendimento em São Paulo</h2><p class="t">Sessões presenciais no Brooklin, Moema e na Vila Madalena.</p></div><a class="bb-btn" href="{SITE}/rolfing/">Ver como funciona →</a></div>
+<div class="bb-card"><div><p class="l">Cursos</p><h2>Quero estudar com você</h2><p class="t">Cursos online sobre fáscia e educação do movimento.</p></div><a class="bb-btn" href="{ROOT}/cursos/">Conhecer os cursos →</a></div>
+</div></div>
+<div class="bb-recent-head"><h2>Textos recentes</h2><a href="{BASE}/blog/">Ver todos os artigos →</a></div>
+<ul class="bb-recent">{recent}</ul>"""
+write(f"{ROOT}/index.html", site_page("Bruno Bernardes | Rolfing e Motricidade Humana",
+      "Atendimento de Rolfing em São Paulo e cursos online sobre fáscia e educação do movimento.", f"{ROOT}/", home, "inicio"))
+
+COURSES = [("Para profissionais do movimento", "O Mapa da Fáscia", "Um panorama para entender a fáscia em um único curso.", "mapadafascia"),
+           ("Para praticantes e professores de yoga", "Yogaterapia Fascial", "O corpo explorado pela ciência do tecido fascial.", "yogaterapia"),
+           ("Para praticantes e professores de yoga", "Yoga Kuruntha", "Mais de 40 aulas para praticar e ensinar com segurança, com Adriana Camargo.", "kuruntha"),
+           ("Para profissionais da saúde", "Jornada do Paciente", "Crescimento sustentável para o seu consultório.", "jornada"),
+           ("Para professores de yoga", "Transforme Suas Aulas", "Mais repertório, métodos criativos e base teórica para as suas aulas.", "transforme")]
+cards = "".join(f'<article class="bb-card"><div><p class="l">{l}</p><h2>{n}</h2><p class="t">{t}</p></div><a class="bb-btn" href="{course_link(sl)}">Saber mais →</a></article>'
+                for l, n, t, sl in COURSES)
+cursos = f"""<section class="bb-sec" style="padding-top:56px"><p class="bb-label">Cursos online</p><h1 class="bb-h1">Estude o corpo em movimento.</h1><p class="bb-lead">Cinco cursos sobre fáscia, yoga e o cuidado com as pessoas. Escolha o que combina com o seu trabalho.</p></section>
+<section class="bb-sec"><div class="bb-courses">{cards}</div></section>
+<section class="bb-sec" style="padding-bottom:48px"><div class="bb-box"><div><h2>Mora em São Paulo?</h2><p>Atendo presencialmente no Brooklin, Moema e na Vila Madalena.</p></div><a class="bb-btn" href="{SITE}/rolfing/">Conhecer o atendimento →</a></div></section>"""
+write(f"{ROOT}/cursos/index.html", site_page("Cursos online | Bruno Bernardes", "Cinco cursos online sobre fáscia, yoga e o cuidado com as pessoas.", f"{ROOT}/cursos/", cursos, "cursos"))
+
+sobre_txt = open(os.path.join(HERE, "sobre.html"), encoding="utf-8").read().replace("{ROOT}", ROOT)
+sobre = f"""<section class="bb-sec" style="padding-top:56px"><div class="bb-hero"><div class="a"><p class="bb-label">Sobre</p><h1 class="bb-h1">Bruno Bernardes</h1></div><img src="{ROOT}/img/bruno-retrato.jpg" alt="Bruno Bernardes"></div></section>
+<section class="bb-sec"><div class="bb-text">{sobre_txt}</div></section>
+<section class="bb-sec" style="padding-bottom:48px"><div class="bb-box"><h2>Quer conversar sobre o seu caso ou estudar comigo?</h2><div class="bb-btns"><a class="bb-btn" href="{SITE}/rolfing/">Atendimento →</a><a class="bb-btn" href="{ROOT}/cursos/">Cursos →</a></div></div></section>"""
+write(f"{ROOT}/sobre-bruno-bernardes/index.html", site_page("Sobre Bruno Bernardes | Rolfing e Motricidade Humana",
+      "Rolfista, especialista em Fisiologia e Biomecânica do aparelho locomotor e educador do movimento há mais de 15 anos.", f"{ROOT}/sobre-bruno-bernardes/", sobre, "sobre"))
+shutil.copytree(os.path.join(HERE, "..", "site-src", "img"), os.path.join(OUT, "img"))
+
 # ---------- busca, sitemap, feed, robots ----------
 write("blog/search.json", json.dumps([{"t": p["title"], "d": p.get("description") or "", "u": f"{BASE}/{p['slug']}/",
                                        "c": pt_date(p["date"])} for p in posts], ensure_ascii=False))
-urls = [f"{DOMAIN}{BASE}/blog/"] + [f"{DOMAIN}{BASE}/blog/categoria/{s}/" for s in cats] + \
+urls = [f"{DOMAIN}{ROOT}/", f"{DOMAIN}{ROOT}/cursos/", f"{DOMAIN}{ROOT}/sobre-bruno-bernardes/", f"{DOMAIN}{BASE}/blog/"] + [f"{DOMAIN}{BASE}/blog/categoria/{s}/" for s in cats] + \
        [f"{DOMAIN}{BASE}/{p['slug']}/" for p in posts]
 write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
       "\n".join(f"<url><loc>{u}</loc></url>" for u in urls) + "\n</urlset>")
