@@ -1,0 +1,16 @@
+# Site estático de brunobernardes.com.br (gerado por blog/build.py)
+DirectoryIndex index.html index.php
+ErrorDocument 404 /404.html
+Options -Indexes
+RewriteEngine On
+RewriteCond %{HTTP_HOST} ^brunobernardes\.com\.br$ [NC]
+RewriteRule ^(.*)$ https://www.brunobernardes.com.br/$1 [R=301,L]
+RewriteCond %{HTTPS} !=on
+RewriteCond %{HTTP:X-Forwarded-Proto} !https
+RewriteCond %{HTTP_HOST} ^www\.brunobernardes\.com\.br$ [NC]
+RewriteRule ^(.*)$ https://www.brunobernardes.com.br/$1 [R=301,L]
+RewriteRule ^category/ /blog/ [R=301,L]
+RewriteRule ^tag/ /blog/ [R=301,L]
+RewriteRule ^depoimentos-rolfing/?$ /rolfing/ [R=301,L]
+RewriteRule ^perguntas-e-respostas-sobre-rolfing/?$ /rolfing/ [R=301,L]
+RewriteRule ^(rolfing-antiga|mapadafascia-antiga|yogaterapia-antiga|jornada-antiga|transforme-antiga)/?$ /cursos/ [R=301,L]

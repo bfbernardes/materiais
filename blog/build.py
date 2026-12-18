@@ -457,9 +457,17 @@ write(f"{ROOT}/agendar/index.html", page("Agendar | Bruno Bernardes", "Agende su
 nf = '<main><h1>Página não encontrada</h1><p>O endereço que você abriu não existe mais. Veja os textos do blog ou volte ao início.</p><p><a class="btn" href="%s/blog/">Ver os textos</a></p></main>' % BASE
 write("404.html", page("Página não encontrada | Bruno Bernardes", "Página não encontrada.", "/404.html", nf, current="conteudo"))
 if not TEST:
-    write(".htaccess", """ErrorDocument 404 /404.html
+    write(".htaccess", """# Site estático de brunobernardes.com.br (gerado por blog/build.py)
+DirectoryIndex index.html index.php
+ErrorDocument 404 /404.html
 Options -Indexes
 RewriteEngine On
+RewriteCond %{HTTP_HOST} ^brunobernardes\\.com\\.br$ [NC]
+RewriteRule ^(.*)$ https://www.brunobernardes.com.br/$1 [R=301,L]
+RewriteCond %{HTTPS} !=on
+RewriteCond %{HTTP:X-Forwarded-Proto} !https
+RewriteCond %{HTTP_HOST} ^www\\.brunobernardes\\.com\\.br$ [NC]
+RewriteRule ^(.*)$ https://www.brunobernardes.com.br/$1 [R=301,L]
 RewriteRule ^category/ /blog/ [R=301,L]
 RewriteRule ^tag/ /blog/ [R=301,L]
 RewriteRule ^depoimentos-rolfing/?$ /rolfing/ [R=301,L]
