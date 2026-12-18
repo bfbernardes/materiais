@@ -141,7 +141,7 @@ article figcaption{font-size:14px;color:#625E39}
 .pn{display:flex;flex-direction:column;gap:6px;padding:18px 22px;background:#fff;border:1px solid #DFC5A4;border-radius:12px;text-decoration:none;color:#463A2E}
 .pn:hover{border-color:#BF4751}.pn small{font-size:13px;font-weight:700;color:#BF4751}.pn span{font-size:17px;font-weight:700;line-height:1.35}.pn-r{text-align:right}
 @media(max-width:640px){.postnav{grid-template-columns:1fr}.pn-r{text-align:left}}
-.card{padding:0;overflow:hidden}.card>*:not(.th){margin-left:24px;margin-right:24px}.card>small{margin-top:6px}.card>p{margin-bottom:24px}
+.card{padding:0 0 28px;overflow:hidden}.card>*:not(.th){margin-left:24px;margin-right:24px}.card>small{margin-top:6px}
 .card .th{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;background:#FFF1EA}
 .card .th.ph{display:flex;align-items:center;justify-content:center;color:#BF4751;font-weight:800;font-size:20px;text-align:center;padding:16px}
 .card h2{font-size:21px;margin:0}
