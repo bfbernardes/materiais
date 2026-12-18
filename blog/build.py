@@ -199,6 +199,11 @@ def site_nav(current):
     return "".join(f'<a href="{u}"{" class=on" if k == current else ""}>{t}</a>' for k, u, t in items)
 
 
+ICON = (f'<link rel="icon" type="image/png" sizes="32x32" href="{BASE}/img/favicon-32.png">'
+        f'<link rel="icon" type="image/png" sizes="512x512" href="{BASE}/img/icone.png">'
+        f'<link rel="apple-touch-icon" href="{BASE}/img/apple-touch-icon.png">')
+
+
 def page(title, desc, path, body, *, og_image=None, kind="website", nav_blog=True, extra_head="", current="conteudo"):
     canon = f"{DOMAIN}{path}"
     robots = '<meta name="robots" content="noindex,nofollow">' if TEST else ""
@@ -210,6 +215,7 @@ def page(title, desc, path, body, *, og_image=None, kind="website", nav_blog=Tru
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(desc)}">
 {robots}
+{ICON}
 <link rel="canonical" href="{esc(canon)}">
 <meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}">
 <meta property="og:type" content="{kind}"><meta property="og:url" content="{esc(canon)}"><meta property="og:locale" content="pt_BR">{img}
@@ -438,6 +444,8 @@ NOINDEX = '<meta name="robots" content="noindex,nofollow">'
 
 
 def put_html(path, html_text):
+    if 'rel="icon"' not in html_text and "<head" in html_text.lower():
+        html_text = re.sub(r"(<head[^>]*>)", lambda m: m.group(1) + ICON, html_text, count=1, flags=re.I)
     if TEST and "noindex" not in html_text:
         html_text = re.sub(r"(<head[^>]*>)", r"\1" + NOINDEX, html_text, count=1, flags=re.I) if "<head" in html_text.lower() \
             else NOINDEX + html_text
