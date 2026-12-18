@@ -3,7 +3,7 @@ title: "Rolfing, adolescentes e postura"
 slug: rolfing-adolescentes-e-postura
 date: 2021-07-01
 updated: 2026-02-21
-categories: ["Sobre rolfing"]
+categories: ["Rolfing"]
 description: "O Rolfing ajuda nesta fase de adaptações na relação com o próprio corpo, com o espaço ocupado, na auto estima, na postura e no empoderamento dos adolescentes."
 image: /blog/images/2021/05/Screen-Shot-2021-05-18-at-09.52.53-2.png
 original_url: /rolfing-adolescentes-e-postura/

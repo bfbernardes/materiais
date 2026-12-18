@@ -3,7 +3,7 @@ title: "Massageador muscular de liberação miofascial: conforto ou solução?"
 slug: massageador-fascia-liberacao-miofascial
 date: 2026-02-09
 updated: 2026-02-21
-categories: ["Rolfing", "Sobre rolfing"]
+categories: ["Rolfing"]
 description: "O massageador funciona para a fáscia? Entenda como esse dispositivo pode impactar seu corpo e sua recuperação muscular."
 image: /blog/images/2026/02/Captura-de-Tela-2026-02-09-as-18.15.54.png
 original_url: /massageador-fascia-liberacao-miofascial/

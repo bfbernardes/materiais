@@ -3,7 +3,7 @@ title: "Quantas sessões de Rolfing você precisa?"
 slug: quantas-sessoes-de-rolfing-voce-precisa
 date: 2026-08-04
 updated: 2026-08-04
-categories: ["Sobre rolfing"]
+categories: ["Rolfing"]
 description: "Desde a primeira sessão de Rolfing já dá pra sentir mudanças, mas o número de sessões necessárias varia de acordo com o motivo que te trouxe até aqui."
 image: /blog/images/2025/06/ensaio_rolfing-35-scaled.jpg
 original_url: /quantas-sessoes-de-rolfing-voce-precisa/

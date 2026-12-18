@@ -3,7 +3,7 @@ title: "Como o trabalho modifica a postura?"
 slug: como-o-rolfing-modifica-postura-2
 date: 2017-12-21
 updated: 2026-06-09
-categories: ["Home"]
+categories: ["Rolfing"]
 description: "Toque, percepção, coordenação. Estes são os três meios de entrada que o Rolfing utilizada para que seu corpo se modifique, se relacione melhor com a gravidade e faz com que esta mudança seja duradoura."
 image: /blog/images/2017/05/Titulo-4.png
 original_url: /como-o-rolfing-modifica-postura-2/

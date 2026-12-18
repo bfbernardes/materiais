@@ -3,7 +3,7 @@ title: "O Rolfing me ajuda no esporte?"
 slug: o-rolfing-me-ajuda-no-esporte
 date: 2016-11-22
 updated: 2026-06-09
-categories: ["Home"]
+categories: ["Rolfing"]
 description: "O Rolfing melhora as relações das partes do corpo e ele passa a se movimentar de forma mais eficiente, gastando menos energia e de forma melhor coordenada."
 image: /blog/images/2016/11/Titulo.png
 original_url: /o-rolfing-me-ajuda-no-esporte/
