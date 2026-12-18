@@ -3,7 +3,7 @@ title: "Por que usamos sânscrito para ensinar Yoga?"
 slug: por-que-usamos-sanscrito-para-ensinar-yoga
 date: 2014-10-14
 updated: 2014-10-14
-categories: ["Yoga", "Yoga e filosofia"]
+categories: ["Yoga"]
 description: "\"Do mesmo jeito que a gastronomia leva nomes franceses, o Yoga deve levar nomes em sânscrito.\""
 image: /blog/images/2014/10/Sanskrit_Ka_1.png
 original_url: /por-que-usamos-sanscrito-para-ensinar-yoga/

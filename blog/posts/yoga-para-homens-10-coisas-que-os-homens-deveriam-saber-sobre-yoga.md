@@ -3,7 +3,7 @@ title: "10 coisas que os homens deveriam saber sobre yoga – Yoga para Homens"
 slug: yoga-para-homens-10-coisas-que-os-homens-deveriam-saber-sobre-yoga
 date: 2013-06-25
 updated: 2015-11-07
-categories: ["Yoga, ciência e saúde"]
+categories: ["Yoga"]
 description: "Muitas pessoas pensam que yoga e os homens não se misturam. Yoga não é tão pretensiosamente feminino quanto você pensa."
 original_url: /yoga-para-homens-10-coisas-que-os-homens-deveriam-saber-sobre-yoga/
 ---

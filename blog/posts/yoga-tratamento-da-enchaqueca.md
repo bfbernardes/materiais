@@ -3,7 +3,7 @@ title: "Yoga no tratamento da enchaqueca"
 slug: yoga-tratamento-da-enchaqueca
 date: 2014-06-12
 updated: 2014-06-12
-categories: ["Yoga, ciência e saúde"]
+categories: ["Yoga"]
 description: "Yoga colabora no tratamento da enchaqueca."
 image: /blog/images/2014/06/farmacias-santana-enxaqueca-infantil.jpg
 original_url: /yoga-tratamento-da-enchaqueca/

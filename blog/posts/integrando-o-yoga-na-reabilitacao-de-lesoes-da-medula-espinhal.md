@@ -3,7 +3,7 @@ title: "Integrando o Yoga na reabilitação de lesões da medula espinhal"
 slug: integrando-o-yoga-na-reabilitacao-de-lesoes-da-medula-espinhal
 date: 2013-09-17
 updated: 2017-03-16
-categories: ["Yoga, ciência e saúde"]
+categories: ["Yoga"]
 description: "Dalia decidiu utilizar o Yoga como atividade colaborativa no tratamento para seus pacientes, ele envolve posturas que movimentam o corpo todo como um"
 image: /blog/images/2013/09/47416534_007842060-1.jpg
 original_url: /integrando-o-yoga-na-reabilitacao-de-lesoes-da-medula-espinhal/

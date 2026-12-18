@@ -3,7 +3,7 @@ title: "Amigos antigos: Rolfing e Yoga"
 slug: amigos-antigos-rolfing-e-yoga
 date: 2013-08-20
 updated: 2015-11-07
-categories: ["Yoga", "Yoga, ciência e saúde"]
+categories: ["Yoga"]
 description: "Rolfing e yoga se complementam mutuamente, melhorando a estrutura, equilíbrio e flexibilidade."
 image: /blog/images/2013/08/url.jpeg
 original_url: /amigos-antigos-rolfing-e-yoga/

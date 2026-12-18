@@ -3,7 +3,7 @@ title: "Jogadores de futebol da Alemanha praticam Yoga"
 slug: jogadores-de-futebol-da-alemanha-praticam-yoga
 date: 2014-07-09
 updated: 2015-11-07
-categories: ["Yoga, ciência e saúde"]
+categories: ["Yoga"]
 description: "A equipe de futebol alemã continua explorando coisas inovadoras para ajudar a elevar o seu nível de jogo, desta vez praticando yoga com a ajuda do professor"
 image: /blog/images/2014/07/638994044.jpg
 original_url: /jogadores-de-futebol-da-alemanha-praticam-yoga/

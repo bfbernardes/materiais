@@ -3,7 +3,7 @@ title: "Pressão ocular e as posturas invertidas do Yoga"
 slug: pressao-ocular-e-posturas-invertidas-yoga
 date: 2014-06-12
 updated: 2015-11-07
-categories: ["Yoga, ciência e saúde"]
+categories: ["Yoga"]
 description: "A Academia Americana de Oftalmologia resolveu testar a postura e descobriu que não é bem assim: 75 praticantes de yoga voluntários foram monitorados antes,"
 image: /blog/images/2014/06/salamba2.jpg
 original_url: /pressao-ocular-e-posturas-invertidas-yoga/

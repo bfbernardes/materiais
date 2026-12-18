@@ -3,7 +3,7 @@ title: "O yoga como educação do movimento"
 slug: o-yoga-como-educacao-do-movimento
 date: 2016-01-18
 updated: 2017-07-25
-categories: ["Yoga", "Yoga, ciência e saúde"]
+categories: ["Yoga"]
 description: "A prática de Yoga pode lhe ajudar em questões que você sequer imagina."
 image: /blog/images/2016/01/moovement-.jpg
 original_url: /o-yoga-como-educacao-do-movimento/

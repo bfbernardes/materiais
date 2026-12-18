@@ -3,7 +3,7 @@ title: "Yamas, Niyamas e os passos do Yoga"
 slug: yamas-niyamas-e-os-passos-yoga
 date: 2014-07-23
 updated: 2014-07-17
-categories: ["Yoga", "Yoga e filosofia"]
+categories: ["Yoga"]
 description: "Yamas, Niyamas e os Passos do Yoga."
 image: /blog/images/2014/07/images.jpg
 original_url: /yamas-niyamas-e-os-passos-yoga/

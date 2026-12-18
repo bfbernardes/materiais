@@ -3,7 +3,7 @@ title: "Representação das emoções no yoga"
 slug: representacao-das-emocoes-no-yoga
 date: 2013-06-27
 updated: 2015-11-07
-categories: ["Yoga e filosofia"]
+categories: ["Yoga"]
 description: "Como nossa mente se comporta de acordo com o asana que executamos? Será que sentimos as mesmas coisas que nossos colegas quando estamos praticando?"
 original_url: /representacao-das-emocoes-no-yoga/
 ---

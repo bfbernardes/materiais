@@ -3,7 +3,7 @@ title: "A ciência do esporte, a corrida espacial e o poder de uma nação"
 slug: ciencia-esporte-corrida-espacial-e-o-poder-de-uma-nacao
 date: 2013-12-12
 updated: 2015-11-07
-categories: ["Yoga", "Yoga, ciência e saúde"]
+categories: ["Yoga"]
 description: "O que será que a corrida espacial da Guerra Fria ou até mesmo a Corrida Armamentista da Guerra Mundial tem a ver com a ciência do esporte? A resposta é: Tem"
 image: /blog/images/2013/12/Olimpiadas-racismo-EDUCADOR.jpg
 original_url: /ciencia-esporte-corrida-espacial-e-o-poder-de-uma-nacao/

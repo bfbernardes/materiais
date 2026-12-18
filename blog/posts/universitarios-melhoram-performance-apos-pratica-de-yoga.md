@@ -3,7 +3,7 @@ title: "Universitários melhoram performance após prática de Yoga"
 slug: universitarios-melhoram-performance-apos-pratica-de-yoga
 date: 2014-03-07
 updated: 2014-03-21
-categories: ["Yoga", "Yoga, ciência e saúde"]
+categories: ["Yoga"]
 description: "Psiquiatras descobrem que a prática de Yoga melhora performance mental em universitários. Foram testados 30 estudantes de 17 a 37 anos."
 image: /blog/images/2014/03/estudante.jpg
 original_url: /universitarios-melhoram-performance-apos-pratica-de-yoga/

@@ -3,7 +3,7 @@ title: "Crianças autistas apresentam melhoras com prática de yoga"
 slug: criancas-autistas-apresentam-melhoras-com-pratica-de-yoga
 date: 2013-08-15
 updated: 2015-11-07
-categories: ["Yoga", "Yoga, ciência e saúde"]
+categories: ["Yoga"]
 description: "Através dos séculos o yoga tem provado ser um importante exercício para a mente e o corpo. Também está se tornando uma forma promissora de terapia para"
 image: /blog/images/2013/08/images2.jpeg
 original_url: /criancas-autistas-apresentam-melhoras-com-pratica-de-yoga/

@@ -3,7 +3,7 @@ title: "Por um Yoga terapeutico menos “alopático”"
 slug: por-um-yoga-terapeutico-menos-alopatico
 date: 2016-05-07
 updated: 2016-05-07
-categories: ["Yoga", "Yoga e filosofia", "Yoga, ciência e saúde"]
+categories: ["Yoga"]
 description: "Atualmente vemos que mesmo esta disciplina, tão rica, tem sido levada à visão cartesiana das partes do ser humano como pequenas maquininhas, que quando"
 image: /blog/images/2016/01/shirshasana-2-bancos.jpg
 original_url: /por-um-yoga-terapeutico-menos-alopatico/

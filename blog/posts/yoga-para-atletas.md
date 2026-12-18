@@ -3,7 +3,7 @@ title: "Por que todo atleta deve praticar Yoga"
 slug: yoga-para-atletas
 date: 2014-02-24
 updated: 2014-03-05
-categories: ["Yoga", "Yoga, ciência e saúde"]
+categories: ["Yoga"]
 description: "Todos os atletas - independentemente do esporte ou disciplina - tem o potencial de aumentar a sua capacidade através da adoção da prática de yoga."
 image: /blog/images/2014/02/colin-Swimming-yoga.jpg
 original_url: /yoga-para-atletas/

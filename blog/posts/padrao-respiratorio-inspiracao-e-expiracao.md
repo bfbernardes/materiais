@@ -3,7 +3,7 @@ title: "Padrão da respiração: Inspiração e expiração"
 slug: padrao-respiratorio-inspiracao-e-expiracao
 date: 2016-05-23
 updated: 2016-10-17
-categories: ["Rolfing", "Yoga, ciência e saúde"]
+categories: ["Rolfing", "Yoga"]
 description: "Você ja reparou como funciona sua respiração? Como seu corpo se move quando você simplesmente respira, se seu tronco se expande, se as costelas se movem, como"
 image: /blog/images/2016/05/captura-de-pantalla-2013-12-07-a-las-10-53-21.png
 original_url: /padrao-respiratorio-inspiracao-e-expiracao/

@@ -3,7 +3,7 @@ title: "Asanas são 1% do que é Yoga"
 slug: asanas-sao-1-do-que-e-yoga
 date: 2015-03-20
 updated: 2017-01-18
-categories: ["Yoga", "Yoga e filosofia"]
+categories: ["Yoga"]
 description: "Se Asanas são tão poderosos e mudam a vida profundamente por si só, imagine toda a prática de Yoga que poder ser é anos luz mais poderosa e transformadora!"
 image: /blog/images/2014/07/imgres.jpg
 original_url: /asanas-sao-1-do-que-e-yoga/

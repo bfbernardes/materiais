@@ -3,7 +3,7 @@ title: "Sobre Yoga, lesões e acidentes"
 slug: sobre-yoga-lesoes-e-acidentes
 date: 2015-02-25
 updated: 2015-11-07
-categories: ["Yoga", "Yoga e filosofia", "Yoga, ciência e saúde"]
+categories: ["Yoga"]
 description: "Hatha Yoga, assim como qualquer atividade que se utiliza do corpo, expõe seus praticante a um risco que a meu ver deve ser calculado ante aos benefícios."
 image: /blog/images/2015/02/10394039_864137133644055_2239982497387418537_n.jpg
 original_url: /sobre-yoga-lesoes-e-acidentes/
