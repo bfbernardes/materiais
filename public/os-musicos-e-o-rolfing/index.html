@@ -44,6 +44,11 @@ article figcaption{font-size:14px;color:#625E39}
 .cards{display:grid;gap:20px;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));margin:32px 0}
 .card{background:#fff;border:1px solid #DFC5A4;border-radius:12px;padding:22px 24px;text-decoration:none;color:#463A2E;display:flex;flex-direction:column;gap:8px}
 .card:hover{border-color:#BF4751}
+.backs{margin:0 0 20px;font-size:16px;font-weight:700}.backs a{color:#BF4751;text-decoration:none}.backs a:hover{text-decoration:underline}.backs.top{margin:8px 0 24px}
+.postnav{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:48px 0 20px}
+.pn{display:flex;flex-direction:column;gap:6px;padding:18px 22px;background:#fff;border:1px solid #DFC5A4;border-radius:12px;text-decoration:none;color:#463A2E}
+.pn:hover{border-color:#BF4751}.pn small{font-size:13px;font-weight:700;color:#BF4751}.pn span{font-size:17px;font-weight:700;line-height:1.35}.pn-r{text-align:right}
+@media(max-width:640px){.postnav{grid-template-columns:1fr}.pn-r{text-align:left}}
 .card{padding:0;overflow:hidden}.card>*:not(.th){margin-left:24px;margin-right:24px}.card>small{margin-top:6px}.card>p{margin-bottom:24px}
 .card .th{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;background:#FFF1EA}
 .card .th.ph{display:flex;align-items:center;justify-content:center;color:#BF4751;font-weight:800;font-size:20px;text-align:center;padding:16px}
@@ -79,7 +84,7 @@ footer a{color:#FFF1EA}
 </head><body>
 <header class="bb-top"><div class="bb-brand"><a href="/">Bruno Bernardes</a><span>Rolfing e Motricidade Humana</span></div>
 <nav class="bb-nav" aria-label="Menu do site"><a href="/">Início</a><a href="/rolfing/">Atendimento</a><a href="/cursos/">Cursos</a><a href="/blog/" class=on>Conteúdo</a><a href="/sobre-bruno-bernardes/">Sobre</a></nav></header>
-<main><article><h1>Os músicos e o Rolfing</h1>
+<main><p class="backs top"><a href="/blog/">← Voltar aos textos</a></p><article><h1>Os músicos e o Rolfing</h1>
 <p class="meta">17 de agosto de 2017 · atualizado em 29 de novembro de 2017 · <a href="/blog/categoria/rolfing/">Rolfing</a></p>
 <img src="/blog/images/2017/08/F19E34F4-91AC-47AA-BB58-798BE6D3344C.jpeg" alt="" style="width:100%;margin:0 0 32px"><p>Músicos são atletas de movimentos geralmente pequenos e extremamente precisos. Horas e horas de prática refinam as habilidades e moldam seus corpos ao redor de seus instrumentos musicais.</p>
 <p>Após muito tempo, estes corpos moldados pelo amor a música sofrem as consequências da repetição dos movimentos, da mesma postura (muitas vezes pouco confortável) e na relação com o dia a dia da vida, como todos nós.</p>
@@ -88,6 +93,7 @@ footer a{color:#FFF1EA}
 <p>Ganha-se mais habilidade para perceber a hora de se ajustar, de descansar e não se machucar, ensinamos a compensar os desgastes da repetição constante e muitas vezes por horas a fio.</p>
 <p>Afinal, o amor a arte vem em primeiro lugar.</p>
 </article>
+<nav class="postnav" aria-label="Outros textos"><a class="pn pn-l" href="/o-uso-da-voz-na-ampliacao-da-imagem-corporal-e-no-desenvolvimento-da-relacao-com-o-cliente/"><small>← Mais recente em Rolfing</small><span>O uso da voz na ampliação da imagem corporal e no desenvolvimento da relação com o cliente</span></a><a class="pn pn-r" href="/usain-bolt-e-assimetria/"><small>Mais antigo em Rolfing →</small><span>Usain Bolt e a assimetria</span></a></nav><p class="backs"><a href="/blog/categoria/rolfing/">← Todos os textos de Rolfing</a> · <a href="/blog/">Todo o conteúdo</a></p>
 <aside class="cta"><h2>Quer conversar sobre o seu caso?</h2><p>Conheça como são as sessões de Rolfing em São Paulo.</p><a class="btn" href="/rolfing/">Ver o atendimento</a></aside>
 <section class="search" aria-labelledby="busca"><h2 id="busca">Buscar nos textos</h2>
 <label for="q" class="sr" style="position:absolute;left:-9999px">Buscar</label>

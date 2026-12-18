@@ -44,6 +44,11 @@ article figcaption{font-size:14px;color:#625E39}
 .cards{display:grid;gap:20px;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));margin:32px 0}
 .card{background:#fff;border:1px solid #DFC5A4;border-radius:12px;padding:22px 24px;text-decoration:none;color:#463A2E;display:flex;flex-direction:column;gap:8px}
 .card:hover{border-color:#BF4751}
+.backs{margin:0 0 20px;font-size:16px;font-weight:700}.backs a{color:#BF4751;text-decoration:none}.backs a:hover{text-decoration:underline}.backs.top{margin:8px 0 24px}
+.postnav{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:48px 0 20px}
+.pn{display:flex;flex-direction:column;gap:6px;padding:18px 22px;background:#fff;border:1px solid #DFC5A4;border-radius:12px;text-decoration:none;color:#463A2E}
+.pn:hover{border-color:#BF4751}.pn small{font-size:13px;font-weight:700;color:#BF4751}.pn span{font-size:17px;font-weight:700;line-height:1.35}.pn-r{text-align:right}
+@media(max-width:640px){.postnav{grid-template-columns:1fr}.pn-r{text-align:left}}
 .card{padding:0;overflow:hidden}.card>*:not(.th){margin-left:24px;margin-right:24px}.card>small{margin-top:6px}.card>p{margin-bottom:24px}
 .card .th{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;background:#FFF1EA}
 .card .th.ph{display:flex;align-items:center;justify-content:center;color:#BF4751;font-weight:800;font-size:20px;text-align:center;padding:16px}
@@ -79,7 +84,7 @@ footer a{color:#FFF1EA}
 </head><body>
 <header class="bb-top"><div class="bb-brand"><a href="/">Bruno Bernardes</a><span>Rolfing e Motricidade Humana</span></div>
 <nav class="bb-nav" aria-label="Menu do site"><a href="/">Início</a><a href="/rolfing/">Atendimento</a><a href="/cursos/">Cursos</a><a href="/blog/" class=on>Conteúdo</a><a href="/sobre-bruno-bernardes/">Sobre</a></nav></header>
-<main><article><h1>Por que todo atleta deve praticar Yoga</h1>
+<main><p class="backs top"><a href="/blog/">← Voltar aos textos</a></p><article><h1>Por que todo atleta deve praticar Yoga</h1>
 <p class="meta">24 de fevereiro de 2014 · atualizado em 5 de março de 2014 · <a href="/blog/categoria/yoga/">Yoga</a></p>
 <img src="/blog/images/2014/02/colin-Swimming-yoga.jpg" alt="" style="width:100%;margin:0 0 32px"><p>Traduzido de: www.mindbodygreen.com</p>
 <p>Todos os atletas – independentemente do esporte ou disciplina – tem o potencial de aumentar a sua capacidade através da adoção da prática de yoga. Eu iria mais longe ao dizer que, se você não está praticando yoga, você está competindo em desvantagem e perdendo uma oportunidade para melhorar seu desempenho. Aqui estão alguns benefícios:</p>
@@ -95,6 +100,7 @@ footer a{color:#FFF1EA}
 <p><strong>5. Conheci minha esposa no Yoga:</strong> O maior benefício que tenho colhido de yoga? Há 14 anos eu conheci a minha esposa em uma aula de yoga e estamos juntos desde então. Ela não só é uma professor de yoga fantástica como tem sido fundamental para fazer de mim um homem melhor e um atleta melhor. Então lá vai: Não subestime a extensão em que o yoga pode mudar a sua vida – você nunca sabe .</p>
 <p>À procura de uma vantagem atlética? É isso. Faça, antes que seu rival faça.</p>
 </article>
+<nav class="postnav" aria-label="Outros textos"><a class="pn pn-l" href="/universitarios-melhoram-performance-apos-pratica-de-yoga/"><small>← Mais recente em Yoga</small><span>Universitários melhoram performance após prática de Yoga</span></a><a class="pn pn-r" href="/ciencia-esporte-corrida-espacial-e-o-poder-de-uma-nacao/"><small>Mais antigo em Yoga →</small><span>A ciência do esporte, a corrida espacial e o poder de uma nação</span></a></nav><p class="backs"><a href="/blog/categoria/yoga/">← Todos os textos de Yoga</a> · <a href="/blog/">Todo o conteúdo</a></p>
 <aside class="cta"><h2>Quer conversar sobre o seu caso?</h2><p>Conheça como são as sessões de Rolfing em São Paulo.</p><a class="btn" href="/rolfing/">Ver o atendimento</a></aside>
 <section class="search" aria-labelledby="busca"><h2 id="busca">Buscar nos textos</h2>
 <label for="q" class="sr" style="position:absolute;left:-9999px">Buscar</label>

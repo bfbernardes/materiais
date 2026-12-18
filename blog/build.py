@@ -136,6 +136,11 @@ article figcaption{font-size:14px;color:#625E39}
 .cards{display:grid;gap:20px;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));margin:32px 0}
 .card{background:#fff;border:1px solid #DFC5A4;border-radius:12px;padding:22px 24px;text-decoration:none;color:#463A2E;display:flex;flex-direction:column;gap:8px}
 .card:hover{border-color:#BF4751}
+.backs{margin:0 0 20px;font-size:16px;font-weight:700}.backs a{color:#BF4751;text-decoration:none}.backs a:hover{text-decoration:underline}.backs.top{margin:8px 0 24px}
+.postnav{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:48px 0 20px}
+.pn{display:flex;flex-direction:column;gap:6px;padding:18px 22px;background:#fff;border:1px solid #DFC5A4;border-radius:12px;text-decoration:none;color:#463A2E}
+.pn:hover{border-color:#BF4751}.pn small{font-size:13px;font-weight:700;color:#BF4751}.pn span{font-size:17px;font-weight:700;line-height:1.35}.pn-r{text-align:right}
+@media(max-width:640px){.postnav{grid-template-columns:1fr}.pn-r{text-align:left}}
 .card{padding:0;overflow:hidden}.card>*:not(.th){margin-left:24px;margin-right:24px}.card>small{margin-top:6px}.card>p{margin-bottom:24px}
 .card .th{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;background:#FFF1EA}
 .card .th.ph{display:flex;align-items:center;justify-content:center;color:#BF4751;font-weight:800;font-size:20px;text-align:center;padding:16px}
@@ -291,6 +296,19 @@ for s, c in cats.items():
              f"{c['name']} | Bruno Bernardes", f"Textos sobre {c['name']} de Bruno Bernardes.", c["name"], current=s)
 
 # ---------- posts ----------
+def post_nav(p):
+    c0 = slugify(p["cats"][0]) if p["cats"] else None
+    lst = cats[c0]["posts"] if c0 in cats else posts
+    i = next(k for k, q in enumerate(lst) if q["slug"] == p["slug"])
+    newer = lst[i - 1] if i > 0 else None
+    older = lst[i + 1] if i + 1 < len(lst) else None
+    cname = cats[c0]["name"] if c0 in cats else "Conteúdo"
+    def box(q, lab, cls):
+        return (f'<a class="pn {cls}" href="{BASE}/{q["slug"]}/"><small>{lab}</small><span>{esc(q["title"])}</span></a>' if q else '<span></span>')
+    return (f'<nav class="postnav" aria-label="Outros textos">{box(newer, "← Mais recente em " + cname, "pn-l")}{box(older, "Mais antigo em " + cname + " →", "pn-r")}</nav>'
+            f'<p class="backs"><a href="{BASE}/blog/categoria/{c0}/">← Todos os textos de {esc(cname)}</a> · <a href="{BASE}/blog/">Todo o conteúdo</a></p>')
+
+
 for p in posts:
     body_md = fix_links(p["body"], p["slug"])
     content = md.render(body_md)
@@ -299,9 +317,10 @@ for p in posts:
     desc = (p.get("description") or "").strip()
     cover = (f'<img src="{BASE}{p["image"]}" alt="" style="width:100%;margin:0 0 32px">'
              if p.get("image") and str(p["image"]).startswith("/") else "")
-    art = f"""<main><article><h1>{esc(p['title'])}</h1>
+    art = f"""<main><p class="backs top"><a href="{BASE}/blog/">← Voltar aos textos</a></p><article><h1>{esc(p['title'])}</h1>
 <p class="meta">{pt_date(p['date'])}{upd} · {cat_links}</p>
 {cover}{content}</article>
+{post_nav(p)}
 <aside class="cta"><h2>Quer conversar sobre o seu caso?</h2><p>Conheça como são as sessões de Rolfing em São Paulo.</p><a class="btn" href="{SITE}/rolfing/">Ver o atendimento</a></aside>
 {search_box()}</main>"""
     ld = json.dumps({"@context": "https://schema.org", "@type": "BlogPosting", "headline": p["title"],

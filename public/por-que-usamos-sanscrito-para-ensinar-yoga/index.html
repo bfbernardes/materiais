@@ -44,6 +44,11 @@ article figcaption{font-size:14px;color:#625E39}
 .cards{display:grid;gap:20px;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));margin:32px 0}
 .card{background:#fff;border:1px solid #DFC5A4;border-radius:12px;padding:22px 24px;text-decoration:none;color:#463A2E;display:flex;flex-direction:column;gap:8px}
 .card:hover{border-color:#BF4751}
+.backs{margin:0 0 20px;font-size:16px;font-weight:700}.backs a{color:#BF4751;text-decoration:none}.backs a:hover{text-decoration:underline}.backs.top{margin:8px 0 24px}
+.postnav{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:48px 0 20px}
+.pn{display:flex;flex-direction:column;gap:6px;padding:18px 22px;background:#fff;border:1px solid #DFC5A4;border-radius:12px;text-decoration:none;color:#463A2E}
+.pn:hover{border-color:#BF4751}.pn small{font-size:13px;font-weight:700;color:#BF4751}.pn span{font-size:17px;font-weight:700;line-height:1.35}.pn-r{text-align:right}
+@media(max-width:640px){.postnav{grid-template-columns:1fr}.pn-r{text-align:left}}
 .card{padding:0;overflow:hidden}.card>*:not(.th){margin-left:24px;margin-right:24px}.card>small{margin-top:6px}.card>p{margin-bottom:24px}
 .card .th{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;background:#FFF1EA}
 .card .th.ph{display:flex;align-items:center;justify-content:center;color:#BF4751;font-weight:800;font-size:20px;text-align:center;padding:16px}
@@ -79,7 +84,7 @@ footer a{color:#FFF1EA}
 </head><body>
 <header class="bb-top"><div class="bb-brand"><a href="/">Bruno Bernardes</a><span>Rolfing e Motricidade Humana</span></div>
 <nav class="bb-nav" aria-label="Menu do site"><a href="/">Início</a><a href="/rolfing/">Atendimento</a><a href="/cursos/">Cursos</a><a href="/blog/" class=on>Conteúdo</a><a href="/sobre-bruno-bernardes/">Sobre</a></nav></header>
-<main><article><h1>Por que usamos sânscrito para ensinar Yoga?</h1>
+<main><p class="backs top"><a href="/blog/">← Voltar aos textos</a></p><article><h1>Por que usamos sânscrito para ensinar Yoga?</h1>
 <p class="meta">14 de outubro de 2014 · <a href="/blog/categoria/yoga/">Yoga</a></p>
 <img src="/blog/images/2014/10/Sanskrit_Ka_1.png" alt="" style="width:100%;margin:0 0 32px"><p>No começo os alunos estranham muito os nomes das posturas em sânscrito quando são ditas pela primeira vez, depois o ouvido vai se acostumando e até alguns nomes já são “obedecidos” em aula. Digo sempre que “shavasana” é a primeira palavra em sânscrito que o aluno aprende e gosta. Por que será?</p>
 <p>O sânscrito é o idioma das escrituras antigas e  da Índia, foi com ele que também foram escritos o Bhagavad Gita, um texto épico muito famoso e inclusive os Vedas, de onde veio toda a sabedoria do Yoga. Fazer a tradução livre dos nomes das posturas de yoga, é, na minha opinião, reduzir uma sabedoria milenar em uma simples tradução por símbolos, por exemplo: Paschmotanasana é traduzida como a postura da pinça mas a na verdade o que a palavra quer dizer é  Postura do Alongamento Posterior Intenso, isso sem falar das várias interpretações que se pode dar às sílabas separadamente.</p>
@@ -90,6 +95,7 @@ footer a{color:#FFF1EA}
 <p>Para mim já é mais que um bom motivo!</p>
 <p>Aprender qualquer lingua é questão de tempo e repetição. Ao longo das aulas os ouvidos se acostumam e as palavras saem…</p>
 </article>
+<nav class="postnav" aria-label="Outros textos"><a class="pn pn-l" href="/sobre-yoga-lesoes-e-acidentes/"><small>← Mais recente em Yoga</small><span>Sobre Yoga, lesões e acidentes</span></a><a class="pn pn-r" href="/escoliose-melhora-quase-50-com-pratica-de-15-minuto-por-dia/"><small>Mais antigo em Yoga →</small><span>Escoliose melhora quase 50% com prática de yoga de 1,5 minutos por dia</span></a></nav><p class="backs"><a href="/blog/categoria/yoga/">← Todos os textos de Yoga</a> · <a href="/blog/">Todo o conteúdo</a></p>
 <aside class="cta"><h2>Quer conversar sobre o seu caso?</h2><p>Conheça como são as sessões de Rolfing em São Paulo.</p><a class="btn" href="/rolfing/">Ver o atendimento</a></aside>
 <section class="search" aria-labelledby="busca"><h2 id="busca">Buscar nos textos</h2>
 <label for="q" class="sr" style="position:absolute;left:-9999px">Buscar</label>
