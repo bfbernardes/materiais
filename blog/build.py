@@ -630,6 +630,10 @@ write("feed.xml", f'<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><
       f"<link>{DOMAIN}{BASE}/blog/</link><description>Rolfing e Motricidade Humana</description><language>pt-BR</language>{items}</channel></rss>")
 write("robots.txt", "User-agent: *\nDisallow: /\n" if TEST else f"User-agent: *\nAllow: /\nSitemap: {DOMAIN}/sitemap.xml\n")
 
+# verificação de propriedade no Google Search Console (não remover: o Google confere de tempos em tempos)
+if not TEST:
+    write("googlee68ce64a40fd19ee.html", "google-site-verification: googlee68ce64a40fd19ee.html")
+
 print(f"{len(posts)} posts, {len(cats)} categorias -> {OUT}")
 if broken_links:
     print("Links internos para textos que não existem mais:")
