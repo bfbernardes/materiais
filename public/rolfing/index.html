@@ -32,7 +32,7 @@
 #lpr .btn-c:hover{background:#DFC5A4!important}
 #lpr .track{scrollbar-width:thin;scrollbar-color:#625E39 transparent}
 #lpr .g4{grid-template-columns:repeat(4,minmax(0,1fr))}
-@media (max-width:1100px){#lpr .g4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:1400px){#lpr .g4{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:640px){#lpr .g4{grid-template-columns:minmax(0,1fr)}}
 #lpr .g3{grid-template-columns:repeat(3,minmax(0,1fr))}
 @media (max-width:1000px){#lpr .g3{grid-template-columns:minmax(0,1fr)}}
@@ -98,7 +98,7 @@ html{scroll-behavior:smooth}
 <h2 style="margin:0;font-size:32px;line-height:1.15;font-weight:800">Primeira consulta online</h2>
 <p style="margin:0;font-size:20px;line-height:1.5;font-weight:500">De 30 a 40 minutos para conversarmos sobre a sua rotina, o seu histórico e as suas expectativas. Ao final, indico os caminhos possíveis e combinamos juntos os próximos passos.</p>
 <div style="display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 20px"><span style="font-size:44px;font-weight:800;line-height:1">R$ 140,00</span><span style="font-size:17px;font-weight:600">primeira consulta online</span></div>
-<p style="margin:0;font-size:17px;line-height:1.5;font-weight:600">Sessão presencial: R$ 420,00, paga ao final de cada encontro. Se esse valor for um obstáculo para você, me envie uma mensagem e conversamos.</p>
+<p style="margin:0;font-size:17px;line-height:1.5;font-weight:600">Sessão presencial: R$ 420,00, paga ao final de cada encontro.</p>
 <div style="display:flex;flex-direction:column;gap:12px">
 <a class="btn-t" href="https://www.brunobernardes.com.br/agendar" style="display:flex;align-items:center;justify-content:center;min-height:52px;background:#BF4751;color:#FFF1EA;font-size:18px;font-weight:700;border-radius:999px">Agendar primeira consulta</a>
 <a class="btn-c" href="https://wa.me/5511965004400?text=Ol%C3%A1%2C%20Bruno!%20Vi%20sua%20p%C3%A1gina%20sobre%20Rolfing%20e%20gostaria%20de%20saber%20mais%20sobre%20a%20primeira%20consulta." style="display:flex;align-items:center;justify-content:center;min-height:52px;border:2px solid #463A2E;color:#463A2E;font-size:18px;font-weight:700;border-radius:999px">Prefiro enviar uma mensagem</a>
@@ -138,10 +138,13 @@ html{scroll-behavior:smooth}
 <!-- O TRABALHO -->
 <section id="metodo" style="background:#323D00;color:#FFF1EA">
 <div style="max-width:1440px;margin:0 auto;box-sizing:border-box;padding:clamp(28px,2.3vw,32px) clamp(24px,6.67vw,96px);display:flex;flex-direction:column;gap:32px">
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(420px,100%),1fr));gap:clamp(32px,5vw,72px);align-items:center">
 <div style="display:flex;flex-direction:column;gap:20px;max-width:820px">
 <span style="font-size:14px;font-weight:700;letter-spacing:.14em;text-transform:uppercase">O que é o Rolfing</span>
 <h2 style="margin:0;font-size:clamp(32px,3.4vw,44px);line-height:1.1;font-weight:800;text-wrap:balance">Um método para organizar postura e movimento, com o corpo inteiro em vista.</h2>
 <p style="margin:0;font-size:22px;line-height:1.5;font-weight:500;text-wrap:pretty">O Rolfing, também chamado Integração Estrutural, trabalha em três frentes ao mesmo tempo. Cada uma sustenta as outras, e é a soma delas que deixa o resultado duradouro.</p>
+</div>
+<img id="foto-sessao" src="assets/sessao.jpg" alt="Bruno Bernardes durante uma sessão de Rolfing" loading="lazy" style="display:block;width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:24px">
 </div>
 <div style="display:grid;gap:24px" class="g3">
 <div style="background:#FFF1EA;color:#463A2E;border-radius:24px;padding:28px;display:flex;flex-direction:column;gap:14px">
@@ -183,7 +186,7 @@ html{scroll-behavior:smooth}
 <div style="background:#DFC5A4;border-radius:24px;padding:28px;display:flex;flex-direction:column;gap:14px">
 <span style="font-size:14px;font-weight:700;letter-spacing:.14em;text-transform:uppercase">Etapa 2</span>
 <h3 style="margin:0;font-size:28px;font-weight:800;line-height:1.15">Dez sessões presenciais</h3>
-<p style="margin:0;font-size:19px;line-height:1.55;font-weight:500">O método clássico segue uma sequência de dez sessões, semanais ou quinzenais. Cada uma cuida de uma parte do corpo, sempre em relação ao todo. Entre as sessões, continuo em contato com você, dentro e fora do consultório, para entender o que machuca ou desorganiza, propor atividades e ver como você funciona no dia a dia. O ritmo muda de pessoa para pessoa. Cada sessão presencial custa R$ 420,00, e quem tiver dificuldade com esse valor pode falar comigo.</p>
+<p style="margin:0;font-size:19px;line-height:1.55;font-weight:500">Uma sequência semanal ou quinzenal, em que cada sessão cuida de uma parte do corpo em relação ao todo. Entre elas, continuo em contato com você para entender o que machuca, propor atividades e acompanhar o seu dia a dia.</p>
 </div>
 <div style="background:#DFC5A4;border-radius:24px;padding:28px;display:flex;flex-direction:column;gap:14px">
 <span style="font-size:14px;font-weight:700;letter-spacing:.14em;text-transform:uppercase">Etapa 3</span>
@@ -192,56 +195,6 @@ html{scroll-behavior:smooth}
 </div>
 </div>
 <p style="margin:0;font-size:20px;line-height:1.5;font-weight:600;max-width:820px;text-wrap:pretty">Também é possível fazer uma única sessão, apenas para sentir como o trabalho funciona antes de decidir.</p>
-</div>
-</section>
-
-<!-- PARA QUEM -->
-<section style="background:#625E39;color:#FFF1EA">
-<div style="max-width:1440px;margin:0 auto;box-sizing:border-box;padding:clamp(28px,2.3vw,32px) clamp(24px,6.67vw,96px);display:flex;flex-direction:column;gap:32px">
-<div style="display:flex;flex-direction:column;gap:20px;max-width:820px">
-<span style="font-size:14px;font-weight:700;letter-spacing:.14em;text-transform:uppercase">Para quem é indicado</span>
-<h2 style="margin:0;font-size:clamp(32px,3.4vw,44px);line-height:1.1;font-weight:800;text-wrap:balance">Quatro situações que vejo todas as semanas no consultório.</h2>
-</div>
-<div style="display:grid;gap:24px" class="g4">
-<div style="border:2px solid #FFF1EA;border-radius:24px;padding:28px;display:flex;flex-direction:column;gap:16px">
-<h3 style="margin:0;font-size:26px;font-weight:800;line-height:1.2">Dor que não vai embora</h3>
-<p style="margin:0;font-size:19px;line-height:1.55;font-weight:500">Dores musculoesqueléticas crônicas, ligadas à sobrecarga da rotina, que já passaram por vários tratamentos sem resolver a causa.</p>
-</div>
-<div style="border:2px solid #FFF1EA;border-radius:24px;padding:28px;display:flex;flex-direction:column;gap:16px">
-<h3 style="margin:0;font-size:26px;font-weight:800;line-height:1.2">Esporte e desempenho</h3>
-<p style="margin:0;font-size:19px;line-height:1.55;font-weight:500">Atletas amadores e profissionais que querem prevenir lesões e se mover melhor. Trabalhei dez anos em academia e pratico natação, então conheço o assunto por dentro.</p>
-</div>
-<div style="border:2px solid #FFF1EA;border-radius:24px;padding:28px;display:flex;flex-direction:column;gap:16px">
-<h3 style="margin:0;font-size:26px;font-weight:800;line-height:1.2">Postura e estética</h3>
-<p style="margin:0;font-size:19px;line-height:1.55;font-weight:500">Quem se incomoda com o próprio alinhamento no espelho ou nas fotos e quer um corpo mais organizado e mais confortável, por dentro e por fora.</p>
-</div>
-<div style="border:2px solid #FFF1EA;border-radius:24px;padding:28px;display:flex;flex-direction:column;gap:16px">
-<h3 style="margin:0;font-size:26px;font-weight:800;line-height:1.2">Autoconhecimento</h3>
-<p style="margin:0;font-size:19px;line-height:1.55;font-weight:500">Explorar o corpo e compreendê-lo é uma forma terapêutica de auto-observação e de conhecimento de si. Ao perceber seu corpo de forma mais ampliada e refinada, você pode ressignificar histórias, formas de se mover e se compreender melhor.</p>
-</div>
-</div>
-</div>
-</section>
-
-<!-- QUEM SOU -->
-<section id="quem-sou" style="background:#FFF1EA">
-<div style="max-width:1440px;margin:0 auto;box-sizing:border-box;padding:clamp(28px,2.3vw,32px) clamp(24px,6.67vw,96px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(420px,100%),1fr));gap:clamp(32px,5vw,72px);align-items:start">
-<img src="assets/foto-bruno.jpg" alt="Retrato de Bruno Bernardes" style="width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:24px;display:block">
-<div style="display:flex;flex-direction:column;gap:24px">
-<span style="font-size:14px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#625E39">Quem conduz</span>
-<h2 style="margin:0;font-size:clamp(32px,3.4vw,44px);line-height:1.1;font-weight:800;text-wrap:balance">Bruno Bernardes</h2>
-<p style="margin:0;font-size:22px;line-height:1.5;font-weight:500;text-wrap:pretty">Rolfista, especialista em Fisiologia e Biomecânica do Aparelho Locomotor. Atuo há mais de 15 anos com educação do movimento, no consultório, em escolas, em academias e como professor de Yoga e instrutor de professores.</p>
-<p style="margin:0;font-size:19px;line-height:1.5;font-weight:500;text-wrap:pretty">Motricidade Humana é o nome que dou ao modo como olho o corpo: pela biomecânica, pelo Yoga, pela escuta da psicanálise e pela neurociência ao mesmo tempo. O Rolfing é o método onde essa integração vira prática no consultório.</p>
-<ul style="margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:14px;font-size:19px;line-height:1.5;font-weight:500">
-<li style="border-top:1px solid #DFC5A4;padding-top:14px">Certificação pelo Rolf Institute</li>
-<li style="border-top:1px solid #DFC5A4;padding-top:14px">Especialização em Fisiologia e Biomecânica do Aparelho Locomotor (IOT-HC-FMUSP)</li>
-<li style="border-top:1px solid #DFC5A4;padding-top:14px">Formação em Terapia Craniossacral e Manipulação Visceral</li>
-<li style="border-top:1px solid #DFC5A4;padding-top:14px">Cinco anos de estudos de psicanálise winnicottiana&nbsp;</li>
-<li style="border-top:1px solid #DFC5A4;padding-top:14px">Pós-graduação em Neurociências no Hospital Sírio-Libanês, iniciada em 2026</li>
-<li style="border-top:1px solid #DFC5A4;padding-top:14px">Instrutor de Relação Terapêutica na formação em terapia somática InnerBalance e ex-diretor de Comunicação da Associação Brasileira de Rolfing</li>
-</ul>
-<p style="margin:0;font-size:17px;line-height:1.5;font-weight:500;color:#625E39;text-wrap:pretty">O Rolfing complementa o acompanhamento médico e não o substitui.</p>
-</div>
 </div>
 </section>
 
@@ -297,6 +250,56 @@ html{scroll-behavior:smooth}
 <div style="position:relative;width:100%;aspect-ratio:9/16;border-radius:14px;overflow:hidden;background:#463A2E"><img src="https://i.ytimg.com/vi/e9B6jwz9jT4/hqdefault.jpg" alt="Relato de Camila" loading="lazy" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block"><button type="button" aria-label="Reproduzir relato de Camila" data-yt="e9B6jwz9jT4" data-lpr="play" style="position:absolute;inset:0;width:100%;height:100%;border:0;background:rgba(70,58,46,.18);cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0"><span style="width:64px;height:64px;border-radius:50%;background:#FFF1EA;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 16px rgba(70,58,46,.35)"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true" style="margin-left:4px"><path d="M6 3.5v17l14-8.5z" fill="#BF4751"/></svg></span></button></div>
 <figcaption style="display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:0 6px 6px"><span style="font-size:22px;font-weight:800">Camila</span><a href="https://www.youtube.com/watch?v=e9B6jwz9jT4" target="_blank" rel="noopener" style="font-size:14px;font-weight:600;color:#625E39;text-decoration:underline">Abrir no YouTube</a></figcaption>
 </figure>
+</div>
+</div>
+</section>
+
+<!-- PARA QUEM -->
+<section style="background:#625E39;color:#FFF1EA">
+<div style="max-width:1440px;margin:0 auto;box-sizing:border-box;padding:clamp(28px,2.3vw,32px) clamp(24px,6.67vw,96px);display:flex;flex-direction:column;gap:32px">
+<div style="display:flex;flex-direction:column;gap:20px;max-width:820px">
+<span style="font-size:14px;font-weight:700;letter-spacing:.14em;text-transform:uppercase">Para quem é indicado</span>
+<h2 style="margin:0;font-size:clamp(32px,3.4vw,44px);line-height:1.1;font-weight:800;text-wrap:balance">Quatro situações que vejo todas as semanas no consultório.</h2>
+</div>
+<div style="display:grid;gap:24px" class="g4">
+<div style="border:2px solid #FFF1EA;border-radius:24px;padding:28px;display:flex;flex-direction:column;gap:16px">
+<h3 style="margin:0;font-size:26px;font-weight:800;line-height:1.2">Dor que não vai embora</h3>
+<p style="margin:0;font-size:19px;line-height:1.55;font-weight:500">Dores musculoesqueléticas crônicas, ligadas à sobrecarga da rotina, que já passaram por vários tratamentos sem resolver a causa.</p>
+</div>
+<div style="border:2px solid #FFF1EA;border-radius:24px;padding:28px;display:flex;flex-direction:column;gap:16px">
+<h3 style="margin:0;font-size:26px;font-weight:800;line-height:1.2">Esporte e desempenho</h3>
+<p style="margin:0;font-size:19px;line-height:1.55;font-weight:500">Atletas amadores e profissionais que querem prevenir lesões e se mover melhor. Trabalhei dez anos em academia e pratico natação, então conheço o assunto por dentro.</p>
+</div>
+<div style="border:2px solid #FFF1EA;border-radius:24px;padding:28px;display:flex;flex-direction:column;gap:16px">
+<h3 style="margin:0;font-size:26px;font-weight:800;line-height:1.2">Postura e estética</h3>
+<p style="margin:0;font-size:19px;line-height:1.55;font-weight:500">Quem se incomoda com o próprio alinhamento no espelho ou nas fotos e quer um corpo mais organizado e mais confortável, por dentro e por fora.</p>
+</div>
+<div style="border:2px solid #FFF1EA;border-radius:24px;padding:28px;display:flex;flex-direction:column;gap:16px">
+<h3 style="margin:0;font-size:26px;font-weight:800;line-height:1.2">Autoconhecimento</h3>
+<p style="margin:0;font-size:19px;line-height:1.55;font-weight:500">Explorar o corpo e compreendê-lo é uma forma terapêutica de auto-observação e de conhecimento de si. Ao perceber seu corpo de forma mais ampliada e refinada, você pode ressignificar histórias, formas de se mover e se compreender melhor.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- QUEM SOU -->
+<section id="quem-sou" style="background:#FFF1EA">
+<div style="max-width:1440px;margin:0 auto;box-sizing:border-box;padding:clamp(28px,2.3vw,32px) clamp(24px,6.67vw,96px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(420px,100%),1fr));gap:clamp(32px,5vw,72px);align-items:start">
+<img src="assets/foto-bruno.jpg" alt="Retrato de Bruno Bernardes" style="width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:24px;display:block">
+<div style="display:flex;flex-direction:column;gap:24px">
+<span style="font-size:14px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#625E39">Quem conduz</span>
+<h2 style="margin:0;font-size:clamp(32px,3.4vw,44px);line-height:1.1;font-weight:800;text-wrap:balance">Bruno Bernardes</h2>
+<p style="margin:0;font-size:22px;line-height:1.5;font-weight:500;text-wrap:pretty">Rolfista, especialista em Fisiologia e Biomecânica do Aparelho Locomotor. Atuo há mais de 15 anos com educação do movimento, no consultório, em escolas, em academias e como professor de Yoga e instrutor de professores.</p>
+<p style="margin:0;font-size:19px;line-height:1.5;font-weight:500;text-wrap:pretty">Motricidade Humana é o nome que dou ao modo como olho o corpo: pela biomecânica, pelo Yoga, pela escuta da psicanálise e pela neurociência ao mesmo tempo. O Rolfing é o método onde essa integração vira prática no consultório.</p>
+<ul style="margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:14px;font-size:19px;line-height:1.5;font-weight:500">
+<li style="border-top:1px solid #DFC5A4;padding-top:14px">Certificação pelo Rolf Institute</li>
+<li style="border-top:1px solid #DFC5A4;padding-top:14px">Especialização em Fisiologia e Biomecânica do Aparelho Locomotor (IOT-HC-FMUSP)</li>
+<li style="border-top:1px solid #DFC5A4;padding-top:14px">Formação em Terapia Craniossacral e Manipulação Visceral</li>
+<li style="border-top:1px solid #DFC5A4;padding-top:14px">Cinco anos de estudos de psicanálise winnicottiana&nbsp;</li>
+<li style="border-top:1px solid #DFC5A4;padding-top:14px">Pós-graduação em Neurociências no Hospital Sírio-Libanês, iniciada em 2026</li>
+<li style="border-top:1px solid #DFC5A4;padding-top:14px">Instrutor de Relação Terapêutica na formação em terapia somática InnerBalance e ex-diretor de Comunicação da Associação Brasileira de Rolfing</li>
+</ul>
+<p style="margin:0;font-size:17px;line-height:1.5;font-weight:500;color:#625E39;text-wrap:pretty">O Rolfing complementa o acompanhamento médico e não o substitui.</p>
 </div>
 </div>
 </section>
