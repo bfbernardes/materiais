@@ -262,7 +262,38 @@ def card(p):
     return f"""<a class="card" href="{BASE}/{p['slug']}/">{th}<small>{pt_date(p['date'])} · {esc(', '.join(p['cats']))}</small><h2>{esc(p['title'])}</h2><p>{esc(d)}</p></a>"""
 
 
+YT_IFRAME = re.compile(r'<iframe\b[^>]*?src="https://www\.youtube\.com/embed/([A-Za-z0-9_-]+)[^"]*"[^>]*>', re.I)
+VIDEO_FALLBACK_DATE = "2026-12-18"  # data de publicação do site; ajustar se souber a data real do upload no YouTube
+
+
+def add_video_ld(content):
+    """Dados estruturados VideoObject (com thumbnailUrl) para cada vídeo do YouTube incorporado na página.
+    Sem isso o Search Console avisa 'Nenhum URL de miniatura enviado'."""
+    if "</head>" not in content:
+        return content
+    vids, seen = [], set()
+    for m in YT_IFRAME.finditer(content):
+        vid = m.group(1)
+        if vid in seen:
+            continue
+        seen.add(vid)
+        t = re.search(r'title="([^"]*)"', m.group(0))
+        name = html.unescape(t.group(1)) if t else "Vídeo"
+        dp = re.search(r'"datePublished":\s*"(\d{4}-\d{2}-\d{2})"', content)
+        vids.append({"@context": "https://schema.org", "@type": "VideoObject", "name": name,
+                     "description": name + " – Bruno Bernardes.",
+                     "thumbnailUrl": [f"https://i.ytimg.com/vi/{vid}/hqdefault.jpg"],
+                     "uploadDate": dp.group(1) if dp else VIDEO_FALLBACK_DATE,
+                     "embedUrl": f"https://www.youtube.com/embed/{vid}",
+                     "contentUrl": f"https://www.youtube.com/watch?v={vid}"})
+    if not vids:
+        return content
+    tags = "".join('<script type="application/ld+json">' + json.dumps(v, ensure_ascii=False) + "</script>" for v in vids)
+    return content.replace("</head>", tags + "</head>", 1)
+
+
 def write(path, content):
+    content = add_video_ld(content)
     if BASE and path.startswith(BASE + "/"):
         path = path[len(BASE):]
     full = os.path.join(OUT, path.lstrip("/"))
