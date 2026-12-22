@@ -124,7 +124,7 @@ html{scroll-behavior:smooth}
 <h2 style="margin:0;font-size:clamp(32px,3.4vw,44px);line-height:1.1;font-weight:800;text-wrap:balance">Algum destes pontos soa familiar?</h2>
 <p style="margin:0;font-size:22px;line-height:1.5;font-weight:500;text-wrap:pretty">Marque os que se aplicam ao seu caso. Em geral, quem chega ao meu consultório já passou por médicos, fisioterapeutas e outros profissionais e continua com a sensação de que falta olhar o corpo como um todo.</p>
 <div aria-live="polite" style="background:#625E39;color:#FFF1EA;border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:16px">
-<span id="lpr-count" style="font-size:14px;font-weight:700;letter-spacing:.14em;text-transform:uppercase">0 de 5 marcados</span>
+<span id="lpr-count" style="font-size:14px;font-weight:700;letter-spacing:.14em;text-transform:uppercase">0 de 6 marcados</span>
 <p id="lpr-result" style="margin:0;font-size:20px;line-height:1.5;font-weight:500">Marque o que se aplica ao seu caso. Se nada soar familiar, tudo bem: o Rolfing talvez não seja o que você procura agora.</p>
 <a id="lpr-cta" class="btn-c" href="https://wa.me/5511965004400?text=Ol%C3%A1%2C%20Bruno!%20Me%20identifiquei%20com%20alguns%20pontos%20da%20sua%20p%C3%A1gina%20sobre%20Rolfing%20e%20gostaria%20de%20conversar." style="display:none;align-self:flex-start;align-items:center;min-height:48px;padding:0 28px;background:#FFF1EA;color:#463A2E;font-size:17px;font-weight:700;border-radius:999px">Vem conversar comigo</a>
 </div>
@@ -482,7 +482,7 @@ document.addEventListener('click',function(e){
 <script>
 (function(){
 var root=document.getElementById('lpr'); if(!root) return;
-var items=['Meu corpo virou um obstáculo para o que eu quero fazer.','Não gosto da minha postura no espelho ou nas fotos, pela estética e pelo desconforto.','Me machuquei no esporte de que mais gosto e sinto que regredi.','Já tomei medicamentos que aliviaram o sintoma e não mudaram a causa.','Passei por vários profissionais e cada um olhou só para o pedaço dolorido.'];
+var items=['Meu corpo virou um obstáculo para o que eu quero fazer.','Não gosto da minha postura no espelho ou nas fotos, pela estética e pelo desconforto.','Me machuquei no esporte de que mais gosto e sinto que regredi.','Já tomei medicamentos que aliviaram o sintoma e não mudaram a causa.','Passei por vários profissionais e cada um olhou só para o pedaço dolorido.','Quero chegar à velhice fazendo sozinho o que gosto, sem que o corpo me limite.'];
 var faq=[
 ['Como é a primeira consulta?','É online e dura de 30 a 40 minutos. Conversamos sobre o seu estilo de vida, o seu histórico e as suas expectativas, eu indico os caminhos possíveis e combinamos as próximas sessões. O valor é R$ 140,00.'],
 ['Quantas sessões são necessárias?','O método clássico tem dez sessões, semanais ou quinzenais, e alguns casos pedem mais. O ritmo é individual. Também atendo sessões pontuais.'],
@@ -510,7 +510,7 @@ function renderItems(){
 }
 function renderResult(){
   var n=Object.keys(checked).filter(function(k){return checked[k];}).length;
-  root.querySelector('#lpr-count').textContent=n+' de 5 marcados';
+  root.querySelector('#lpr-count').textContent=n+' de 6 marcados';
   root.querySelector('#lpr-result').textContent = n===0
     ? 'Marque o que se aplica ao seu caso. Se nada soar familiar, tudo bem: o Rolfing talvez não seja o que você procura agora.'
     : 'Quando esses pontos aparecem juntos, costumo olhar o corpo inteiro antes de olhar o local da dor. Na primeira consulta, ouço a sua história e indico os caminhos possíveis.';
