@@ -634,7 +634,7 @@ RewriteCond %{HTTPS} !=on
 RewriteCond %{HTTP:X-Forwarded-Proto} !https
 RewriteCond %{HTTP_HOST} ^www\\.brunobernardes\\.com\\.br$ [NC]
 RewriteRule ^(.*)$ https://www.brunobernardes.com.br/$1 [R=301,L]
-RewriteCond %{QUERY_STRING} (^|&)(attachment_id|nocache|jet_blog_ajax|fbclid|elementor_library|huajax|s)= [NC]
+RewriteCond %{QUERY_STRING} (^|&)(attachment_id|nocache|jet_blog_ajax|elementor_library|huajax|s)= [NC]
 RewriteRule ^(.*)$ /$1? [R=301,L]
 RewriteRule ^blog/categoria/yoga-(e-filosofia|ciencia-e-saude)/?$ /blog/categoria/yoga/ [R=301,L]
 RewriteRule ^category/ /blog/ [R=301,L]
