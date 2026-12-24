@@ -634,6 +634,8 @@ RewriteCond %{HTTPS} !=on
 RewriteCond %{HTTP:X-Forwarded-Proto} !https
 RewriteCond %{HTTP_HOST} ^www\\.brunobernardes\\.com\\.br$ [NC]
 RewriteRule ^(.*)$ https://www.brunobernardes.com.br/$1 [R=301,L]
+RewriteCond %{QUERY_STRING} (^|&)(attachment_id|nocache|jet_blog_ajax|fbclid|elementor_library|huajax|s)= [NC]
+RewriteRule ^(.*)$ /$1? [R=301,L]
 RewriteRule ^blog/categoria/yoga-(e-filosofia|ciencia-e-saude)/?$ /blog/categoria/yoga/ [R=301,L]
 RewriteRule ^category/ /blog/ [R=301,L]
 RewriteRule ^tag/ /blog/ [R=301,L]
@@ -642,6 +644,9 @@ RewriteRule ^perguntas-e-respostas-sobre-rolfing/?$ /rolfing/ [R=301,L]
 RewriteRule ^(rolfing-antiga|mapadafascia-antiga|yogaterapia-antiga|jornada-antiga|transforme-antiga)/?$ /cursos/ [R=301,L]
 RewriteRule ^blog/page/[0-9]+/?$ /blog/ [R=301,L]
 RewriteRule ^author/ /blog/ [R=301,L]
+RewriteRule ^page/[0-9]+/?$ /blog/ [R=301,L]
+RewriteRule ^cursos/transforme/?$ /transforme/ [R=301,L]
+RewriteRule ^([^/]+)(/.*)?/feed/?$ /$1/ [R=301,L]
 RewriteRule ^((post|page|category|post_tag)-sitemap[0-9]*|sitemap_index)\\.xml$ /sitemap.xml [R=301,L]
 RewriteRule ^feed/?$ /feed.xml [R=301,L]
 """ + "".join(f"RewriteRule ^{re.escape(s)}/?$ {d} [R=301,L]\n" for s, d in OLD_REDIRECTS.items()))
