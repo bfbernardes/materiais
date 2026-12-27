@@ -76,3 +76,5 @@ Estou lidando com problemas do corpo, onde nunca há apenas uma causa. Eu gostar
 2.  Brandt, Thomas and Marianne Dieterich, “The Vestibular Cortex, Its Location, Functions and Disorders.” Department of Neurology Klinikum Grosshadern, Ludwig Maximillians University, Munich, \[NEED LINK\]
 3.  Berencsi, Andrea, Masami Ishihara, and Kuniyasu Imanaka, “The Functional Role of Central and Peripheral Vision in the Control of Posture.” Human Movement Science, 24, 2005, pp. 689-709.
 4.  Feitis, Rosemary (ed.), Ida Rolf Talks About Rolfing and Physical Reality. NY: Harper and Row, 1978, pg. 69.
+
+Para entender a anatomia do pé com mais detalhe, leia [Anatomia do pé: ossos, arcos e movimentos](/os-pes-e-o-rolfing/).

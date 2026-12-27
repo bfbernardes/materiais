@@ -34,4 +34,4 @@ Para começar a acordar os pés, experimente este exercício com uma bola de tê
 
 Fique cerca de 30 segundos em cada posição, que é mais do que suficiente. No começo o movimento pode parecer esquisito e meio descoordenado, mas continue tentando. Depois, caminhe e sinta a diferença entre um pé e o outro antes de repetir do outro lado.
 
-Para entender melhor a função de cada arco, leia [Os arcos dos pés](/os-arcos-dos-pes/) e [Os pés e o Rolfing](/os-pes-e-o-rolfing/).
+Para entender melhor a função de cada arco, leia [Os arcos dos pés](/os-arcos-dos-pes/) e [Anatomia do pé: ossos, arcos e movimentos](/os-pes-e-o-rolfing/).

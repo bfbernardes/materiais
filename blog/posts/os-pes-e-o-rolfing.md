@@ -1,14 +1,19 @@
 ---
-title: "Os pés e o Rolfing"
+title: "Anatomia do pé: ossos, arcos e movimentos, e o que muda no Rolfing"
 slug: os-pes-e-o-rolfing
 date: 2016-11-17
-updated: 2017-11-29
+updated: 2026-12-27
 categories: ["Rolfing"]
-description: "No \"pé chato\" na verdade é uma necessidade de diferenciação dos tecidos que envolvem a membrana interóssea das pernas, que funcionam como um estribo nos pés."
+description: "Ossos, articulações, arcos e movimentos do pé explicados com a visão do Rolfing, e por que dor no joelho, quadril e lombar muitas vezes começam nos pés."
 image: /blog/images/2016/11/Screen-Shot-2016-11-17-at-13.53.20.png
 original_url: /os-pes-e-o-rolfing/
 ---
 
+Quando alguém chega ao consultório com dor no joelho, no quadril ou na lombar, uma das primeiras coisas que faço é pedir que tire os sapatos e caminhe pela sala. Os pés são a única parte do corpo que toca o chão, e o modo como recebem o peso, amortecem o impacto e impulsionam o passo define muito do que acontece nas articulações que estão acima deles. Quando o pé perde mobilidade ou deixa de distribuir bem a carga, o joelho, o quadril e a coluna passam a compensar, e a dor aparece num lugar que muitas vezes parece não ter nenhuma relação com ele.
+
+No [Rolfing®](/rolfing/), por isso, olho para o pé como parte de um sistema, e o que me interessa é a maneira como ele conversa com a perna, com a pelve e com o restante do corpo a cada passo. Este texto reúne a base anatômica que sustenta esse olhar: os ossos e as articulações do pé, os três arcos, os movimentos possíveis e as funções de cada região. Entender essa estrutura ajuda a perceber o que sente o seu próprio pé quando apoia no chão, e é esse tipo de percepção que costuma abrir caminho para a mudança.
+
+Se preferir começar pelo lado prático, leia [Pés bobos](/pes-bobos-a-importancia-dos-pes-no-rolfing/), com um exercício simples para despertar os pés. Para aprofundar a relação dos pés com a marcha e com o corpo inteiro, leia [Os arcos dos pés](/os-arcos-dos-pes/).
 
 Os ossos do pé
 
