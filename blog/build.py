@@ -102,6 +102,70 @@ def fix_links(body, slug):
     return body
 
 
+# ---------- dados estruturados: quem é o autor ----------
+PERSON_ID = "https://www.brunobernardes.com.br/#bruno"
+PERSON_URL = "https://www.brunobernardes.com.br/sobre-bruno-bernardes/"
+SAME_AS = ["https://www.instagram.com/brunobernardes.mov",
+           "https://www.youtube.com/@brunobernardes-mov",
+           "https://br.linkedin.com/in/brunobernardes-mov",
+           "https://www.doctoralia.com.br/perfil/bruno-bernardes-2",
+           "https://rolfing.com.br/rolfista/bruno-bernardes-rolfing-estrutural-e-movimento-2/"]
+
+
+def org(name, url=None):
+    return {"@type": "Organization", "name": name, **({"url": url} if url else {})}
+
+
+def credential(name, by, year=None):
+    c = {"@type": "EducationalOccupationalCredential", "name": name, "recognizedBy": org(by)}
+    if year:
+        c["dateCreated"] = year
+    return c
+
+
+# referência curta (posts) e ficha completa (/sobre-bruno-bernardes/ e /rolfing/)
+AUTHOR = {"@type": "Person", "@id": PERSON_ID, "name": "Bruno Bernardes", "url": PERSON_URL,
+          "jobTitle": "Rolfista", "sameAs": SAME_AS}
+PERSON = {**AUTHOR,
+          "image": "https://www.brunobernardes.com.br/img/bruno-retrato.jpg",
+          "description": "Rolfista em São Paulo, especialista em Fisiologia e Biomecânica do aparelho locomotor e educador do movimento há mais de 15 anos.",
+          "knowsLanguage": "pt-BR",
+          "knowsAbout": ["Rolfing", "Integração Estrutural", "Fáscia", "Postura", "Biomecânica", "Educação do movimento",
+                         "Motricidade Humana", "Yoga"],
+          "hasCredential": [
+              credential("Certificação em Rolfing Estrutural e Movimento", "Rolf Institute", "2017"),
+              credential("Especialização em Fisiologia e Biomecânica do Aparelho Locomotor",
+                         "Instituto de Ortopedia e Traumatologia do Hospital das Clínicas da FMUSP", "2013")],
+          "memberOf": org("Associação Brasileira de Rolfing", "https://rolfing.com.br/"),
+          "workLocation": [{"@id": f"https://www.brunobernardes.com.br/rolfing/#{u}"}
+                           for u in ("market-place", "moema", "vila-madalena")]}
+
+
+def ld_script(obj):
+    return ('<script type="application/ld+json">'
+            + json.dumps(obj, ensure_ascii=False).replace("</", "<\\/") + "</script>")
+
+
+def post_ld(p, desc, url, image):
+    """Textos de outra pessoa levam autor: no cabeçalho do .md; o Bruno entra como tradutor quando for o caso."""
+    d = {"@context": "https://schema.org", "@type": "BlogPosting", "headline": p["title"], "url": url,
+         "mainEntityOfPage": url, "inLanguage": "pt-BR",
+         "datePublished": p["date"].strftime("%Y-%m-%d"), "dateModified": p["updated"].strftime("%Y-%m-%d")}
+    if desc:
+        d["description"] = desc
+    if image:
+        d["image"] = image
+    other = p.get("autor")
+    if other:
+        d["author"] = {"@type": p.get("autor_tipo") or "Person", "name": other}
+        if p.get("traducao"):
+            d["translator"] = AUTHOR
+    else:
+        d["author"] = AUTHOR
+    d["publisher"] = AUTHOR
+    return d
+
+
 # ---------- modelo de página ----------
 CSS = """
 *{box-sizing:border-box}
@@ -361,15 +425,12 @@ for p in posts:
 {post_nav(p)}
 <aside class="cta"><h2>Quer conversar sobre o seu caso?</h2><p>Conheça como são as sessões de Rolfing em São Paulo.</p><a class="btn" href="{SITE}/rolfing/">Ver o atendimento</a></aside>
 {search_box()}</main>"""
-    ld = json.dumps({"@context": "https://schema.org", "@type": "BlogPosting", "headline": p["title"],
-                     "datePublished": p["date"].strftime("%Y-%m-%d"), "dateModified": p["updated"].strftime("%Y-%m-%d"),
-                     "author": {"@type": "Person", "name": "Bruno Bernardes"}}, ensure_ascii=False)
     og = p["image"] if p.get("image") and str(p["image"]).startswith("/") else None
     if og:
         og = BASE + og
     write(f"{BASE}/{p['slug']}/index.html",
           page(f"{p['title']} | Bruno Bernardes", desc, f"{BASE}/{p['slug']}/", art, og_image=og, kind="article",
-               nav_blog=True, extra_head=f'<script type="application/ld+json">{ld}</script>'))
+               nav_blog=True, extra_head=ld_script(post_ld(p, desc, f"{DOMAIN}{BASE}/{p['slug']}/", DOMAIN + og if og else None))))
 
 # ---------- páginas: Início, Cursos, Sobre ----------
 PAGES_CSS = """
@@ -425,8 +486,8 @@ PAGES_CSS = """
 """
 
 
-def site_page(title, desc, path, body, current, og_image=None):
-    return page(title, desc, path, f'<div class="bb"><style>{PAGES_CSS}</style>{body}</div>', current=current, og_image=og_image)
+def site_page(title, desc, path, body, current, og_image=None, extra_head=""):
+    return page(title, desc, path, f'<div class="bb"><style>{PAGES_CSS}</style>{body}</div>', current=current, og_image=og_image, extra_head=extra_head)
 
 
 def course_link(slug):
@@ -467,7 +528,9 @@ sobre = f"""<section class="bb-sec" style="padding-top:56px"><div class="bb-hero
 <section class="bb-sec"><div class="bb-text">{sobre_txt}</div></section>
 <section class="bb-sec" style="padding-bottom:48px"><div class="bb-box"><h2>Quer conversar sobre o seu caso ou estudar comigo?</h2><div class="bb-btns"><a class="bb-btn" href="{SITE}/rolfing/">Atendimento →</a><a class="bb-btn" href="{ROOT}/cursos/">Cursos →</a></div></div></section>"""
 write(f"{ROOT}/sobre-bruno-bernardes/index.html", site_page("Sobre Bruno Bernardes | Rolfing e Motricidade Humana",
-      "Bruno Bernardes é rolfista em São Paulo, especialista em Fisiologia e Biomecânica do aparelho locomotor e educador do movimento há mais de 15 anos.", f"{ROOT}/sobre-bruno-bernardes/", sobre, "sobre", og_image="/img/bruno-retrato.jpg"))
+      "Bruno Bernardes é rolfista em São Paulo, especialista em Fisiologia e Biomecânica do aparelho locomotor e educador do movimento há mais de 15 anos.", f"{ROOT}/sobre-bruno-bernardes/", sobre, "sobre", og_image="/img/bruno-retrato.jpg",
+      extra_head=ld_script({"@context": "https://schema.org", "@type": "ProfilePage", "url": PERSON_URL,
+                            "inLanguage": "pt-BR", "mainEntity": PERSON})))
 shutil.copytree(os.path.join(HERE, "..", "site-src", "img"), os.path.join(OUT, "img"))
 
 # ---------- landings (HTML pronto), agendar, redirecionamentos, 404 ----------
@@ -487,6 +550,11 @@ def put_html(path, html_text):
 LANDINGS = ["rolfing", "mapadafascia", "jornada", "yogaterapia", "kuruntha", "transforme"]
 for lp in LANDINGS:
     t = open(os.path.join(SRC, "pages", lp + ".html"), encoding="utf-8").read()
+    if lp == "rolfing":
+        t, n = re.subn(r'(<script type="application/ld\+json">)(.*?)(</script>)', lambda m: ld_script(
+            {**(g := json.loads(m.group(2))),
+             "@graph": [PERSON if x.get("@id") == PERSON_ID else x for x in g["@graph"]]}), t, count=1, flags=re.S)
+        assert n == 1, "JSON-LD da /rolfing/ não encontrado"
     put_html(f"{ROOT}/{lp}/index.html", t)
     asd = os.path.join(SRC, "pages-assets", lp)
     if os.path.isdir(asd):

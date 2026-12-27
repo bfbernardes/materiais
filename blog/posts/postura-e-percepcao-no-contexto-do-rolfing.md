@@ -7,6 +7,8 @@ categories: ["Rolfing"]
 description: "Godard, o precursor da modelo da Função Tonica, define postura como a “cristalização da atitude\". Vemos na postura a forma com que a pessoa se encontra com o"
 image: /blog/images/2017/05/Screen-Shot-2017-05-05-at-16.11.38.png
 original_url: /postura-e-percepcao-no-contexto-do-rolfing/
+autor: "Kevin Frank"
+traducao: true
 ---
 #### Postura e percepção no contexto do Modelo da Função Tônica na Integração Estrutural: uma introdução
 

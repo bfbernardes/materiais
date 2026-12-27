@@ -7,6 +7,8 @@ categories: ["Yoga"]
 description: "Todos os atletas - independentemente do esporte ou disciplina - tem o potencial de aumentar a sua capacidade através da adoção da prática de yoga."
 image: /blog/images/2014/02/colin-Swimming-yoga.jpg
 original_url: /yoga-para-atletas/
+autor: "mindbodygreen"
+autor_tipo: Organization
 ---
 Traduzido de: www.mindbodygreen.com
 

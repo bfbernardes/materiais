@@ -7,6 +7,7 @@ categories: ["Yoga"]
 description: "Texto de Marla Apt, traduzido e adaptado, sobre como os props (apoios) tornam a prática de Yoga terapêutica, com base nos Yoga Sutras de Patanjali."
 image: /blog/images/2015/06/yoga_therapy_4973.jpg
 original_url: /yoga-terapia-uso-de-props-na-pratica/
+autor: "Marla Apt"
 ---
 ###### Texto de Marla Apt traduzido e adaptado, link original: featheredpipe.com
 

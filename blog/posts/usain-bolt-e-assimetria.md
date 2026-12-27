@@ -7,6 +7,7 @@ categories: ["Rolfing"]
 description: "Texto de Tom Myers adaptado: Usain Bolt e a assimetria. Por que a obsessão com a simetria atrapalha e como aproveitar seus desequilíbrios estruturais."
 image: /blog/images/2017/08/UsainBolt.jpg
 original_url: /usain-bolt-e-assimetria/
+autor: "Tom Myers"
 ---
 Texto adaptado a partir do artigo originalmente publicado por Tom Myers em seu site anatomytrains.com
 
