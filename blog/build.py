@@ -524,6 +524,22 @@ nf = '<main><h1>Página não encontrada</h1><p>O endereço que você abriu não 
 write("404.html", page("Página não encontrada | Bruno Bernardes", "Página não encontrada.", "/404.html", nf, current="conteudo"))
 # endereços do WordPress que saíram em 18/12/2026 -> conteúdo mais próximo (301)
 OLD_REDIRECTS = {
+# acessos com 404 vistos no GA4 em 27/12/2026
+"contato": "/sobre-bruno-bernardes/",
+"muito-prazer-meu-nome-e-bruno-bernardes": "/sobre-bruno-bernardes/",
+"videos-hatha-yoga-kuruntha": "/kuruntha/",
+"pes-bobos": "/pes-bobos-a-importancia-dos-pes-no-rolfing/",
+"2017/08/23/exercicio-para-pes-mais-espertos": "/pes-bobos-a-importancia-dos-pes-no-rolfing/",
+"blog-teste": "/blog/",
+"blog-teste/agendar": "/blog/",
+"categoria-produto/ebooks": "/cursos/",
+"2013/08/05/tratamento-de-fibromialgia-com-yoga": "/blog/categoria/yoga/",
+"teoria-polivagal-como-cuidar-do-seu-cliente-ou-paciente-em-tempos-de-inseguranca": "/blog/categoria/yoga/",
+"parvattasana": "/blog/",
+"rolfing/screenshot-2": "/rolfing/",
+"www.yogamarga.com.br": "/blog/",
+"R105165323K": "/yogaterapia/",
+"thanks": "/yogaterapia/",
 # posts fundidos em 18/12/2026
 "como-o-rolfing-modifica-postura-2": "/como-o-rolfing-modifica-postura/",
 "rolfing-para-adolescentes": "/rolfing-e-bom-para-criancas/",
