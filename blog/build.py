@@ -539,7 +539,7 @@ OLD_REDIRECTS = {
 "rolfing/screenshot-2": "/rolfing/",
 "www.yogamarga.com.br": "/blog/",
 "R105165323K": "/yogaterapia/",
-"thanks": "/yogaterapia/",
+"thanks": "/",
 # posts fundidos em 18/12/2026
 "como-o-rolfing-modifica-postura-2": "/como-o-rolfing-modifica-postura/",
 "rolfing-para-adolescentes": "/rolfing-e-bom-para-criancas/",
