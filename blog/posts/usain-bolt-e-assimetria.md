@@ -4,7 +4,7 @@ slug: usain-bolt-e-assimetria
 date: 2017-08-14
 updated: 2017-11-29
 categories: ["Rolfing"]
-description: "Pare de se preocupar com seus desequilíbrios estruturais e apenas melhore seus talentos e habilidades. Você pode superar - e até lucrar com - suas assimetrias e desequilíbrios."
+description: "Texto de Tom Myers adaptado: Usain Bolt e a assimetria. Por que a obsessão com a simetria atrapalha e como aproveitar seus desequilíbrios estruturais."
 image: /blog/images/2017/08/UsainBolt.jpg
 original_url: /usain-bolt-e-assimetria/
 ---

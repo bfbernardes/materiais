@@ -4,7 +4,7 @@ slug: o-diafragma-e-o-rolfing
 date: 2016-11-17
 updated: 2017-11-29
 categories: ["Rolfing"]
-description: "Por definição, diafragma é qualquer membrana que separa uma cavidade de outra."
+description: "Anatomia e função do diafragma respiratório, o músculo em forma de cúpula que separa o tórax do abdômen, e sua relação com a postura e o Rolfing."
 image: /blog/images/2016/11/Screen-Shot-2016-11-17-at-13.34.55.png
 original_url: /o-diafragma-e-o-rolfing/
 ---

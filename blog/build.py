@@ -65,6 +65,7 @@ posts.sort(key=lambda p: p["date"], reverse=True)
 slugs = {p["slug"] for p in posts}
 
 # categorias
+CAT_DESC = {"rolfing": "Textos sobre Rolfing de Bruno Bernardes: o que é o método, como são as sessões, para quem é indicado, postura, dor e movimento.", "yoga": "Textos sobre Yoga de Bruno Bernardes: prática, estudos científicos, yoga terapêutico e a relação do yoga com o corpo e o movimento."}
 cats = {}
 for p in posts:
     for c in p["cats"]:
@@ -326,11 +327,11 @@ def paginate(items, url_of, title, desc, head, current=None):
 
 
 paginate(posts, lambda j: f"{BASE}/blog/" if j == 1 else f"{BASE}/blog/pagina/{j}/",
-         "Conteúdos | Bruno Bernardes", "Textos de Bruno Bernardes sobre Rolfing, movimento, postura e yoga.",
+         "Conteúdos | Bruno Bernardes", "Textos de Bruno Bernardes sobre Rolfing, postura, dor, movimento e yoga: como o método funciona, quantas sessões são necessárias e para quem é indicado.",
          "Conteúdos")
 for s, c in cats.items():
     paginate(c["posts"], lambda j, s=s: f"{BASE}/blog/categoria/{s}/" if j == 1 else f"{BASE}/blog/categoria/{s}/pagina/{j}/",
-             f"{c['name']} | Bruno Bernardes", f"Textos sobre {c['name']} de Bruno Bernardes.", c["name"], current=s)
+             f"{c['name']} | Bruno Bernardes", CAT_DESC.get(s, f"Textos sobre {c['name']} de Bruno Bernardes."), c["name"], current=s)
 
 # ---------- posts ----------
 def post_nav(p):
@@ -447,7 +448,7 @@ home = f"""<div style="background:#FFF1EA;padding:56px var(--bbp) 40px">
 <div class="bb-recent-head"><h2>Textos recentes</h2><a href="{BASE}/blog/">Ver todos os artigos →</a></div>
 <ul class="bb-recent">{recent}</ul>"""
 write(f"{ROOT}/index.html", site_page("Bruno Bernardes | Rolfing e Motricidade Humana",
-      "Atendimento de Rolfing em São Paulo e cursos online sobre fáscia e educação do movimento.", f"{ROOT}/", home, "inicio", og_image="/img/bruno-atendimento.jpg"))
+      "Atendimento de Rolfing em São Paulo (Brooklin, Moema e Vila Madalena) e cursos online sobre fáscia, yoga e educação do movimento com Bruno Bernardes.", f"{ROOT}/", home, "inicio", og_image="/img/bruno-atendimento.jpg"))
 
 COURSES = [("Para profissionais do movimento", "O Mapa da Fáscia", "Um panorama para entender a fáscia em um único curso.", "mapadafascia"),
            ("Para praticantes e professores de yoga", "Yogaterapia Fascial", "O corpo explorado pela ciência do tecido fascial.", "yogaterapia"),
@@ -459,14 +460,14 @@ cards = "".join(f'<article class="bb-card"><div><p class="l">{l}</p><h2>{n}</h2>
 cursos = f"""<section class="bb-sec" style="padding-top:56px"><p class="bb-label">Cursos online</p><h1 class="bb-h1">Estude o corpo em movimento.</h1><p class="bb-lead">Cinco cursos sobre fáscia, yoga e o cuidado com as pessoas. Escolha o que combina com o seu trabalho.</p></section>
 <section class="bb-sec"><div class="bb-courses">{cards}</div></section>
 <section class="bb-sec" style="padding-bottom:48px"><div class="bb-box"><div><h2>Mora em São Paulo?</h2><p>Atendo presencialmente no Brooklin, Moema e na Vila Madalena.</p></div><a class="bb-btn" href="{SITE}/rolfing/">Conhecer o atendimento →</a></div></section>"""
-write(f"{ROOT}/cursos/index.html", site_page("Cursos online | Bruno Bernardes", "Cinco cursos online sobre fáscia, yoga e o cuidado com as pessoas.", f"{ROOT}/cursos/", cursos, "cursos", og_image="/img/bruno-ensaio.jpg"))
+write(f"{ROOT}/cursos/index.html", site_page("Cursos online | Bruno Bernardes", "Cinco cursos online com Bruno Bernardes sobre fáscia, yoga e o cuidado com as pessoas, para profissionais do movimento, da saúde e praticantes de yoga.", f"{ROOT}/cursos/", cursos, "cursos", og_image="/img/bruno-ensaio.jpg"))
 
 sobre_txt = open(os.path.join(HERE, "sobre.html"), encoding="utf-8").read().replace("{ROOT}", ROOT)
 sobre = f"""<section class="bb-sec" style="padding-top:56px"><div class="bb-hero"><div class="a"><p class="bb-label">Sobre</p><h1 class="bb-h1">Bruno Bernardes</h1></div><img src="{ROOT}/img/bruno-retrato.jpg" alt="Bruno Bernardes"></div></section>
 <section class="bb-sec"><div class="bb-text">{sobre_txt}</div></section>
 <section class="bb-sec" style="padding-bottom:48px"><div class="bb-box"><h2>Quer conversar sobre o seu caso ou estudar comigo?</h2><div class="bb-btns"><a class="bb-btn" href="{SITE}/rolfing/">Atendimento →</a><a class="bb-btn" href="{ROOT}/cursos/">Cursos →</a></div></div></section>"""
 write(f"{ROOT}/sobre-bruno-bernardes/index.html", site_page("Sobre Bruno Bernardes | Rolfing e Motricidade Humana",
-      "Rolfista, especialista em Fisiologia e Biomecânica do aparelho locomotor e educador do movimento há mais de 15 anos.", f"{ROOT}/sobre-bruno-bernardes/", sobre, "sobre", og_image="/img/bruno-retrato.jpg"))
+      "Bruno Bernardes é rolfista em São Paulo, especialista em Fisiologia e Biomecânica do aparelho locomotor e educador do movimento há mais de 15 anos.", f"{ROOT}/sobre-bruno-bernardes/", sobre, "sobre", og_image="/img/bruno-retrato.jpg"))
 shutil.copytree(os.path.join(HERE, "..", "site-src", "img"), os.path.join(OUT, "img"))
 
 # ---------- landings (HTML pronto), agendar, redirecionamentos, 404 ----------
@@ -518,7 +519,7 @@ agendar = f"""<main class="wide"><h1>Agendar</h1>
 <p><strong>Se já nos conhecemos</strong>, selecione o <strong>local para nossa sessão</strong> e escolha as opções de horário!</p>
 <p>Caso precise de mais informações, <a href="{SITE}/rolfing/">clique aqui</a>.</p>
 <iframe src="{esc(AG_URL)}" title="Agenda" width="100%" height="700" style="border:0;border-radius:12px;background:#fff" loading="lazy"></iframe></main>"""
-write(f"{ROOT}/agendar/index.html", page("Agendar | Bruno Bernardes", "Agende sua sessão de Rolfing.", f"{ROOT}/agendar/", agendar, current="atendimento"))
+write(f"{ROOT}/agendar/index.html", page("Agendar | Bruno Bernardes", "Agende sua primeira consulta de Rolfing com Bruno Bernardes: online para começar e presencial em Brooklin, Moema e Vila Madalena, em São Paulo.", f"{ROOT}/agendar/", agendar, current="atendimento"))
 
 nf = '<main><h1>Página não encontrada</h1><p>O endereço que você abriu não existe mais. Veja os textos do blog ou volte ao início.</p><p><a class="btn" href="%s/blog/">Ver os textos</a></p></main>' % BASE
 write("404.html", page("Página não encontrada | Bruno Bernardes", "Página não encontrada.", "/404.html", nf, current="conteudo"))

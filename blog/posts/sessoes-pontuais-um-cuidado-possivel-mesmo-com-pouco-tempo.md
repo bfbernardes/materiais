@@ -4,7 +4,7 @@ slug: sessoes-pontuais-um-cuidado-possivel-mesmo-com-pouco-tempo
 date: 2026-02-09
 updated: 2026-02-16
 categories: ["Rolfing"]
-description: "As sessões pontuais de Rolfing oferecem clareza e espaço para seu corpo. Inicie seu processo de cuidado agora mesmo."
+description: "Uma única sessão de Rolfing já abre clareza e alivia sobrecargas. Veja como as sessões pontuais cabem na rotina de quem tem pouco tempo e quer cuidar do corpo."
 image: /blog/images/2026/02/Captura-de-Tela-2026-02-09-as-15.06.04.png
 original_url: /sessoes-pontuais-um-cuidado-possivel-mesmo-com-pouco-tempo/
 ---

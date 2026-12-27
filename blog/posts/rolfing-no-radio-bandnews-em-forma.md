@@ -4,7 +4,7 @@ slug: rolfing-no-radio-bandnews-em-forma
 date: 2024-06-08
 updated: 2026-02-21
 categories: ["Rolfing"]
-description: "Venha ouvir a minha entrevista no Programa BandNews em forma, na Band FM."
+description: "Em maio de 2024 falei sobre Rolfing no programa BandNews em Forma, da Band FM. Veja como o método pode ajudar as pessoas e ouça a entrevista."
 image: /blog/images/2023/11/ensaio_rolfing-9-scaled.jpg
 original_url: /rolfing-no-radio-bandnews-em-forma/
 ---

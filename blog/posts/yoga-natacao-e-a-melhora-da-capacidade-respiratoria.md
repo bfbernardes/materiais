@@ -4,7 +4,7 @@ slug: yoga-natacao-e-a-melhora-da-capacidade-respiratoria
 date: 2013-07-05
 updated: 2015-11-07
 categories: ["Yoga"]
-description: "Um estudo publicado em 2012 no International Journal of Yoga fez uma comparação muito interessante sobre a melhora comparativa da função pulmonar entre a pratica de natação e yoga."
+description: "Estudo de 2012 do International Journal of Yoga compara a melhora da função pulmonar em quem pratica yoga e em quem pratica natação. Veja os resultados."
 image: /blog/images/2013/07/natac3a7c3a3o.jpg
 original_url: /yoga-natacao-e-a-melhora-da-capacidade-respiratoria/
 ---

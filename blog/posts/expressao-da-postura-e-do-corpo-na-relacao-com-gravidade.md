@@ -4,7 +4,7 @@ slug: expressao-da-postura-e-do-corpo-na-relacao-com-gravidade
 date: 2018-01-13
 updated: 2018-01-13
 categories: ["Rolfing"]
-description: "A postura de nossos corpos influencia nosso comportamento, nossas relações e nossas reações, um exemplo: como eu caminho diante uma multidão atenta e diante de pessoas queridas é igual?"
+description: "A gravidade é a única força que nunca muda. Entenda como a forma de se posicionar altera o seu efeito sobre o corpo, o comportamento e as relações."
 image: /blog/images/2018/01/1D7BA9BF-2485-4D27-8F90-06FDE2EA0B27.jpeg
 original_url: /expressao-da-postura-e-do-corpo-na-relacao-com-gravidade/
 ---

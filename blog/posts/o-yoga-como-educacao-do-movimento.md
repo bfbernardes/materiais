@@ -4,7 +4,7 @@ slug: o-yoga-como-educacao-do-movimento
 date: 2016-01-18
 updated: 2017-07-25
 categories: ["Yoga"]
-description: "A prática de Yoga pode lhe ajudar em questões que você sequer imagina."
+description: "Como uso o Yoga como educação do movimento no Centro Viveka: posturas que reorganizam o corpo e ajudam quem busca aliviar dores e se mover com mais conforto."
 image: /blog/images/2016/01/moovement-.jpg
 original_url: /o-yoga-como-educacao-do-movimento/
 ---

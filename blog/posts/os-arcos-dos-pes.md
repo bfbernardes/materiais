@@ -4,7 +4,7 @@ slug: os-arcos-dos-pes
 date: 2017-05-05
 updated: 2017-11-29
 categories: ["Rolfing"]
-description: "Os pés são parte de um sistema vivo e, sendo assim, desempenham um papel de causa e efeito na orquestra de todo o corpo. Enquanto de um lado eles determinam o que acontece no corpo acima deles, eles também são influenciados de diversas formas pelas partes que estão acima no sistema."
+description: "Texto de Lael Keen, traduzido por Bruno Bernardes: como os arcos dos pés se relacionam com a marcha, a transferência de peso e o restante do corpo."
 image: /blog/images/2017/05/pegada.png
 original_url: /os-arcos-dos-pes/
 ---

@@ -4,7 +4,7 @@ slug: yamas-niyamas-e-os-passos-yoga
 date: 2014-07-23
 updated: 2014-07-17
 categories: ["Yoga"]
-description: "Yamas, Niyamas e os Passos do Yoga."
+description: "Os yamas e os niyamas, os dois primeiros passos do Yoga clássico, explicados pelo professor Osnir Cugenotta e publicados aqui na íntegra."
 image: /blog/images/2014/07/images.jpg
 original_url: /yamas-niyamas-e-os-passos-yoga/
 ---

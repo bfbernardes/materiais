@@ -4,7 +4,7 @@ slug: yoga-para-homens-10-coisas-que-os-homens-deveriam-saber-sobre-yoga
 date: 2013-06-25
 updated: 2015-11-07
 categories: ["Yoga"]
-description: "Muitas pessoas pensam que yoga e os homens não se misturam. Yoga não é tão pretensiosamente feminino quanto você pensa."
+description: "Muita gente acha que yoga não é para homens. Veja dez razões para dar uma chance à prática, a começar por quanto ela pode ser desafiadora."
 original_url: /yoga-para-homens-10-coisas-que-os-homens-deveriam-saber-sobre-yoga/
 ---
 Muitas pessoas pensam que yoga e os homens não se misturam. Yoga não é tão pretensiosamente feminino quanto você pensa, além disso, sua virilidade “macho” não estará sob ameaça se você lançar o seu tapete e fizer uma postura, confie em mim. Aqui estão dez razões pelas quais vocês, homens, devem dar uma chance à prática de yoga.

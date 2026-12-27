@@ -4,7 +4,7 @@ slug: yoga-terapia-uso-de-props-na-pratica
 date: 2015-06-17
 updated: 2017-03-16
 categories: ["Yoga"]
-description: "Yoga é por definição terapêutico. Nos Yoga Sutras de Patanjali, diz-se que:"
+description: "Texto de Marla Apt, traduzido e adaptado, sobre como os props (apoios) tornam a prática de Yoga terapêutica, com base nos Yoga Sutras de Patanjali."
 image: /blog/images/2015/06/yoga_therapy_4973.jpg
 original_url: /yoga-terapia-uso-de-props-na-pratica/
 ---

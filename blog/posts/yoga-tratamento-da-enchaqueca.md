@@ -4,7 +4,7 @@ slug: yoga-tratamento-da-enchaqueca
 date: 2014-06-12
 updated: 2014-06-12
 categories: ["Yoga"]
-description: "Yoga colabora no tratamento da enchaqueca."
+description: "Pacientes com enxaqueca fizeram seis semanas de aulas de yoga em um estudo. Veja como foi a pesquisa e o que a prática pode oferecer a quem sofre de dor de cabeça."
 image: /blog/images/2014/06/farmacias-santana-enxaqueca-infantil.jpg
 original_url: /yoga-tratamento-da-enchaqueca/
 ---
