@@ -109,7 +109,9 @@ SAME_AS = ["https://www.instagram.com/brunobernardes.mov",
            "https://www.youtube.com/@brunobernardes-mov",
            "https://br.linkedin.com/in/brunobernardes-mov",
            "https://www.doctoralia.com.br/perfil/bruno-bernardes-2",
-           "https://rolfing.com.br/rolfista/bruno-bernardes-rolfing-estrutural-e-movimento-2/"]
+           "https://rolfing.com.br/rolfista/bruno-bernardes-rolfing-estrutural-e-movimento/",
+           "https://rolfing.com.br/rolfista/bruno-bernardes-rolfing-estrutural-e-movimento-2/",
+           "https://rolfing.com.br/rolfista/bruno-bernardes-rolfing-estrutural-e-movimento-2-2/"]
 
 
 def org(name, url=None):
