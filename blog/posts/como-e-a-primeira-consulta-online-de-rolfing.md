@@ -31,6 +31,6 @@ Por fim, combinamos os próximos passos: a frequência das sessões, semanal ou 
 
 ## Valores
 
-A primeira consulta online custa R$ 140,00, pagos por Pix ou cartão. As sessões presenciais custam R$ 420,00 cada, pagas ao final de cada encontro. Se esse valor for um obstáculo, me envie uma mensagem e conversamos.
+A primeira consulta online custa R$ 160,00, pagos por Pix ou cartão. As sessões presenciais custam R$ 440,00 cada, pagas ao final de cada encontro. Se esse valor for um obstáculo, me envie uma mensagem e conversamos.
 
 Para saber o que acontece no encontro presencial, leia [O que esperar em uma primeira sessão de Rolfing](/o-que-esperar-em-uma-primeira-sessao-de-rolfing/). Para agendar a sua consulta, acesse a página do [atendimento em São Paulo](/rolfing/) e escolha "consultório virtual" na agenda.
